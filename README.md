@@ -11,7 +11,9 @@ and the third-party notices for attribution. Companion is a separate app.
 To build the Android UnifiedPush variant, clone with submodules, install
 Flutter 3.50.2, JDK 21, the Android SDK and Rust with rustup, and run
 `bash tool/fdroid/build.sh`. Run `python3 tool/check_support.py` after rebases.
-The recipe in tool/fdroid is a candidate for review.
+See the [catalogue build notes](tool/fdroid/README.md) for native dependencies
+and review steps. The public checkout includes Android listing metadata.
+The private release automation and its Ruby dependencies are excluded.
 
 On Android, the default Community launcher icon shows two overlapping speech bubbles. The adaptive and themed versions use the same vector mark.
 Android notification icons use a single-color copy with tighter padding.
