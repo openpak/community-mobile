@@ -1,0 +1,234 @@
+import 'dart:async';
+
+import 'package:dio/dio.dart';
+import 'package:fluxer_app/core/api/fluxer_client_provider.dart';
+import 'package:fluxer_app/core/instance/config_snapshot.dart';
+import 'package:fluxer_app/core/instance/discovery_service.dart';
+import 'package:fluxer_app/core/instance/endpoint_normalizer.dart';
+import 'package:fluxer_app/core/instance/instance_compatibility.dart';
+import 'package:fluxer_app/core/instance/instance_endpoints.dart';
+import 'package:fluxer_app/core/instance/openpak_policy.dart';
+import 'package:fluxer_app/core/providers/database_provider.dart';
+import 'package:fluxer_app/core/talker.dart';
+import 'package:fluxer_app/features/auth/data/auth_repository.dart';
+import 'package:fluxer_app/features/auth/providers/auth_providers.dart';
+import 'package:fluxer_dart/export.dart';
+import 'package:riverpod_annotation/riverpod_annotation.dart';
+
+part 'well_known_provider.g.dart';
+
+const String communityClosedMessage =
+    'Community is closed on this network. Connect to a network with access and try again.';
+
+// A closed Community route needs a network or access change. Retrying
+// automatically delays the sign-in explanation and cannot open the route.
+bool isCommunityRouteClosed(Object? error) =>
+    error is DioException && error.response?.statusCode == 410;
+
+Duration? _retryDiscovery(int count, Object error) =>
+    isCommunityRouteClosed(error)
+    ? null
+    : ProviderContainer.defaultRetry(count, error);
+
+@Riverpod(keepAlive: true, retry: _retryDiscovery)
+class WellKnown extends _$WellKnown {
+  @override
+  Future<WellKnownFluxerResponse> build() async {
+    final InstanceConfigSnapshot snapshot = ref.watch(activeInstanceProvider);
+    final WellKnownFluxerResponse? cached = snapshot.wellKnown;
+    if (cached != null) {
+      _validate(cached);
+      InstanceEndpoints.apply(cached);
+      unawaited(Future<void>.microtask(refresh));
+      return cached;
+    }
+    final WellKnownFluxerResponse response = await _fetch(
+      ref.watch(fluxerDioProvider),
+    );
+    if (!_applyIfMounted(response)) {
+      return response;
+    }
+    unawaited(_persistSnapshot(response));
+    return response;
+  }
+
+  int _refreshSequence = 0;
+
+  Future<void> refresh({bool silent = true}) async {
+    if (!ref.mounted) {
+      return;
+    }
+    if (!silent) {
+      state = const AsyncLoading<WellKnownFluxerResponse>();
+    }
+    final request = ++_refreshSequence;
+    final String apiBaseUrl = ref.read(fluxerBaseUrlProvider);
+    try {
+      final WellKnownFluxerResponse response = await _fetch(
+        ref.read(fluxerDioProvider),
+      );
+      if (!ref.mounted ||
+          request != _refreshSequence ||
+          ref.read(fluxerBaseUrlProvider) != apiBaseUrl) {
+        return;
+      }
+      if (!_applyIfMounted(response)) {
+        return;
+      }
+      state = AsyncData<WellKnownFluxerResponse>(response);
+      await _persistSnapshot(response);
+    } on Object catch (error, stackTrace) {
+      if (!ref.mounted ||
+          request != _refreshSequence ||
+          ref.read(fluxerBaseUrlProvider) != apiBaseUrl) {
+        return;
+      }
+      if (silent &&
+          state.hasValue &&
+          !isCommunityRouteClosed(error) &&
+          !(error is InstanceDiscoveryException &&
+              _isCompatibilityFailure(error)) &&
+          error is! FormatException) {
+        return;
+      }
+      state = AsyncError<WellKnownFluxerResponse>(error, stackTrace);
+    }
+  }
+
+  static bool _isCompatibilityFailure(InstanceDiscoveryException error) {
+    return error.reason == InstanceDiscoveryFailureReason.instanceOutdated ||
+        error.reason == InstanceDiscoveryFailureReason.requiresNewerClient;
+  }
+
+  Future<WellKnownFluxerResponse> _fetch(Dio dio) async {
+    final Response<Map<String, dynamic>> result = await dio
+        .get<Map<String, dynamic>>('/.well-known/fluxer');
+    final Map<String, dynamic>? data = result.data;
+    if (data == null) {
+      throw const InstanceDiscoveryException(
+        'Invalid instance discovery response',
+        reason: InstanceDiscoveryFailureReason.invalidDiscoveryResponse,
+      );
+    }
+    final Map<String, dynamic> payload = Map<String, dynamic>.from(data);
+    InstanceCompatibility.validateDiscoveryPayload(payload);
+    final WellKnownFluxerResponse parsed =
+        InstanceConfigSnapshot.parseWellKnown(payload);
+    _validate(parsed);
+    return parsed;
+  }
+
+  static void _validate(WellKnownFluxerResponse parsed) {
+    InstanceCompatibility.validateWellKnownDocument(parsed);
+    final endpoints = parsed.endpoints;
+    OpenPakPolicy.check(endpoints.api, endpoints.gateway);
+    if (endpoints.apiClient.isNotEmpty) {
+      OpenPakPolicy.check(endpoints.apiClient, endpoints.gateway);
+    }
+  }
+
+  bool _applyIfMounted(WellKnownFluxerResponse response) {
+    if (!ref.mounted) {
+      return false;
+    }
+    InstanceEndpoints.apply(response);
+    return true;
+  }
+
+  Future<void> _persistSnapshot(WellKnownFluxerResponse response) async {
+    if (!ref.mounted) {
+      return;
+    }
+    try {
+      await AuthRepository.persistInstanceSnapshot(
+        ref.read(fluxerDatabaseProvider),
+        ref.read(authTokenStorageProvider),
+        ref.read(activeInstanceProvider).withWellKnown(response),
+      );
+    } on Object catch (error, stackTrace) {
+      talker.warning(
+        '[WellKnown] Failed to persist instance snapshot: $error\n$stackTrace',
+      );
+    }
+  }
+}
+
+@Riverpod(keepAlive: true)
+InstanceConfigSnapshot refreshedActiveInstance(Ref ref) {
+  final InstanceConfigSnapshot instance = ref.watch(activeInstanceProvider);
+  final WellKnownFluxerResponse? fresh = ref
+      .watch(wellKnownProvider)
+      .asData
+      ?.value;
+  if (fresh == null || identical(fresh, instance.wellKnown)) {
+    return instance;
+  }
+  return instance.withWellKnown(fresh);
+}
+
+@Riverpod(keepAlive: true)
+String instanceInviteBaseUrl(Ref ref) {
+  final AsyncValue<WellKnownFluxerResponse> wellKnown = ref.watch(
+    wellKnownProvider,
+  );
+  return wellKnown.when(
+    data: (WellKnownFluxerResponse response) => response.endpoints.invite,
+    loading: () => InstanceEndpoints.invite,
+    error: (_, _) => InstanceEndpoints.invite,
+  );
+}
+
+@Riverpod(keepAlive: true)
+String instanceGiftBaseUrl(Ref ref) {
+  final AsyncValue<WellKnownFluxerResponse> wellKnown = ref.watch(
+    wellKnownProvider,
+  );
+  return wellKnown.when(
+    data: (WellKnownFluxerResponse response) => response.endpoints.gift,
+    loading: () => InstanceEndpoints.gift,
+    error: (_, _) => InstanceEndpoints.gift,
+  );
+}
+
+@Riverpod(keepAlive: true)
+String instanceStaticCdnBaseUrl(Ref ref) {
+  final AsyncValue<WellKnownFluxerResponse> wellKnown = ref.watch(
+    wellKnownProvider,
+  );
+  return wellKnown.when(
+    data: (WellKnownFluxerResponse response) => response.endpoints.staticCdn,
+    loading: () => InstanceEndpoints.staticCdn,
+    error: (_, _) => InstanceEndpoints.staticCdn,
+  );
+}
+
+@Riverpod(keepAlive: true)
+String instanceMediaBaseUrl(Ref ref) {
+  final AsyncValue<WellKnownFluxerResponse> wellKnown = ref.watch(
+    wellKnownProvider,
+  );
+  return wellKnown.when(
+    data: (WellKnownFluxerResponse response) => response.endpoints.media,
+    loading: () => InstanceEndpoints.media,
+    error: (_, _) => InstanceEndpoints.media,
+  );
+}
+
+@Riverpod(keepAlive: true)
+String instanceWebAppBaseUrl(Ref ref) {
+  final AsyncValue<WellKnownFluxerResponse> wellKnown = ref.watch(
+    wellKnownProvider,
+  );
+  return wellKnown.when(
+    data: (WellKnownFluxerResponse response) => response.endpoints.webapp,
+    loading: () => InstanceEndpoints.webApp,
+    error: (_, _) => InstanceEndpoints.webApp,
+  );
+}
+
+@Riverpod(keepAlive: true)
+String instanceWebAppAddress(Ref ref) {
+  return const InstanceEndpointNormalizer().describeApiEndpoint(
+    ref.watch(instanceWebAppBaseUrlProvider),
+  );
+}

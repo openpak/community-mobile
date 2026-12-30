@@ -1,0 +1,48 @@
+# OpenPak Community
+
+Standalone Android client and Linux development build for the OpenPak community at community.openpak.org.
+[Report mobile bugs](https://github.com/openpak/community-mobile/issues) or
+[contact OpenPak](https://openpak.org/help) for account help. Please keep
+private conversations, account details and device tokens out of issues.
+
+This is an independent fork of Fluxer Flutter stable 788a0da. See LICENSE
+and the third-party notices for attribution. Companion is a separate app.
+
+To build the Android UnifiedPush variant, clone with submodules, install
+Flutter 3.50.2, JDK 21, the Android SDK and Rust with rustup, and run
+`bash tool/fdroid/build.sh`. Run `python3 tool/check_support.py` after rebases.
+The recipe in tool/fdroid is a candidate for review.
+
+On Android, the default Community launcher icon shows two overlapping speech bubbles. The adaptive and themed versions use the same vector mark.
+Android notification icons use a single-color copy with tighter padding.
+Keep the resource name `ic_stat_fluxer` for existing Android and Flutter
+notification handlers. After changing `openpak_community_mark.xml`, run
+`python3 tool/build_notification_icon.py` to update the notification icon.
+
+Community Settings uses OpenPak’s privacy policy and terms even when
+self-hosted discovery omits both links. The Flutter phone and desktop
+menus share these destinations. Give feedback opens OpenPak Help and
+What’s new opens the official Updates channel. Run
+`flutter test test/features/settings/openpak_links_test.dart` after
+changing discovery or navigation.
+
+Linux shows OpenPak in the title bar. The default login and lock screens
+use the OpenPak wordmark. Settings and the offline fallback use the same
+two speech bubbles as Android. Quit from the tray before relaunching after
+a Linux update so the old window is not restored.
+
+## Development
+
+The package name is `org.openpak.community`. Community uses OpenPak sign-in.
+Never commit account credentials, private signing files or local configuration.
+To check service binding after dependency resolution run `dart tool/check_openpak.dart`.
+Run `flutter test test/features/settings/openpak_links_test.dart` for the
+settings links. The open Android build uses UnifiedPush. A distributor must
+be installed for background alerts.
+
+## Attribution
+
+Based on Fluxer Flutter stable 788a0da91f6743b3cb5c0efe364731b84b8faace,
+modified by OpenPak for its own service, account flow, notifications, channel
+views and branding. See LICENSE, LICENSE-APPSTORE-EXCEPTION and assets/licenses.
+OpenPak maintains and supports this build.

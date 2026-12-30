@@ -1,0 +1,5 @@
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/openpak_community_navy" />
+    <foreground android:drawable="@drawable/openpak_community_mark" />
+    <monochrome android:drawable="@drawable/openpak_community_mark" />
+</adaptive-icon>

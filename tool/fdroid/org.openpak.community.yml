@@ -1,0 +1,42 @@
+Categories:
+  - Messaging
+  - Voice & Video Chat
+License: AGPL-3.0-only
+WebSite: https://openpak.org
+SourceCode: https://github.com/openpak/community-mobile
+IssueTracker: https://github.com/openpak/community-mobile/issues
+AuthorName: OpenPak
+AutoName: OpenPak Community
+
+RepoType: git
+Repo: https://github.com/openpak/community-mobile.git
+
+Builds:
+  - versionName: 2026.12.201
+    versionCode: 3212
+    commit: v2026.12.201
+    submodules: true
+    output: build/app/outputs/flutter-apk/app-stableunifiedpush-release.apk
+    srclibs:
+      - flutter@stable
+    rm:
+      - fluxer/fluxer_gateway
+      - packages/desktop_webview_window/windows/libs
+    prebuild:
+      - find fluxer/fluxer_app -mindepth 1 -maxdepth 1 ! -name rust -exec rm -rf {} +
+      - flutterVersion=$(cat tool/fdroid/flutter_version.txt)
+      - '[[ -n "$flutterVersion" ]]'
+      - git -C $$flutter$$ checkout -f "$flutterVersion"
+      - $$flutter$$/bin/flutter config --no-analytics
+      - curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --profile
+        minimal --default-toolchain 1.98.1
+    build:
+      - export PATH="$$flutter$$/bin:$HOME/.cargo/bin:$PATH"
+      - bash tool/fdroid/build.sh
+    ndk: r28c
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags ^v\d+\.\d+\.\d+$
+UpdateCheckData: tool/release/android_release_version.properties|versionCode=(\d+)|.|versionName=(.+)
+CurrentVersion: 2026.12.201
+CurrentVersionCode: 3212

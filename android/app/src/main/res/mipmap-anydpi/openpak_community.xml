@@ -1,0 +1,4 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/openpak_community_navy" />
+    <item android:drawable="@drawable/openpak_community_mark" />
+</layer-list>

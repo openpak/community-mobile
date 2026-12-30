@@ -1,0 +1,1 @@
+Sign in with OpenPak to send direct messages, join community channels, browse games and check the event calendar. Android notifications use a UnifiedPush distributor such as ntfy. For help, visit https://openpak.org/help.
