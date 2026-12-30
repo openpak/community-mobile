@@ -30,9 +30,13 @@ Builds:
       - '[[ -n "$flutterVersion" ]]'
       - git -C $$flutter$$ checkout -f "$flutterVersion"
       - $$flutter$$/bin/flutter config --no-analytics
-      - curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --profile
-        minimal --default-toolchain 1.100.1
     build:
+      - curl -fsSLo rustup-init https://static.rust-lang.org/rustup/archive/1.29.4/x86_64-unknown-linux-gnu/rustup-init
+      - echo "dd881cd289f588cae10e098b675fe77e2dc66cba7246a2ef2381f33a0f363c13  rustup-init"
+        | sha256sum -c -
+      - chmod +x rustup-init
+      - ./rustup-init -y --profile minimal --default-toolchain 1.100.1
+      - rm rustup-init
       - export PATH="$$flutter$$/bin:$HOME/.cargo/bin:$PATH"
       - bash tool/fdroid/build.sh
     ndk: r28c

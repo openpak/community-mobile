@@ -11,7 +11,20 @@ archive at `.dart_tool/fdroid-sqlite/sqlite-amalgamation-3540000.zip` before
 running the build. When updating it, verify the SHA3-256 of sqlite3.c against
 the [SQLite release log](https://www.sqlite.org/releaselog/3_54_0.html).
 
+The Dart binding for LiveKit FFI 0.16.0 uses the pinned Rust SDK with
+`core-modules` and the SDK's protocol submodule. The build requires Python
+3, Git, Protobuf's protoc and the Android NDK on a Linux x86-64 host.
+The Android hook packages a separate shared library for each architecture.
+It fails if the local build is missing. To change versions, update the SDK
+commit, tag and Dart package check together. Compare exported symbols and
+test a voice call before shipping.
+
+The experimental catalogue recipe uses Android 7.1 (API 25) for
+`dev.edde746:mpv-android:0.1.0` from Maven Central. This replaces the
+MediaKit plugin's GitHub JAR downloader in an isolated copy. The regular
+Android build keeps its original minimum. Confirm device compatibility,
+in-app playback and distribution terms before a release.
+
 Before proposing a release, run `python3 tool/check_support.py` and
 `python3 tool/check_android_distributor.py <apk>`. Check the F-Droid source
-and APK scans separately. Review the LiveKit FFI and media playback native
-dependencies before tagging. A clean APK scan cannot establish their provenance.
+and APK scans separately. Review media playback dependencies before tagging. A clean APK scan cannot establish their provenance.

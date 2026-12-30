@@ -41,6 +41,10 @@ flutter config --enable-native-assets
 bash tool/apply_macos_pub_overrides.sh
 printf '%s\n' '  passkeys_android:' '    path: packages/passkeys_android_fdroid' >> pubspec_overrides.yaml
 flutter pub get
+bash tool/fdroid/livekit-source.sh
+python3 tool/fdroid/livekit-override.py
+python3 tool/fdroid/media-override.py
+flutter pub get --offline
 dart run build_runner build
 
 BUILD_ARGS=(
