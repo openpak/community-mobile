@@ -28,6 +28,7 @@ if [[ ! -e fluxer/.git || ! -e dart_sdk/.git ]]; then
 fi
 
 dart tool/configure_build.dart --profile=oss
+bash tool/fdroid/sqlite-source.sh
 
 if ! command -v cargo >/dev/null 2>&1; then
   echo "Rust (cargo) is required for native assets" >&2
