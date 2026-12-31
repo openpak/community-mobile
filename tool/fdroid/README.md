@@ -84,3 +84,28 @@ screenshots and versioned release notes under `fastlane/metadata/android/en-US`.
 Submit only `metadata/org.openpak.community.yml` to fdroiddata.
 Run `fdroid checkupdates --auto org.openpak.community` in a clean catalogue
 checkout and inspect the resulting recipe before requesting inclusion.
+
+### Architecture-specific downloads
+
+The F-Droid template builds one package per architecture. The ordinary
+local build still produces a universal APK. For base version code 3212,
+the catalogue uses the following mapping.
+
+| Flutter target | Android ABI | Version code |
+| --- | --- | --- |
+| android-arm | armeabi-v7a | 32121 |
+| android-arm64 | arm64-v8a | 32122 |
+| android-x64 | x86_64 | 32123 |
+
+Keep the targets in that order. Each code is ten times the base plus
+the row number, so every new group sorts above the preceding one.
+Keep the highest code in CurrentVersionCode. Copy release notes to each
+derived code's file in fastlane/metadata/android/en-US/changelogs.
+A universal APK with an unscaled code cannot update a split installation
+with a larger code. Keep the same signing identity across catalogue
+updates and verify upgrades on each supported architecture.
+
+The source template uses the release tag. In fdroiddata, replace all three
+commit fields with the full Git SHA resolved from that tag. Keep the tag
+pattern for update discovery. Check each resulting APK with aapt and
+verify its native libraries, release notes and UnifiedPush receiver.

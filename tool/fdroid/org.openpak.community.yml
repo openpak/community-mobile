@@ -1,3 +1,6 @@
+AntiFeatures:
+  TetheredNet:
+    en-US: Requires the OpenPak service at community.openpak.org.
 Categories:
   - Messaging
   - Voice & Video Chat
@@ -14,7 +17,7 @@ Repo: https://github.com/openpak/community-mobile.git
 
 Builds:
   - versionName: 2026.12.201
-    versionCode: 3212
+    versionCode: 32121
     commit: fdroid-community-v2026.12.201
     submodules: true
     sudo:
@@ -49,11 +52,99 @@ Builds:
       - printf '%s\n' org.gradle.workers.max=1 kotlin.compiler.execution.strategy=in-process
         org.gradle.parallel=false >> android/gradle.properties
       - export CARGO_BUILD_JOBS=2
-      - bash tool/fdroid/build.sh
+      - sed -i 's/flutter build apk --release/flutter build apk --target-platform
+        android-arm --release/' tool/fdroid/build.sh
+      - VERSION_NAME=$$VERSION$$ BUILD_NUMBER=$$VERCODE$$ bash tool/fdroid/build.sh
+    ndk: r28c
+
+  - versionName: 2026.12.201
+    versionCode: 32122
+    commit: fdroid-community-v2026.12.201
+    submodules: true
+    sudo:
+      - apt-get update
+      - apt-get install -y build-essential cmake ninja-build pkg-config protobuf-compiler
+        xz-utils
+    output: build/app/outputs/flutter-apk/app-stableunifiedpush-release.apk
+    srclibs:
+      - flutter@stable
+    rm:
+      - fluxer/fluxer_gateway
+    prebuild:
+      - find fluxer/fluxer_app -mindepth 1 -maxdepth 1 ! -name rust -exec rm -rf {}
+        +
+      - flutterVersion=$(cat tool/fdroid/flutter_version.txt)
+      - '[[ -n "$flutterVersion" ]]'
+      - git -C $$flutter$$ checkout -f "$flutterVersion"
+      - $$flutter$$/bin/flutter config --no-analytics
+    build:
+      - curl -fsSLo rustup-init https://static.rust-lang.org/rustup/archive/1.29.4/x86_64-unknown-linux-gnu/rustup-init
+      - echo "dd881cd289f588cae10e098b675fe77e2dc66cba7246a2ef2381f33a0f363c13  rustup-init"
+        | sha256sum -c -
+      - chmod +x rustup-init
+      - ./rustup-init -y --profile minimal --default-toolchain 1.100.1
+      - rm rustup-init
+      - export PATH="$$flutter$$/bin:$HOME/.cargo/bin:$PATH"
+      - helper=$$flutter$$/packages/flutter_tools/gradle/src/main/kotlin/tasks/BaseFlutterTaskHelper.kt
+      - sed -i 's/args("assemble")/args("assemble", "--resource-pool-size=1")/' "$helper"
+      - grep -F 'args("assemble", "--resource-pool-size=1")' "$helper"
+      - sed -i 's/-Xmx8G/-Xmx2900m -XX:ActiveProcessorCount=2/;s/MaxMetaspaceSize=4G/MaxMetaspaceSize=1G/'
+        android/gradle.properties
+      - printf '%s\n' org.gradle.workers.max=1 kotlin.compiler.execution.strategy=in-process
+        org.gradle.parallel=false >> android/gradle.properties
+      - export CARGO_BUILD_JOBS=2
+      - sed -i 's/flutter build apk --release/flutter build apk --target-platform
+        android-arm64 --release/' tool/fdroid/build.sh
+      - VERSION_NAME=$$VERSION$$ BUILD_NUMBER=$$VERCODE$$ bash tool/fdroid/build.sh
+    ndk: r28c
+
+  - versionName: 2026.12.201
+    versionCode: 32123
+    commit: fdroid-community-v2026.12.201
+    submodules: true
+    sudo:
+      - apt-get update
+      - apt-get install -y build-essential cmake ninja-build pkg-config protobuf-compiler
+        xz-utils
+    output: build/app/outputs/flutter-apk/app-stableunifiedpush-release.apk
+    srclibs:
+      - flutter@stable
+    rm:
+      - fluxer/fluxer_gateway
+    prebuild:
+      - find fluxer/fluxer_app -mindepth 1 -maxdepth 1 ! -name rust -exec rm -rf {}
+        +
+      - flutterVersion=$(cat tool/fdroid/flutter_version.txt)
+      - '[[ -n "$flutterVersion" ]]'
+      - git -C $$flutter$$ checkout -f "$flutterVersion"
+      - $$flutter$$/bin/flutter config --no-analytics
+    build:
+      - curl -fsSLo rustup-init https://static.rust-lang.org/rustup/archive/1.29.4/x86_64-unknown-linux-gnu/rustup-init
+      - echo "dd881cd289f588cae10e098b675fe77e2dc66cba7246a2ef2381f33a0f363c13  rustup-init"
+        | sha256sum -c -
+      - chmod +x rustup-init
+      - ./rustup-init -y --profile minimal --default-toolchain 1.100.1
+      - rm rustup-init
+      - export PATH="$$flutter$$/bin:$HOME/.cargo/bin:$PATH"
+      - helper=$$flutter$$/packages/flutter_tools/gradle/src/main/kotlin/tasks/BaseFlutterTaskHelper.kt
+      - sed -i 's/args("assemble")/args("assemble", "--resource-pool-size=1")/' "$helper"
+      - grep -F 'args("assemble", "--resource-pool-size=1")' "$helper"
+      - sed -i 's/-Xmx8G/-Xmx2900m -XX:ActiveProcessorCount=2/;s/MaxMetaspaceSize=4G/MaxMetaspaceSize=1G/'
+        android/gradle.properties
+      - printf '%s\n' org.gradle.workers.max=1 kotlin.compiler.execution.strategy=in-process
+        org.gradle.parallel=false >> android/gradle.properties
+      - export CARGO_BUILD_JOBS=2
+      - sed -i 's/flutter build apk --release/flutter build apk --target-platform
+        android-x64 --release/' tool/fdroid/build.sh
+      - VERSION_NAME=$$VERSION$$ BUILD_NUMBER=$$VERCODE$$ bash tool/fdroid/build.sh
     ndk: r28c
 
 AutoUpdateMode: Version
 UpdateCheckMode: Tags ^fdroid-community-v\d+\.\d+\.\d+$
+VercodeOperation:
+  - '%c * 10 + 1'
+  - '%c * 10 + 2'
+  - '%c * 10 + 3'
 UpdateCheckData: tool/release/android_release_version.properties|versionCode=(\d+)|.|versionName=(.+)
 CurrentVersion: 2026.12.201
-CurrentVersionCode: 3212
+CurrentVersionCode: 32123
