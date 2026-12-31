@@ -26,7 +26,6 @@ Builds:
       - flutter@stable
     rm:
       - fluxer/fluxer_gateway
-      - packages/desktop_webview_window/windows/libs
     prebuild:
       - find fluxer/fluxer_app -mindepth 1 -maxdepth 1 ! -name rust -exec rm -rf {}
         +

@@ -11,6 +11,11 @@ worker installs `build-essential`, `cmake`, `ninja-build`, `pkg-config`,
 install those packages first. Set `ANDROID_NDK_HOME` to the r28c directory
 if it is outside `$ANDROID_HOME/ndk/28.2.13676358`.
 
+Check the cleanup list on the pinned public checkout before building.
+F-Droid requires every `rm` pattern to match. The checkout already
+excludes Windows binary libraries. The gateway directory comes from
+the submodule and must exist before source preparation.
+
 The SQLite hook compiles SQLite 3.54.0 for each target with the Android NDK.
 The source archive is pinned by SHA-256. For an offline build, cache the same
 archive at `.dart_tool/fdroid-sqlite/sqlite-amalgamation-3540000.zip` before
