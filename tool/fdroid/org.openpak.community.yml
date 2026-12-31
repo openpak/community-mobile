@@ -16,9 +16,9 @@ RepoType: git
 Repo: https://github.com/openpak/community-mobile.git
 
 Builds:
-  - versionName: 2026.12.202
-    versionCode: 32131
-    commit: fdroid-community-v2026.12.202
+  - versionName: 2026.12.203
+    versionCode: 32141
+    commit: fdroid-community-v2026.12.203
     submodules: true
     sudo:
       - apt-get update
@@ -57,9 +57,9 @@ Builds:
       - VERSION_NAME=$$VERSION$$ BUILD_NUMBER=$$VERCODE$$ bash tool/fdroid/build.sh
     ndk: r28c
 
-  - versionName: 2026.12.202
-    versionCode: 32132
-    commit: fdroid-community-v2026.12.202
+  - versionName: 2026.12.203
+    versionCode: 32142
+    commit: fdroid-community-v2026.12.203
     submodules: true
     sudo:
       - apt-get update
@@ -98,9 +98,9 @@ Builds:
       - VERSION_NAME=$$VERSION$$ BUILD_NUMBER=$$VERCODE$$ bash tool/fdroid/build.sh
     ndk: r28c
 
-  - versionName: 2026.12.202
-    versionCode: 32133
-    commit: fdroid-community-v2026.12.202
+  - versionName: 2026.12.203
+    versionCode: 32143
+    commit: fdroid-community-v2026.12.203
     submodules: true
     sudo:
       - apt-get update
@@ -146,5 +146,5 @@ VercodeOperation:
   - '%c * 10 + 2'
   - '%c * 10 + 3'
 UpdateCheckData: tool/release/android_release_version.properties|versionCode=(\d+)|.|versionName=(.+)
-CurrentVersion: 2026.12.202
-CurrentVersionCode: 32133
+CurrentVersion: 2026.12.203
+CurrentVersionCode: 32143

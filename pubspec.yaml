@@ -2,7 +2,7 @@ name: fluxer_app
 description: "OpenPak Community for Android and iOS, built on Fluxer"
 publish_to: "none" # Remove this line if you wish to publish to pub.dev
 
-version: 2026.12.202+3213
+version: 2026.12.203+3214
 
 environment:
   sdk: ^3.12.0

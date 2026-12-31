@@ -1,0 +1,1 @@
+Escolhe se queres ver nomes e mensagens nas notificações. Se deixares de as receber, tenta novamente com o serviço de notificações que escolheste.

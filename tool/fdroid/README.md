@@ -78,7 +78,7 @@ decode on its own while MediaKit fails to resolve its Android files directory.
 
 ## Catalogue updates
 
-Use a source-only tag such as `fdroid-community-v2026.12.202` after verifying the
+Use a source-only tag such as `fdroid-community-v2026.12.203` after verifying the
 Android version name and code against the finished APK. Keep the listing,
 screenshots and versioned release notes under `fastlane/metadata/android/en-US`.
 Submit only `metadata/org.openpak.community.yml` to fdroiddata.
@@ -88,14 +88,14 @@ checkout and inspect the resulting recipe before requesting inclusion.
 ### Architecture-specific downloads
 
 The F-Droid template builds one package per architecture. The ordinary
-local build still produces a universal APK. For base version code 3213,
+local build still produces a universal APK. For base version code 3214,
 the catalogue uses the following mapping.
 
 | Flutter target | Android ABI | Version code |
 | --- | --- | --- |
-| android-arm | armeabi-v7a | 32131 |
-| android-arm64 | arm64-v8a | 32132 |
-| android-x64 | x86_64 | 32133 |
+| android-arm | armeabi-v7a | 32141 |
+| android-arm64 | arm64-v8a | 32142 |
+| android-x64 | x86_64 | 32143 |
 
 Keep the targets in that order. Each code is ten times the base plus
 the row number, so every new group sorts above the preceding one.

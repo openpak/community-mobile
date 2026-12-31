@@ -1,0 +1,1 @@
+Wybierz, czy w powiadomieniach mają być widoczne nazwy nadawców i treść wiadomości. Jeśli powiadomienia przestaną docierać, spróbuj ponownie z wybraną usługą powiadomień.

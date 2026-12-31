@@ -1,0 +1,1 @@
+Scegli se mostrare nomi e messaggi nelle notifiche. Se non ricevi più avvisi, riprova con il servizio di notifica selezionato.

@@ -1,0 +1,1 @@
+Du kannst festlegen, ob Benachrichtigungen Namen und Nachrichten anzeigen. Bleiben sie aus, versuche es erneut mit dem ausgewählten Benachrichtigungsdienst.

@@ -1,0 +1,1 @@
+Choisissez si les notifications affichent les noms et les messages. Si vous ne les recevez plus, réessayez avec le service de notification sélectionné.

@@ -1,0 +1,1 @@
+Choose whether to show names and messages in notifications. If alerts stop arriving, retry with your selected notification provider.
