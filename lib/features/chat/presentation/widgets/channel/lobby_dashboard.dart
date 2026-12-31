@@ -1,3 +1,4 @@
+import 'package:fluxer_app/l10n/generated/fluxer_localizations.dart';
 import 'dart:async';
 import 'package:dio/dio.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -183,7 +184,7 @@ class _Board extends State<SessionBoard> {
     if (d == null) {
       return Center(
         child: widget.failed
-            ? const Text('Sessions unavailable. Retrying shortly…')
+            ? Text(FluxerLocalizations.of(context).openPakLobbyRetrying)
             : const CircularProgressIndicator(),
       );
     }
@@ -198,20 +199,28 @@ class _Board extends State<SessionBoard> {
         .toList();
     final theme = Theme.of(context);
     final metrics = [
-      (Icons.people_outline, 'Connected players', d.online?.toString() ?? '—'),
+      (
+        Icons.people_outline,
+        FluxerLocalizations.of(context).openPakLobbyConnected,
+        d.online?.toString() ?? '—',
+      ),
       (
         Icons.sports_esports,
-        'Game sessions',
+        FluxerLocalizations.of(context).openPakLobbySessions,
         d.responding == 0 ? '—' : '${d.rooms.length}',
       ),
       (
         Icons.event_seat,
-        'Seats taken',
+        FluxerLocalizations.of(context).openPakLobbySeats,
         d.responding == 0
             ? '—'
             : '${d.rooms.fold<int>(0, (n, r) => n + r.players)}',
       ),
-      (Icons.wifi, 'Servers responding', '${d.responding}/${d.total}'),
+      (
+        Icons.wifi,
+        FluxerLocalizations.of(context).openPakLobbyServers,
+        '${d.responding}/${d.total}',
+      ),
     ];
     return ListView.builder(
       padding: const EdgeInsets.all(12),
@@ -221,9 +230,14 @@ class _Board extends State<SessionBoard> {
           return Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              Text('Game lobbies', style: theme.textTheme.headlineSmall),
               Text(
-                'Checked ${TimeOfDay.fromDateTime(d.checked).format(context)}',
+                FluxerLocalizations.of(context).openPakLobbyTitle,
+                style: theme.textTheme.headlineSmall,
+              ),
+              Text(
+                FluxerLocalizations.of(context).openPakLobbyChecked(
+                  TimeOfDay.fromDateTime(d.checked).format(context),
+                ),
               ),
               LayoutBuilder(
                 builder: (_, box) => Wrap(
@@ -252,32 +266,36 @@ class _Board extends State<SessionBoard> {
                 ),
               ),
               if (d.responding < d.total)
-                const Text(
-                  'Some servers haven’t reported yet. More sessions may be available.',
-                ),
+                Text(FluxerLocalizations.of(context).openPakLobbyPending),
               TextField(
                 controller: search,
                 onChanged: (_) => setState(() {}),
-                decoration: const InputDecoration(
+                decoration: InputDecoration(
                   prefixIcon: Icon(Icons.search),
-                  labelText: 'Find a game',
+                  labelText: FluxerLocalizations.of(context).openPakLobbySearch,
                 ),
               ),
               Wrap(
                 spacing: 8,
                 children: [
                   FilterChip(
-                    label: const Text('Open seats only'),
+                    label: Text(
+                      FluxerLocalizations.of(context).openPakLobbyAvailable,
+                    ),
                     selected: open,
                     onSelected: (v) => setState(() => open = v),
                   ),
                   FilterChip(
-                    label: const Text('With friends'),
+                    label: Text(
+                      FluxerLocalizations.of(context).openPakLobbyFriends,
+                    ),
                     selected: friends,
                     onSelected: (v) => setState(() => friends = v),
                   ),
                   FilterChip(
-                    label: const Text('Public only'),
+                    label: Text(
+                      FluxerLocalizations.of(context).openPakLobbyPublic,
+                    ),
                     selected: publicOnly,
                     onSelected: (v) => setState(() => publicOnly = v),
                   ),
@@ -287,7 +305,9 @@ class _Board extends State<SessionBoard> {
                         search.clear();
                         open = friends = publicOnly = false;
                       }),
-                      child: const Text('Clear filters'),
+                      child: Text(
+                        FluxerLocalizations.of(context).openPakLobbyClear,
+                      ),
                     ),
                 ],
               ),
@@ -298,31 +318,45 @@ class _Board extends State<SessionBoard> {
           return Center(
             child: Text(
               d.responding == 0
-                  ? 'Sessions unavailable'
+                  ? FluxerLocalizations.of(context).openPakLobbyUnavailable
                   : d.rooms.isEmpty
-                  ? 'No sessions reported'
-                  : 'No matching sessions',
+                  ? FluxerLocalizations.of(context).openPakLobbyNone
+                  : FluxerLocalizations.of(context).openPakLobbyNoMatch,
             ),
           );
         }
         final r = rooms[i - 1];
         final available = r.capacity - r.players;
         final status = switch (available) {
-          0 => 'Full',
-          1 => '1 open seat',
-          _ => '$available open seats',
+          0 => FluxerLocalizations.of(context).openPakLobbyFull,
+          1 => FluxerLocalizations.of(context).openPakLobbyOne,
+          _ => FluxerLocalizations.of(
+            context,
+          ).openPakLobbyMany(available.toString()),
         };
         final info = Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             Text(
-              '${r.restricted ? "Private" : "Public"} · ${r.players} of ${r.capacity} players',
+              r.restricted
+                  ? FluxerLocalizations.of(context).openPakLobbyPrivateCount(
+                      r.players.toString(),
+                      r.capacity.toString(),
+                    )
+                  : FluxerLocalizations.of(context).openPakLobbyPublicCount(
+                      r.players.toString(),
+                      r.capacity.toString(),
+                    ),
             ),
             Text(status, style: theme.textTheme.labelLarge),
             const SizedBox(height: 8),
             LinearProgressIndicator(value: r.players / r.capacity),
             if (r.friends.isNotEmpty)
-              Text('Friends playing (${r.friends.length})'),
+              Text(
+                FluxerLocalizations.of(
+                  context,
+                ).openPakLobbyPlaying(r.friends.length.toString()),
+              ),
           ],
         );
         return Card(

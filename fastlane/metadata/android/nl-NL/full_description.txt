@@ -1,0 +1,1 @@
+Log in met OpenPak om directe berichten te sturen, deel te nemen aan communitykanalen, games te ontdekken en de evenementenkalender te bekijken. Android-meldingen gebruiken een UnifiedPush-provider zoals ntfy. Ga voor hulp naar https://openpak.org/help.

@@ -37797,6 +37797,564 @@ abstract class FluxerLocalizations {
   /// In en, this message translates to:
   /// **'Restore'**
   String get favoriteItemsKeywordRestore;
+
+  /// No description provided for @openPakAddToCalendar.
+  ///
+  /// In en, this message translates to:
+  /// **'Add to calendar'**
+  String get openPakAddToCalendar;
+
+  /// No description provided for @openPakAllConsoles.
+  ///
+  /// In en, this message translates to:
+  /// **'All consoles'**
+  String get openPakAllConsoles;
+
+  /// No description provided for @openPakAllGames.
+  ///
+  /// In en, this message translates to:
+  /// **'All games'**
+  String get openPakAllGames;
+
+  /// No description provided for @openPakBackToDay.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to day'**
+  String get openPakBackToDay;
+
+  /// No description provided for @openPakBackToMonth.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to month'**
+  String get openPakBackToMonth;
+
+  /// No description provided for @openPakBrowseOpenMaker.
+  ///
+  /// In en, this message translates to:
+  /// **'Browse OpenMaker'**
+  String get openPakBrowseOpenMaker;
+
+  /// No description provided for @openPakCalendar.
+  ///
+  /// In en, this message translates to:
+  /// **'Calendar'**
+  String get openPakCalendar;
+
+  /// No description provided for @openPakCancel.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel'**
+  String get openPakCancel;
+
+  /// No description provided for @openPakChooseAReminderBeforeSavingSaved.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a reminder before saving. Saved events won’t update if the schedule changes.'**
+  String get openPakChooseAReminderBeforeSavingSaved;
+
+  /// No description provided for @openPakClearSearch.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear search'**
+  String get openPakClearSearch;
+
+  /// No description provided for @openPakClose.
+  ///
+  /// In en, this message translates to:
+  /// **'Close'**
+  String get openPakClose;
+
+  /// No description provided for @openPakCopyLink.
+  ///
+  /// In en, this message translates to:
+  /// **'Copy link'**
+  String get openPakCopyLink;
+
+  /// No description provided for @openPakCouldNotCopyTheCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not copy the code.'**
+  String get openPakCouldNotCopyTheCode;
+
+  /// No description provided for @openPakCouldNotLoadGamesTryRefresh.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not load games. Try Refresh.'**
+  String get openPakCouldNotLoadGamesTryRefresh;
+
+  /// No description provided for @openPakCouldNotOpenACalendarApp.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not open a calendar app.'**
+  String get openPakCouldNotOpenACalendarApp;
+
+  /// No description provided for @openPakCouldNotOpenTheEventPage.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not open the event page.'**
+  String get openPakCouldNotOpenTheEventPage;
+
+  /// No description provided for @openPakCouldNotOpenVideoCheckYour.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not open video. Check your connection.'**
+  String get openPakCouldNotOpenVideoCheckYour;
+
+  /// No description provided for @openPakCourseHistoryBrowseOnly.
+  ///
+  /// In en, this message translates to:
+  /// **'Course history (browse only)'**
+  String get openPakCourseHistoryBrowseOnly;
+
+  /// No description provided for @openPakCourseMakerTagOrID.
+  ///
+  /// In en, this message translates to:
+  /// **'Course, maker, tag or ID'**
+  String get openPakCourseMakerTagOrID;
+
+  /// No description provided for @openPakCupResults.
+  ///
+  /// In en, this message translates to:
+  /// **'Cup results'**
+  String get openPakCupResults;
+
+  /// No description provided for @openPakDiscussions.
+  ///
+  /// In en, this message translates to:
+  /// **'Discussions'**
+  String get openPakDiscussions;
+
+  /// No description provided for @openPakEnds.
+  ///
+  /// In en, this message translates to:
+  /// **'Ends'**
+  String get openPakEnds;
+
+  /// No description provided for @openPakEventDetails.
+  ///
+  /// In en, this message translates to:
+  /// **'Event details'**
+  String get openPakEventDetails;
+
+  /// No description provided for @openPakEventEnded.
+  ///
+  /// In en, this message translates to:
+  /// **'Event ended'**
+  String get openPakEventEnded;
+
+  /// No description provided for @openPakFindAGameOrConsole.
+  ///
+  /// In en, this message translates to:
+  /// **'Find a game or console'**
+  String get openPakFindAGameOrConsole;
+
+  /// No description provided for @openPakGames.
+  ///
+  /// In en, this message translates to:
+  /// **'Games'**
+  String get openPakGames;
+
+  /// No description provided for @openPakHelpVideosPakka.
+  ///
+  /// In en, this message translates to:
+  /// **'Help videos · Pakka'**
+  String get openPakHelpVideosPakka;
+
+  /// No description provided for @openPakHideDetails.
+  ///
+  /// In en, this message translates to:
+  /// **'Hide details'**
+  String get openPakHideDetails;
+
+  /// No description provided for @openPakLinkCopied.
+  ///
+  /// In en, this message translates to:
+  /// **'Link copied'**
+  String get openPakLinkCopied;
+
+  /// No description provided for @openPakLocalTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Local time'**
+  String get openPakLocalTime;
+
+  /// No description provided for @openPakNextEvent.
+  ///
+  /// In en, this message translates to:
+  /// **'Next event'**
+  String get openPakNextEvent;
+
+  /// No description provided for @openPakNextMonth.
+  ///
+  /// In en, this message translates to:
+  /// **'Next month'**
+  String get openPakNextMonth;
+
+  /// No description provided for @openPakNoEventsOnThisDay.
+  ///
+  /// In en, this message translates to:
+  /// **'No events on this day.'**
+  String get openPakNoEventsOnThisDay;
+
+  /// No description provided for @openPakNoFeatureListYet.
+  ///
+  /// In en, this message translates to:
+  /// **'No feature list yet'**
+  String get openPakNoFeatureListYet;
+
+  /// No description provided for @openPakNoMatchingGames.
+  ///
+  /// In en, this message translates to:
+  /// **'No matching games.'**
+  String get openPakNoMatchingGames;
+
+  /// No description provided for @openPakNoMatchingGuides.
+  ///
+  /// In en, this message translates to:
+  /// **'No matching guides.'**
+  String get openPakNoMatchingGuides;
+
+  /// No description provided for @openPakOpenComposer.
+  ///
+  /// In en, this message translates to:
+  /// **'Open composer'**
+  String get openPakOpenComposer;
+
+  /// No description provided for @openPakOpenDiscussion.
+  ///
+  /// In en, this message translates to:
+  /// **'Open discussion'**
+  String get openPakOpenDiscussion;
+
+  /// No description provided for @openPakOpenPakCommunitySignInIsUnavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'OpenPak Community sign-in is unavailable.'**
+  String get openPakOpenPakCommunitySignInIsUnavailable;
+
+  /// No description provided for @openPakPasteThisLinkIntoSubscribeBy.
+  ///
+  /// In en, this message translates to:
+  /// **'Paste this link into Subscribe by URL in your calendar app. Changes appear when your app refreshes.'**
+  String get openPakPasteThisLinkIntoSubscribeBy;
+
+  /// No description provided for @openPakPlayerCountsUnavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Player counts unavailable.'**
+  String get openPakPlayerCountsUnavailable;
+
+  /// No description provided for @openPakPlayingNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Playing now'**
+  String get openPakPlayingNow;
+
+  /// No description provided for @openPakPreviousMonth.
+  ///
+  /// In en, this message translates to:
+  /// **'Previous month'**
+  String get openPakPreviousMonth;
+
+  /// No description provided for @openPakRefresh.
+  ///
+  /// In en, this message translates to:
+  /// **'Refresh'**
+  String get openPakRefresh;
+
+  /// No description provided for @openPakScheduleUnavailableOrOutOfDate.
+  ///
+  /// In en, this message translates to:
+  /// **'Schedule unavailable or out of date. Retry'**
+  String get openPakScheduleUnavailableOrOutOfDate;
+
+  /// No description provided for @openPakSearchOpenMaker.
+  ///
+  /// In en, this message translates to:
+  /// **'Search OpenMaker'**
+  String get openPakSearchOpenMaker;
+
+  /// No description provided for @openPakSearchGuides.
+  ///
+  /// In en, this message translates to:
+  /// **'Search guides'**
+  String get openPakSearchGuides;
+
+  /// No description provided for @openPakSelectTheLinkAndCopyIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Select the link and copy it manually.'**
+  String get openPakSelectTheLinkAndCopyIt;
+
+  /// No description provided for @openPakShareToOpenVerse.
+  ///
+  /// In en, this message translates to:
+  /// **'Share to OpenVerse'**
+  String get openPakShareToOpenVerse;
+
+  /// No description provided for @openPakShowDiscussions.
+  ///
+  /// In en, this message translates to:
+  /// **'Show discussions'**
+  String get openPakShowDiscussions;
+
+  /// No description provided for @openPakStageRotation.
+  ///
+  /// In en, this message translates to:
+  /// **'Stage rotation'**
+  String get openPakStageRotation;
+
+  /// No description provided for @openPakStarts.
+  ///
+  /// In en, this message translates to:
+  /// **'Starts'**
+  String get openPakStarts;
+
+  /// No description provided for @openPakSubscribe.
+  ///
+  /// In en, this message translates to:
+  /// **'Subscribe'**
+  String get openPakSubscribe;
+
+  /// No description provided for @openPakToday.
+  ///
+  /// In en, this message translates to:
+  /// **'Today'**
+  String get openPakToday;
+
+  /// No description provided for @openPakUseYourOpenPakAccountToFind.
+  ///
+  /// In en, this message translates to:
+  /// **'Use your OpenPak account to find friends and join the conversation.'**
+  String get openPakUseYourOpenPakAccountToFind;
+
+  /// No description provided for @openPakPlaying.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} playing'**
+  String openPakPlaying(String count);
+
+  /// No description provided for @openPakLocalEvents.
+  ///
+  /// In en, this message translates to:
+  /// **'Local time · {count, plural, =0{0 events} one{{count} event} other{{count} events}}'**
+  String openPakLocalEvents(int count);
+
+  /// No description provided for @openPakDayEvents.
+  ///
+  /// In en, this message translates to:
+  /// **'{date}, {count, plural, =0{0 events} one{{count} event} other{{count} events}}'**
+  String openPakDayEvents(String date, int count);
+
+  /// No description provided for @openPakCupResultsUrl.
+  ///
+  /// In en, this message translates to:
+  /// **'Open {url} for cup results.'**
+  String openPakCupResultsUrl(String url);
+
+  /// No description provided for @openPakCopyCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Copy {console} code'**
+  String openPakCopyCode(String console);
+
+  /// No description provided for @openPakSubscribeTo.
+  ///
+  /// In en, this message translates to:
+  /// **'Subscribe to {game}'**
+  String openPakSubscribeTo(String game);
+
+  /// No description provided for @openPakViewCup.
+  ///
+  /// In en, this message translates to:
+  /// **'View {edition} cup on OpenKart'**
+  String openPakViewCup(String edition);
+
+  /// No description provided for @openPakFeatureCount.
+  ///
+  /// In en, this message translates to:
+  /// **'Supported features · {count} of {total}'**
+  String openPakFeatureCount(String count, String total);
+
+  /// No description provided for @openPakBrowserLink.
+  ///
+  /// In en, this message translates to:
+  /// **'Open in a browser: {url}'**
+  String openPakBrowserLink(String url);
+
+  /// No description provided for @openPakShowCalendar.
+  ///
+  /// In en, this message translates to:
+  /// **'Show calendar'**
+  String get openPakShowCalendar;
+
+  /// No description provided for @openPakShowGames.
+  ///
+  /// In en, this message translates to:
+  /// **'Show games'**
+  String get openPakShowGames;
+
+  /// No description provided for @openPakReminders.
+  ///
+  /// In en, this message translates to:
+  /// **'15-minute reminders'**
+  String get openPakReminders;
+
+  /// No description provided for @openPakViewSchedule.
+  ///
+  /// In en, this message translates to:
+  /// **'View OpenSplat schedule'**
+  String get openPakViewSchedule;
+
+  /// No description provided for @openPakStatusLive.
+  ///
+  /// In en, this message translates to:
+  /// **'Live'**
+  String get openPakStatusLive;
+
+  /// No description provided for @openPakStatusBeta.
+  ///
+  /// In en, this message translates to:
+  /// **'Beta'**
+  String get openPakStatusBeta;
+
+  /// No description provided for @openPakDiscussionLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Discussion'**
+  String get openPakDiscussionLabel;
+
+  /// No description provided for @openPakLobbyRetrying.
+  ///
+  /// In en, this message translates to:
+  /// **'Sessions unavailable. Retrying shortly…'**
+  String get openPakLobbyRetrying;
+
+  /// No description provided for @openPakLobbyConnected.
+  ///
+  /// In en, this message translates to:
+  /// **'Connected players'**
+  String get openPakLobbyConnected;
+
+  /// No description provided for @openPakLobbySessions.
+  ///
+  /// In en, this message translates to:
+  /// **'Game sessions'**
+  String get openPakLobbySessions;
+
+  /// No description provided for @openPakLobbySeats.
+  ///
+  /// In en, this message translates to:
+  /// **'Seats taken'**
+  String get openPakLobbySeats;
+
+  /// No description provided for @openPakLobbyServers.
+  ///
+  /// In en, this message translates to:
+  /// **'Servers responding'**
+  String get openPakLobbyServers;
+
+  /// No description provided for @openPakLobbyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Game lobbies'**
+  String get openPakLobbyTitle;
+
+  /// No description provided for @openPakLobbyChecked.
+  ///
+  /// In en, this message translates to:
+  /// **'Checked {time}'**
+  String openPakLobbyChecked(String time);
+
+  /// No description provided for @openPakLobbyPending.
+  ///
+  /// In en, this message translates to:
+  /// **'Some servers haven’t reported yet. More sessions may be available.'**
+  String get openPakLobbyPending;
+
+  /// No description provided for @openPakLobbySearch.
+  ///
+  /// In en, this message translates to:
+  /// **'Find a game'**
+  String get openPakLobbySearch;
+
+  /// No description provided for @openPakLobbyAvailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Open seats only'**
+  String get openPakLobbyAvailable;
+
+  /// No description provided for @openPakLobbyFriends.
+  ///
+  /// In en, this message translates to:
+  /// **'With friends'**
+  String get openPakLobbyFriends;
+
+  /// No description provided for @openPakLobbyPublic.
+  ///
+  /// In en, this message translates to:
+  /// **'Public only'**
+  String get openPakLobbyPublic;
+
+  /// No description provided for @openPakLobbyClear.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear filters'**
+  String get openPakLobbyClear;
+
+  /// No description provided for @openPakLobbyUnavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Sessions unavailable'**
+  String get openPakLobbyUnavailable;
+
+  /// No description provided for @openPakLobbyNone.
+  ///
+  /// In en, this message translates to:
+  /// **'No sessions reported'**
+  String get openPakLobbyNone;
+
+  /// No description provided for @openPakLobbyNoMatch.
+  ///
+  /// In en, this message translates to:
+  /// **'No matching sessions'**
+  String get openPakLobbyNoMatch;
+
+  /// No description provided for @openPakLobbyFull.
+  ///
+  /// In en, this message translates to:
+  /// **'Full'**
+  String get openPakLobbyFull;
+
+  /// No description provided for @openPakLobbyOne.
+  ///
+  /// In en, this message translates to:
+  /// **'1 open seat'**
+  String get openPakLobbyOne;
+
+  /// No description provided for @openPakLobbyMany.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} open seats'**
+  String openPakLobbyMany(String count);
+
+  /// No description provided for @openPakLobbyPrivateCount.
+  ///
+  /// In en, this message translates to:
+  /// **'Private · {count} of {total} players'**
+  String openPakLobbyPrivateCount(String count, String total);
+
+  /// No description provided for @openPakLobbyPublicCount.
+  ///
+  /// In en, this message translates to:
+  /// **'Public · {count} of {total} players'**
+  String openPakLobbyPublicCount(String count, String total);
+
+  /// No description provided for @openPakLobbyPlaying.
+  ///
+  /// In en, this message translates to:
+  /// **'Friends playing ({count})'**
+  String openPakLobbyPlaying(String count);
 }
 
 class _FluxerLocalizationsDelegate

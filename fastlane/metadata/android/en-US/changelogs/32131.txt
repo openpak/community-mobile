@@ -1,0 +1,1 @@
+Calendar, games and lobbies now support 11 languages. Month arrows stay together on small screens.

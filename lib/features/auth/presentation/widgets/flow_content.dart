@@ -62,7 +62,9 @@ class AuthFlowContent extends ConsumerWidget {
           Text(
             isCommunityRouteClosed(discovery.error)
                 ? communityClosedMessage
-                : 'OpenPak Community sign-in is unavailable.',
+                : FluxerLocalizations.of(
+                    context,
+                  ).openPakOpenPakCommunitySignInIsUnavailable,
             textAlign: TextAlign.center,
           ),
           TextButton(

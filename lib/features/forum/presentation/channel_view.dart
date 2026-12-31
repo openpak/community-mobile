@@ -497,7 +497,11 @@ class _ForumChannelViewState extends ConsumerState<ForumChannelView> {
               const SizedBox(width: 8),
               Expanded(
                 child: Text(
-                  _discussions ? 'Discussions' : board.label,
+                  _discussions
+                      ? FluxerLocalizations.of(context).openPakDiscussions
+                      : (board == CommunityBoard.games
+                            ? FluxerLocalizations.of(context).openPakGames
+                            : FluxerLocalizations.of(context).openPakCalendar),
                   style: Theme.of(
                     context,
                   ).textTheme.titleLarge?.copyWith(fontWeight: FontWeight.bold),
@@ -505,8 +509,10 @@ class _ForumChannelViewState extends ConsumerState<ForumChannelView> {
               ),
               FluxerButton.secondary(
                 label: _discussions
-                    ? 'Show ${board.label.toLowerCase()}'
-                    : 'Show discussions',
+                    ? (board == CommunityBoard.games
+                          ? FluxerLocalizations.of(context).openPakShowGames
+                          : FluxerLocalizations.of(context).openPakShowCalendar)
+                    : FluxerLocalizations.of(context).openPakShowDiscussions,
                 onPressed: () => setState(() => _discussions = !_discussions),
               ),
             ],

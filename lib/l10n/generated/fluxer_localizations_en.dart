@@ -23692,6 +23692,338 @@ class FluxerLocalizationsEn extends FluxerLocalizations {
 
   @override
   String get favoriteItemsKeywordRestore => 'Restore';
+
+  @override
+  String get openPakAddToCalendar => 'Add to calendar';
+
+  @override
+  String get openPakAllConsoles => 'All consoles';
+
+  @override
+  String get openPakAllGames => 'All games';
+
+  @override
+  String get openPakBackToDay => 'Back to day';
+
+  @override
+  String get openPakBackToMonth => 'Back to month';
+
+  @override
+  String get openPakBrowseOpenMaker => 'Browse OpenMaker';
+
+  @override
+  String get openPakCalendar => 'Calendar';
+
+  @override
+  String get openPakCancel => 'Cancel';
+
+  @override
+  String get openPakChooseAReminderBeforeSavingSaved =>
+      'Choose a reminder before saving. Saved events won’t update if the schedule changes.';
+
+  @override
+  String get openPakClearSearch => 'Clear search';
+
+  @override
+  String get openPakClose => 'Close';
+
+  @override
+  String get openPakCopyLink => 'Copy link';
+
+  @override
+  String get openPakCouldNotCopyTheCode => 'Could not copy the code.';
+
+  @override
+  String get openPakCouldNotLoadGamesTryRefresh =>
+      'Could not load games. Try Refresh.';
+
+  @override
+  String get openPakCouldNotOpenACalendarApp =>
+      'Could not open a calendar app.';
+
+  @override
+  String get openPakCouldNotOpenTheEventPage =>
+      'Could not open the event page.';
+
+  @override
+  String get openPakCouldNotOpenVideoCheckYour =>
+      'Could not open video. Check your connection.';
+
+  @override
+  String get openPakCourseHistoryBrowseOnly => 'Course history (browse only)';
+
+  @override
+  String get openPakCourseMakerTagOrID => 'Course, maker, tag or ID';
+
+  @override
+  String get openPakCupResults => 'Cup results';
+
+  @override
+  String get openPakDiscussions => 'Discussions';
+
+  @override
+  String get openPakEnds => 'Ends';
+
+  @override
+  String get openPakEventDetails => 'Event details';
+
+  @override
+  String get openPakEventEnded => 'Event ended';
+
+  @override
+  String get openPakFindAGameOrConsole => 'Find a game or console';
+
+  @override
+  String get openPakGames => 'Games';
+
+  @override
+  String get openPakHelpVideosPakka => 'Help videos · Pakka';
+
+  @override
+  String get openPakHideDetails => 'Hide details';
+
+  @override
+  String get openPakLinkCopied => 'Link copied';
+
+  @override
+  String get openPakLocalTime => 'Local time';
+
+  @override
+  String get openPakNextEvent => 'Next event';
+
+  @override
+  String get openPakNextMonth => 'Next month';
+
+  @override
+  String get openPakNoEventsOnThisDay => 'No events on this day.';
+
+  @override
+  String get openPakNoFeatureListYet => 'No feature list yet';
+
+  @override
+  String get openPakNoMatchingGames => 'No matching games.';
+
+  @override
+  String get openPakNoMatchingGuides => 'No matching guides.';
+
+  @override
+  String get openPakOpenComposer => 'Open composer';
+
+  @override
+  String get openPakOpenDiscussion => 'Open discussion';
+
+  @override
+  String get openPakOpenPakCommunitySignInIsUnavailable =>
+      'OpenPak Community sign-in is unavailable.';
+
+  @override
+  String get openPakPasteThisLinkIntoSubscribeBy =>
+      'Paste this link into Subscribe by URL in your calendar app. Changes appear when your app refreshes.';
+
+  @override
+  String get openPakPlayerCountsUnavailable => 'Player counts unavailable.';
+
+  @override
+  String get openPakPlayingNow => 'Playing now';
+
+  @override
+  String get openPakPreviousMonth => 'Previous month';
+
+  @override
+  String get openPakRefresh => 'Refresh';
+
+  @override
+  String get openPakScheduleUnavailableOrOutOfDate =>
+      'Schedule unavailable or out of date. Retry';
+
+  @override
+  String get openPakSearchOpenMaker => 'Search OpenMaker';
+
+  @override
+  String get openPakSearchGuides => 'Search guides';
+
+  @override
+  String get openPakSelectTheLinkAndCopyIt =>
+      'Select the link and copy it manually.';
+
+  @override
+  String get openPakShareToOpenVerse => 'Share to OpenVerse';
+
+  @override
+  String get openPakShowDiscussions => 'Show discussions';
+
+  @override
+  String get openPakStageRotation => 'Stage rotation';
+
+  @override
+  String get openPakStarts => 'Starts';
+
+  @override
+  String get openPakSubscribe => 'Subscribe';
+
+  @override
+  String get openPakToday => 'Today';
+
+  @override
+  String get openPakUseYourOpenPakAccountToFind =>
+      'Use your OpenPak account to find friends and join the conversation.';
+
+  @override
+  String openPakPlaying(String count) {
+    return '$count playing';
+  }
+
+  @override
+  String openPakLocalEvents(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count events',
+      one: '$count event',
+      zero: '0 events',
+    );
+    return 'Local time · $_temp0';
+  }
+
+  @override
+  String openPakDayEvents(String date, int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count events',
+      one: '$count event',
+      zero: '0 events',
+    );
+    return '$date, $_temp0';
+  }
+
+  @override
+  String openPakCupResultsUrl(String url) {
+    return 'Open $url for cup results.';
+  }
+
+  @override
+  String openPakCopyCode(String console) {
+    return 'Copy $console code';
+  }
+
+  @override
+  String openPakSubscribeTo(String game) {
+    return 'Subscribe to $game';
+  }
+
+  @override
+  String openPakViewCup(String edition) {
+    return 'View $edition cup on OpenKart';
+  }
+
+  @override
+  String openPakFeatureCount(String count, String total) {
+    return 'Supported features · $count of $total';
+  }
+
+  @override
+  String openPakBrowserLink(String url) {
+    return 'Open in a browser: $url';
+  }
+
+  @override
+  String get openPakShowCalendar => 'Show calendar';
+
+  @override
+  String get openPakShowGames => 'Show games';
+
+  @override
+  String get openPakReminders => '15-minute reminders';
+
+  @override
+  String get openPakViewSchedule => 'View OpenSplat schedule';
+
+  @override
+  String get openPakStatusLive => 'Live';
+
+  @override
+  String get openPakStatusBeta => 'Beta';
+
+  @override
+  String get openPakDiscussionLabel => 'Discussion';
+
+  @override
+  String get openPakLobbyRetrying => 'Sessions unavailable. Retrying shortly…';
+
+  @override
+  String get openPakLobbyConnected => 'Connected players';
+
+  @override
+  String get openPakLobbySessions => 'Game sessions';
+
+  @override
+  String get openPakLobbySeats => 'Seats taken';
+
+  @override
+  String get openPakLobbyServers => 'Servers responding';
+
+  @override
+  String get openPakLobbyTitle => 'Game lobbies';
+
+  @override
+  String openPakLobbyChecked(String time) {
+    return 'Checked $time';
+  }
+
+  @override
+  String get openPakLobbyPending =>
+      'Some servers haven’t reported yet. More sessions may be available.';
+
+  @override
+  String get openPakLobbySearch => 'Find a game';
+
+  @override
+  String get openPakLobbyAvailable => 'Open seats only';
+
+  @override
+  String get openPakLobbyFriends => 'With friends';
+
+  @override
+  String get openPakLobbyPublic => 'Public only';
+
+  @override
+  String get openPakLobbyClear => 'Clear filters';
+
+  @override
+  String get openPakLobbyUnavailable => 'Sessions unavailable';
+
+  @override
+  String get openPakLobbyNone => 'No sessions reported';
+
+  @override
+  String get openPakLobbyNoMatch => 'No matching sessions';
+
+  @override
+  String get openPakLobbyFull => 'Full';
+
+  @override
+  String get openPakLobbyOne => '1 open seat';
+
+  @override
+  String openPakLobbyMany(String count) {
+    return '$count open seats';
+  }
+
+  @override
+  String openPakLobbyPrivateCount(String count, String total) {
+    return 'Private · $count of $total players';
+  }
+
+  @override
+  String openPakLobbyPublicCount(String count, String total) {
+    return 'Public · $count of $total players';
+  }
+
+  @override
+  String openPakLobbyPlaying(String count) {
+    return 'Friends playing ($count)';
+  }
 }
 
 /// The translations for English, as used in the United Kingdom (`en_GB`).

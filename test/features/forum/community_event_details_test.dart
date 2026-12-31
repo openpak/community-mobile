@@ -1,3 +1,4 @@
+import 'package:fluxer_app/l10n/generated/fluxer_localizations.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:fluxer_app/features/forum/presentation/community_boards.dart';
@@ -24,6 +25,7 @@ void main() {
     );
     await tester.pumpWidget(
       const MaterialApp(
+        localizationsDelegates: FluxerLocalizations.localizationsDelegates,
         home: Scaffold(body: CommunityCalendar(events: [], loading: false)),
       ),
     );
@@ -48,6 +50,7 @@ void main() {
     final start = DateTime.now();
     await tester.pumpWidget(
       MaterialApp(
+        localizationsDelegates: FluxerLocalizations.localizationsDelegates,
         home: Scaffold(
           body: CommunityCalendar(
             loading: false,
@@ -129,78 +132,91 @@ void main() {
     expect(target('Splatoon 3', 's3/101'), isNull);
     expect(target('Splatoon 3', 'special/100'), isNull);
   });
-  testWidgets('only a current cup offers a code and a preview', (tester) async {
-    final messenger = tester.binding.defaultBinaryMessenger;
-    final copied = <String>[];
-    messenger.setMockMethodCallHandler(SystemChannels.platform, (call) async {
-      if (call.method == 'Clipboard.setData') {
-        copied.add(
-          (call.arguments as Map<Object?, Object?>)['text']! as String,
-        );
-      }
-      return null;
-    });
-    addTearDown(
-      () => messenger.setMockMethodCallHandler(SystemChannels.platform, null),
-    );
-    final now = DateTime.now();
-    const game = 'Mario Kart 8 Deluxe · Switch';
-    Future<void> render(bool stale, DateTime end) async {
-      await tester.pumpWidget(
-        MaterialApp(
-          home: Scaffold(
-            body: CommunityCalendar(
-              loading: false,
-              events: [
-                (
-                  game: game,
-                  id: '$game/42',
-                  title: 'Cup',
-                  start: now.subtract(const Duration(hours: 1)),
-                  end: end,
-                  detail: 'Tournament code 012345678901\n',
-                ),
-              ],
-              stale: stale,
+  for (final tag in 'en de es fr it ja ko nl pl pt ru'.split(' ')) {
+    testWidgets('only a current cup offers a code and a preview in $tag', (
+      tester,
+    ) async {
+      final strings = lookupFluxerLocalizations(Locale(tag));
+      final messenger = tester.binding.defaultBinaryMessenger;
+      final copied = <String>[];
+      messenger.setMockMethodCallHandler(SystemChannels.platform, (call) async {
+        if (call.method == 'Clipboard.setData') {
+          copied.add(
+            (call.arguments as Map<Object?, Object?>)['text']! as String,
+          );
+        }
+        return null;
+      });
+      addTearDown(
+        () => messenger.setMockMethodCallHandler(SystemChannels.platform, null),
+      );
+      final now = DateTime.now();
+      const game = 'Mario Kart 8 Deluxe · Switch';
+      Future<void> render(bool stale, DateTime end) async {
+        await tester.pumpWidget(
+          MaterialApp(
+            locale: Locale(tag),
+            supportedLocales: FluxerLocalizations.supportedLocales,
+            localizationsDelegates: FluxerLocalizations.localizationsDelegates,
+            home: Scaffold(
+              body: CommunityCalendar(
+                loading: false,
+                events: [
+                  (
+                    game: game,
+                    id: '$game/42',
+                    title: 'Cup',
+                    start: now.subtract(const Duration(hours: 1)),
+                    end: end,
+                    detail: 'Tournament code 012345678901\n',
+                  ),
+                ],
+                stale: stale,
+              ),
             ),
           ),
-        ),
+        );
+        await tester.pumpAndSettle();
+      }
+
+      final end = now.add(const Duration(hours: 1));
+      await render(false, end);
+      await tester.tap(find.text(strings.openPakToday));
+      await tester.pumpAndSettle();
+      await tester.scrollUntilVisible(
+        find.text(strings.openPakEventDetails),
+        150,
       );
       await tester.pumpAndSettle();
-    }
-
-    final end = now.add(const Duration(hours: 1));
-    await render(false, end);
-    await tester.tap(find.text('Today'));
-    await tester.pumpAndSettle();
-    await tester.scrollUntilVisible(find.text('Event details'), 150);
-    await tester.pumpAndSettle();
-    await tester.tap(find.text('Event details'));
-    await tester.pumpAndSettle();
-    final button = find.text('Copy Switch code');
-    expect(find.text('View Switch cup on OpenKart'), findsOneWidget);
-    final share = find.text('Share to OpenVerse');
-    await tester.ensureVisible(share);
-    await tester.pumpAndSettle();
-    await tester.tap(share);
-    await tester.pumpAndSettle();
-    expect(find.textContaining('Public · $game'), findsOneWidget);
-    expect(find.text('Open composer'), findsOneWidget);
-    await tester.tap(find.text('Cancel'));
-    await tester.pumpAndSettle();
-    expect(copied, isEmpty);
-    await tester.ensureVisible(button);
-    await tester.pumpAndSettle();
-    await tester.tap(button);
-    await tester.pumpAndSettle();
-    expect(copied, ['012345678901']);
-    await render(true, end);
-    expect(button, findsNothing);
-    expect(share, findsNothing);
-    await render(false, now);
-    expect(button, findsNothing);
-    expect(share, findsNothing);
-  });
+      await tester.tap(find.text(strings.openPakEventDetails));
+      await tester.pumpAndSettle();
+      expect(find.textContaining(strings.openPakLiveNow), findsWidgets);
+      final button = find.text(strings.openPakCopyCode('Switch'));
+      expect(find.text(strings.openPakViewCup('Switch')), findsOneWidget);
+      final share = find.text(strings.openPakShareToOpenVerse);
+      await tester.ensureVisible(share);
+      await tester.pumpAndSettle();
+      await tester.tap(share);
+      await tester.pumpAndSettle();
+      expect(find.text(strings.openPakShareReview(game)), findsOneWidget);
+      expect(find.text(strings.openPakOpenComposer), findsOneWidget);
+      await tester.tap(find.text(strings.openPakCancel));
+      await tester.pumpAndSettle();
+      expect(copied, isEmpty);
+      await tester.ensureVisible(button);
+      await tester.pumpAndSettle();
+      await tester.tap(button);
+      await tester.pumpAndSettle();
+      expect(copied, ['012345678901']);
+      expect(find.text(strings.openPakCodeCopied('Switch')), findsOneWidget);
+      await render(true, end);
+      expect(button, findsNothing);
+      expect(share, findsNothing);
+      await render(false, now);
+      expect(button, findsNothing);
+      expect(share, findsNothing);
+    });
+  }
   const channel = MethodChannel('org.openpak.community/calendar');
   testWidgets('same-name Challenge windows open and save independently', (
     tester,
@@ -231,6 +247,7 @@ void main() {
     ];
     await tester.pumpWidget(
       MaterialApp(
+        localizationsDelegates: FluxerLocalizations.localizationsDelegates,
         home: Scaffold(
           body: CommunityCalendar(
             events: rows.map((row) => parseEvent(row)!).toList(),
@@ -317,6 +334,7 @@ void main() {
       Future<void> render(DateTime finish, {bool stale = false}) async {
         await tester.pumpWidget(
           MaterialApp(
+            localizationsDelegates: FluxerLocalizations.localizationsDelegates,
             home: Scaffold(
               body: CommunityCalendar(
                 events: [
@@ -380,6 +398,7 @@ void main() {
     final end = DateTime.now();
     await tester.pumpWidget(
       MaterialApp(
+        localizationsDelegates: FluxerLocalizations.localizationsDelegates,
         home: Scaffold(
           body: CommunityCalendar(
             events: [

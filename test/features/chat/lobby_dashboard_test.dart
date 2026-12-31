@@ -1,3 +1,4 @@
+import 'package:fluxer_app/l10n/generated/fluxer_localizations.dart';
 import 'package:dio/dio.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -48,6 +49,7 @@ void main() {
       addTearDown(() => t.binding.setSurfaceSize(null));
       await t.pumpWidget(
         MaterialApp(
+          localizationsDelegates: FluxerLocalizations.localizationsDelegates,
           home: Scaffold(body: SessionBoard(data: parseSessions(snapshot))),
         ),
       );
@@ -94,6 +96,7 @@ void main() {
       });
       await t.pumpWidget(
         MaterialApp(
+          localizationsDelegates: FluxerLocalizations.localizationsDelegates,
           home: Scaffold(body: SessionBoard(data: data)),
         ),
       );
@@ -163,6 +166,7 @@ void main() {
             fluxerDioProvider.overrideWithValue(dio),
           ],
           child: const MaterialApp(
+            localizationsDelegates: FluxerLocalizations.localizationsDelegates,
             home: Scaffold(body: LobbyDashboard(user: 'me')),
           ),
         ),

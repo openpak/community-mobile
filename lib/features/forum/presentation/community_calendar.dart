@@ -81,27 +81,37 @@ class _CalendarState extends State<CommunityCalendar> {
       crossAxisAlignment: WrapCrossAlignment.center,
       spacing: 4,
       children: [
-        IconButton(
-          tooltip: 'Previous month',
-          onPressed: () =>
-              select(DateTime(day.year, day.month - 1), agenda: false),
-          icon: const Icon(Icons.chevron_left),
-        ),
-        Text(
-          DateFormat.yMMMM().format(day),
-          style: theme.textTheme.titleLarge?.copyWith(
-            fontWeight: FontWeight.bold,
-          ),
-        ),
-        IconButton(
-          tooltip: 'Next month',
-          onPressed: () =>
-              select(DateTime(day.year, day.month + 1), agenda: false),
-          icon: const Icon(Icons.chevron_right),
+        Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            IconButton(
+              tooltip: FluxerLocalizations.of(context).openPakPreviousMonth,
+              onPressed: () =>
+                  select(DateTime(day.year, day.month - 1), agenda: false),
+              icon: const Icon(Icons.chevron_left),
+            ),
+            Flexible(
+              child: Text(
+                DateFormat.yMMMM(
+                  Localizations.localeOf(context).toString(),
+                ).format(day),
+                textAlign: TextAlign.center,
+                style: theme.textTheme.titleLarge?.copyWith(
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
+            ),
+            IconButton(
+              tooltip: FluxerLocalizations.of(context).openPakNextMonth,
+              onPressed: () =>
+                  select(DateTime(day.year, day.month + 1), agenda: false),
+              icon: const Icon(Icons.chevron_right),
+            ),
+          ],
         ),
         OutlinedButton(
           onPressed: () => select(DateUtils.dateOnly(now)),
-          child: const Text('Today'),
+          child: Text(FluxerLocalizations.of(context).openPakToday),
         ),
         TextButton.icon(
           onPressed: () => showDialog<void>(
@@ -109,7 +119,7 @@ class _CalendarState extends State<CommunityCalendar> {
             builder: (_) => _ScheduleSubscription(filter),
           ),
           icon: const Icon(Icons.calendar_today),
-          label: const Text('Subscribe'),
+          label: Text(FluxerLocalizations.of(context).openPakSubscribe),
         ),
         TextButton.icon(
           onPressed: () async {
@@ -123,19 +133,28 @@ class _CalendarState extends State<CommunityCalendar> {
             }
             if (context.mounted) {
               ScaffoldMessenger.of(context).showSnackBar(
-                SnackBar(content: SelectableText('Open $url for cup results.')),
+                SnackBar(
+                  content: SelectableText(
+                    FluxerLocalizations.of(
+                      context,
+                    ).openPakCupResultsUrl(url.toString()),
+                  ),
+                ),
               );
             }
           },
           icon: const Icon(Icons.emoji_events_outlined),
-          label: const Text('Cup results'),
+          label: Text(FluxerLocalizations.of(context).openPakCupResults),
         ),
         if (games.isNotEmpty)
           DropdownButton<String>(
             isExpanded: true,
             value: filter ?? '',
             items: [
-              const DropdownMenuItem(value: '', child: Text('All games')),
+              DropdownMenuItem(
+                value: '',
+                child: Text(FluxerLocalizations.of(context).openPakAllGames),
+              ),
               for (final name in games)
                 DropdownMenuItem(
                   value: name,
@@ -161,13 +180,10 @@ class _CalendarState extends State<CommunityCalendar> {
             TableRow(
               children: [
                 for (final label in [
-                  'Mon',
-                  'Tue',
-                  'Wed',
-                  'Thu',
-                  'Fri',
-                  'Sat',
-                  'Sun',
+                  for (var index = 0; index < 7; index++)
+                    DateFormat.E(
+                      Localizations.localeOf(context).toString(),
+                    ).format(DateTime(2024, 1, index + 1)),
                 ])
                   Padding(
                     padding: const EdgeInsets.symmetric(vertical: 10),
@@ -202,8 +218,13 @@ class _CalendarState extends State<CommunityCalendar> {
 
                           return Semantics(
                             selected: selected,
-                            label:
-                                '${DateFormat.yMMMMd().format(d)}, ${hits.length} events',
+                            label: FluxerLocalizations.of(context)
+                                .openPakDayEvents(
+                                  DateFormat.yMMMMd(
+                                    Localizations.localeOf(context).toString(),
+                                  ).format(d),
+                                  hits.length,
+                                ),
                             child: Padding(
                               padding: const EdgeInsets.all(2),
                               child: Material(
@@ -336,22 +357,26 @@ class _CalendarState extends State<CommunityCalendar> {
     );
     final details = <Widget>[
       Text(
-        DateFormat.MMMMEEEEd().format(day),
+        DateFormat.MMMMEEEEd(
+          Localizations.localeOf(context).toString(),
+        ).format(day),
         style: theme.textTheme.titleLarge?.copyWith(
           fontWeight: FontWeight.bold,
         ),
       ),
       Text(
-        'Local time  ·  ${agenda.length} ${agenda.length == 1 ? "event" : "events"}',
+        FluxerLocalizations.of(context).openPakLocalEvents(agenda.length),
         style: theme.textTheme.labelMedium,
       ),
       const SizedBox(height: 12),
       if (agenda.isEmpty && !widget.loading) ...[
-        const Text('No events on this day.'),
+        Text(FluxerLocalizations.of(context).openPakNoEventsOnThisDay),
         if (next != null)
           TextButton(
             onPressed: () => select(DateUtils.dateOnly(next.start)),
-            child: Text('Next event · ${DateFormat.MMMd().format(next.start)}'),
+            child: Text(
+              '${FluxerLocalizations.of(context).openPakNextEvent} · ${DateFormat.MMMd(Localizations.localeOf(context).toString()).format(next.start)}',
+            ),
           ),
       ],
       for (final e in activeEvent == null ? agenda : [activeEvent])
@@ -388,7 +413,9 @@ class _CalendarState extends State<CommunityCalendar> {
                 onPressed: back,
                 icon: const Icon(Icons.arrow_back),
                 label: Text(
-                  activeEvent == null ? 'Back to month' : 'Back to day',
+                  activeEvent == null
+                      ? FluxerLocalizations.of(context).openPakBackToMonth
+                      : FluxerLocalizations.of(context).openPakBackToDay,
                 ),
               ),
             ),
@@ -505,11 +532,15 @@ class _AgendaItemState extends State<_AgendaItem> {
         calendarDestination(widget.event) != target) {
       return;
     }
-    var message = 'Could not open the event page.';
+    var message = FluxerLocalizations.of(
+      context,
+    ).openPakCouldNotOpenTheEventPage;
     try {
       if (copy) {
+        message = FluxerLocalizations.of(
+          context,
+        ).openPakCodeCopied(target.console!);
         await Clipboard.setData(ClipboardData(text: target.code!));
-        message = '${target.console} code copied';
       } else if (await launchUrl(
         share ? target.composer! : target.url,
         mode: LaunchMode.externalApplication,
@@ -518,7 +549,7 @@ class _AgendaItemState extends State<_AgendaItem> {
       }
     } on Exception {
       if (copy) {
-        message = 'Could not copy the code.';
+        message = FluxerLocalizations.of(context).openPakCouldNotCopyTheCode;
       }
     }
     if (mounted) {
@@ -532,20 +563,22 @@ class _AgendaItemState extends State<_AgendaItem> {
     final approved = await showDialog<bool>(
       context: context,
       builder: (context) => AlertDialog(
-        title: const Text('Share to OpenVerse'),
+        title: Text(FluxerLocalizations.of(context).openPakShareToOpenVerse),
         content: SingleChildScrollView(
           child: Text(
-            'Public · ${widget.event.game}\n\nReview the event link and write a new post. Chat and room details stay here.',
+            FluxerLocalizations.of(
+              context,
+            ).openPakShareReview(widget.event.game),
           ),
         ),
         actions: [
           TextButton(
             onPressed: () => Navigator.pop(context, false),
-            child: const Text('Cancel'),
+            child: Text(FluxerLocalizations.of(context).openPakCancel),
           ),
           TextButton(
             onPressed: () => Navigator.pop(context, true),
-            child: const Text('Open composer'),
+            child: Text(FluxerLocalizations.of(context).openPakOpenComposer),
           ),
         ],
       ),
@@ -583,7 +616,11 @@ class _AgendaItemState extends State<_AgendaItem> {
     setState(() => opening = false);
     if (!opened) {
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('Could not open a calendar app.')),
+        SnackBar(
+          content: Text(
+            FluxerLocalizations.of(context).openPakCouldNotOpenACalendarApp,
+          ),
+        ),
       );
     }
   }
@@ -595,9 +632,11 @@ class _AgendaItemState extends State<_AgendaItem> {
     final destination = calendarDestination(e);
     final theme = Theme.of(context);
     final active = !now.isBefore(e.start) && now.isBefore(e.end);
-    final formatter = DateFormat(
-      DateUtils.isSameDay(e.start, e.end) ? 'HH:mm' : 'MMM d, HH:mm',
-    );
+    final locale = Localizations.localeOf(context).toString();
+    final formatter = DateUtils.isSameDay(e.start, e.end)
+        ? DateFormat.Hm(locale)
+        : DateFormat.MMMd(locale).add_Hm();
+    final times = '${formatter.format(e.start)} – ${formatter.format(e.end)}';
 
     final expanded = widget.expanded;
     return Container(
@@ -620,7 +659,9 @@ class _AgendaItemState extends State<_AgendaItem> {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      '${active ? "Live now  ·  " : ""}${formatter.format(e.start)} – ${formatter.format(e.end)}',
+                      active
+                          ? '${FluxerLocalizations.of(context).openPakLiveNow}  ·  $times'
+                          : times,
                       style: theme.textTheme.labelMedium?.copyWith(
                         fontWeight: FontWeight.bold,
                       ),
@@ -647,7 +688,13 @@ class _AgendaItemState extends State<_AgendaItem> {
                       children: [
                         Expanded(
                           child: Text(
-                            expanded ? 'Hide details' : 'Event details',
+                            expanded
+                                ? FluxerLocalizations.of(
+                                    context,
+                                  ).openPakHideDetails
+                                : FluxerLocalizations.of(
+                                    context,
+                                  ).openPakEventDetails,
                             style: theme.textTheme.labelLarge?.copyWith(
                               color: theme.colorScheme.primary,
                             ),
@@ -681,43 +728,69 @@ class _AgendaItemState extends State<_AgendaItem> {
                       Text(game.console, style: theme.textTheme.labelLarge),
                     ],
                     Text(
-                      'Starts · ${DateFormat.yMMMd().add_Hm().format(e.start)}',
+                      '${FluxerLocalizations.of(context).openPakStarts} · ${DateFormat.yMMMd(Localizations.localeOf(context).toString()).add_Hm().format(e.start)}',
                     ),
-                    Text('Ends · ${DateFormat.yMMMd().add_Hm().format(e.end)}'),
+                    Text(
+                      '${FluxerLocalizations.of(context).openPakEnds} · ${DateFormat.yMMMd(Localizations.localeOf(context).toString()).add_Hm().format(e.end)}',
+                    ),
                     if (destination != null &&
                         !widget.stale &&
                         now.isBefore(e.end)) ...[
                       TextButton(
                         onPressed: () => useDestination(destination),
-                        child: Text(destination.label),
+                        child: Text(
+                          destination.console == null
+                              ? FluxerLocalizations.of(
+                                  context,
+                                ).openPakViewSchedule
+                              : FluxerLocalizations.of(
+                                  context,
+                                ).openPakViewCup(destination.console!),
+                        ),
                       ),
-                      if (e.game == 'Splatoon 3' && e.title == 'Stage rotation')
+                      if (e.game == 'Splatoon 3' &&
+                          e.title ==
+                              FluxerLocalizations.of(
+                                context,
+                              ).openPakStageRotation)
                         RotationSquads(slot: e.id, end: e.end),
                       if (destination.composer != null)
                         TextButton(
                           onPressed: () => reviewDraft(destination),
-                          child: const Text('Share to OpenVerse'),
+                          child: Text(
+                            FluxerLocalizations.of(
+                              context,
+                            ).openPakShareToOpenVerse,
+                          ),
                         ),
                       if (destination.code != null)
                         OutlinedButton.icon(
                           onPressed: () =>
                               useDestination(destination, copy: true),
                           icon: const Icon(Icons.copy),
-                          label: Text('Copy ${destination.console} code'),
+                          label: Text(
+                            FluxerLocalizations.of(
+                              context,
+                            ).openPakCopyCode(destination.console ?? ''),
+                          ),
                         ),
                     ],
                     if (!now.isBefore(e.end))
-                      const Text('Event ended')
+                      Text(FluxerLocalizations.of(context).openPakEventEnded)
                     else if (!kIsWeb &&
                         defaultTargetPlatform == TargetPlatform.android) ...[
                       const SizedBox(height: 10),
                       OutlinedButton.icon(
                         onPressed: widget.stale || opening ? null : addEvent,
                         icon: const Icon(Icons.event_available),
-                        label: const Text('Add to calendar'),
+                        label: Text(
+                          FluxerLocalizations.of(context).openPakAddToCalendar,
+                        ),
                       ),
                       Text(
-                        'Choose a reminder before saving. Saved events won’t update if the schedule changes.',
+                        FluxerLocalizations.of(
+                          context,
+                        ).openPakChooseAReminderBeforeSavingSaved,
                         style: theme.textTheme.bodySmall,
                       ),
                     ],
@@ -758,9 +831,9 @@ class _ScheduleSubscriptionState extends State<_ScheduleSubscription> {
     String message;
     try {
       await Clipboard.setData(ClipboardData(text: url));
-      message = 'Link copied';
+      message = FluxerLocalizations.of(context).openPakLinkCopied;
     } on Exception {
-      message = 'Select the link and copy it manually.';
+      message = FluxerLocalizations.of(context).openPakSelectTheLinkAndCopyIt;
     }
     if (mounted && url == link) {
       setState(() => feedback = message);
@@ -770,17 +843,21 @@ class _ScheduleSubscriptionState extends State<_ScheduleSubscription> {
   @override
   Widget build(BuildContext context) => AlertDialog(
     scrollable: true,
-    title: Text('Subscribe to ${widget.game ?? 'all games'}'),
+    title: Text(
+      FluxerLocalizations.of(context).openPakSubscribeTo(
+        widget.game ?? FluxerLocalizations.of(context).openPakAllGames,
+      ),
+    ),
     content: Column(
       mainAxisSize: MainAxisSize.min,
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        const Text(
-          'Paste this link into Subscribe by URL in your calendar app. Changes appear when your app refreshes.',
+        Text(
+          FluxerLocalizations.of(context).openPakPasteThisLinkIntoSubscribeBy,
         ),
         CheckboxListTile(
           contentPadding: EdgeInsets.zero,
-          title: const Text('15-minute reminders'),
+          title: Text(FluxerLocalizations.of(context).openPakReminders),
           value: remind,
           onChanged: (value) => setState(() {
             remind = value ?? false;
@@ -795,9 +872,12 @@ class _ScheduleSubscriptionState extends State<_ScheduleSubscription> {
     actions: [
       TextButton(
         onPressed: () => Navigator.pop(context),
-        child: const Text('Close'),
+        child: Text(FluxerLocalizations.of(context).openPakClose),
       ),
-      FilledButton(onPressed: copy, child: const Text('Copy link')),
+      FilledButton(
+        onPressed: copy,
+        child: Text(FluxerLocalizations.of(context).openPakCopyLink),
+      ),
     ],
   );
 }

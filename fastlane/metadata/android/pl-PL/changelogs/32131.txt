@@ -1,0 +1,1 @@
+Kalendarz, gry i lobby obsługują teraz 11 języków. Na małych ekranach strzałki zmiany miesiąca pozostają w jednym wierszu.

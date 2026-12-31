@@ -86,7 +86,7 @@ class SsoLoginPanel extends ConsumerWidget {
         ),
         SizedBox(height: context.layout.s6),
         Text(
-          'Use your OpenPak account to find friends and join the conversation.',
+          FluxerLocalizations.of(context).openPakUseYourOpenPakAccountToFind,
           textAlign: TextAlign.center,
           style: context.textStyles.bodySmall.copyWith(
             color: context.colors.textTertiary,

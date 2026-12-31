@@ -78,7 +78,7 @@ decode on its own while MediaKit fails to resolve its Android files directory.
 
 ## Catalogue updates
 
-Use a source-only tag such as `fdroid-community-v2026.12.201` after verifying the
+Use a source-only tag such as `fdroid-community-v2026.12.202` after verifying the
 Android version name and code against the finished APK. Keep the listing,
 screenshots and versioned release notes under `fastlane/metadata/android/en-US`.
 Submit only `metadata/org.openpak.community.yml` to fdroiddata.
@@ -88,14 +88,14 @@ checkout and inspect the resulting recipe before requesting inclusion.
 ### Architecture-specific downloads
 
 The F-Droid template builds one package per architecture. The ordinary
-local build still produces a universal APK. For base version code 3212,
+local build still produces a universal APK. For base version code 3213,
 the catalogue uses the following mapping.
 
 | Flutter target | Android ABI | Version code |
 | --- | --- | --- |
-| android-arm | armeabi-v7a | 32121 |
-| android-arm64 | arm64-v8a | 32122 |
-| android-x64 | x86_64 | 32123 |
+| android-arm | armeabi-v7a | 32131 |
+| android-arm64 | arm64-v8a | 32132 |
+| android-x64 | x86_64 | 32133 |
 
 Keep the targets in that order. Each code is ten times the base plus
 the row number, so every new group sorts above the preceding one.
@@ -109,3 +109,18 @@ The source template uses the release tag. In fdroiddata, replace all three
 commit fields with the full Git SHA resolved from that tag. Keep the tag
 pattern for update discovery. Check each resulting APK with aapt and
 verify its native libraries, release notes and UnifiedPush receiver.
+
+## Interface and listing translations
+
+Edit the ARB resources in `lib/l10n`. The English template defines
+the placeholders for player totals, dates and links. Keep technical
+identifiers and player-provided text unchanged. Run `flutter gen-l10n`
+and `dart format lib/l10n/generated`, then run
+`flutter test test/features/forum/openpak_language_test.dart` and
+the community board and event detail tests. Run `python3 tool/check_support.py`
+to check support links.
+
+Keep the short description, full description and release notes for each
+architecture under `fastlane/metadata/android/<locale>`. The catalogue
+uses en-US, de-DE, es-ES, fr-FR, it-IT, ja-JP, ko-KR, nl-NL, pl-PL, pt-PT
+and ru-RU. The app also retains its existing regional language choices.

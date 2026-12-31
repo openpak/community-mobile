@@ -1,3 +1,4 @@
+import 'package:fluxer_app/l10n/generated/fluxer_localizations.dart';
 import 'dart:async';
 import 'dart:convert';
 
@@ -158,7 +159,11 @@ class _ScheduleState extends State<PakkaSchedule> {
       if (failed)
         TextButton(
           onPressed: refresh,
-          child: const Text('Schedule unavailable or out of date. Retry'),
+          child: Text(
+            FluxerLocalizations.of(
+              context,
+            ).openPakScheduleUnavailableOrOutOfDate,
+          ),
         ),
       Expanded(
         child: CommunityCalendar(
@@ -332,8 +337,8 @@ class _GamesState extends State<CommunityGames> {
     error: !failed
         ? null
         : titles == null
-        ? 'Could not load games. Try Refresh.'
-        : 'Player counts unavailable.',
+        ? FluxerLocalizations.of(context).openPakCouldNotLoadGamesTryRefresh
+        : FluxerLocalizations.of(context).openPakPlayerCountsUnavailable,
     refresh: () {
       titles = null;
       unawaited(refresh());
@@ -382,8 +387,10 @@ class _GuideVideosState extends State<GuideVideos> {
     }
     if (mounted) {
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(
-          content: Text('Could not open video. Check your connection.'),
+        SnackBar(
+          content: Text(
+            FluxerLocalizations.of(context).openPakCouldNotOpenVideoCheckYour,
+          ),
         ),
       );
     }
@@ -401,7 +408,7 @@ class _GuideVideosState extends State<GuideVideos> {
       padding: const EdgeInsets.all(12),
       children: [
         Text(
-          'Help videos · Pakka',
+          FluxerLocalizations.of(context).openPakHelpVideosPakka,
           style: Theme.of(context).textTheme.titleLarge,
         ),
         DropdownButton<String>(
@@ -425,13 +432,13 @@ class _GuideVideosState extends State<GuideVideos> {
           controller: search,
           textInputAction: TextInputAction.search,
           decoration: InputDecoration(
-            labelText: 'Search guides',
+            labelText: FluxerLocalizations.of(context).openPakSearchGuides,
             prefixIcon: const Icon(Icons.search),
             border: const OutlineInputBorder(),
             suffixIcon: search.text.isEmpty
                 ? null
                 : IconButton(
-                    tooltip: 'Clear search',
+                    tooltip: FluxerLocalizations.of(context).openPakClearSearch,
                     icon: const Icon(Icons.clear),
                     onPressed: () => setState(search.clear),
                   ),
@@ -441,9 +448,11 @@ class _GuideVideosState extends State<GuideVideos> {
         if (matches.isEmpty)
           Semantics(
             liveRegion: true,
-            child: const Padding(
-              padding: EdgeInsets.all(16),
-              child: Text('No matching guides.'),
+            child: Padding(
+              padding: const EdgeInsets.all(16),
+              child: Text(
+                FluxerLocalizations.of(context).openPakNoMatchingGuides,
+              ),
             ),
           ),
         for (final guide in matches)

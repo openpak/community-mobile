@@ -1,0 +1,1 @@
+Connectez-vous avec OpenPak pour envoyer des messages privés, rejoindre des salons communautaires, parcourir les jeux et consulter le calendrier des événements. Les notifications Android utilisent un distributeur UnifiedPush tel que ntfy. Pour obtenir de l’aide, rendez-vous sur https://openpak.org/help.

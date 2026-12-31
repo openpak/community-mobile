@@ -80,28 +80,27 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
 
   @override
   String instanceUnavailableTitle(String domain) {
-    return 'Can\'t reach $domain';
+    return '$domain에 연결할 수 없습니다';
   }
 
   @override
-  String get instanceUnavailableBody =>
-      'OpenPak will keep trying to reconnect.';
+  String get instanceUnavailableBody => 'OpenPak이 계속 다시 연결을 시도합니다.';
 
   @override
-  String get instanceMaintenanceTitle => 'Down for maintenance';
+  String get instanceMaintenanceTitle => '점검 중';
 
   @override
   String instanceMaintenanceBody(String domain) {
-    return '$domain is undergoing maintenance. OpenPak reconnects on its own once it\'s back.';
+    return '$domain이(가) 점검 중입니다. 점검이 끝나면 OpenPak이 자동으로 다시 연결됩니다.';
   }
 
   @override
   String instanceMaintenanceExpectedBack(String time) {
-    return 'Expected back around $time.';
+    return '예상 복구 시간: $time경.';
   }
 
   @override
-  String get instanceMaintenanceDetails => 'View maintenance details';
+  String get instanceMaintenanceDetails => '점검 세부 정보 보기';
 
   @override
   String get gatewayReconnectingToast => '다시 연결 중…';
@@ -287,7 +286,7 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
 
   @override
   String nagbarGuildMfaRequirement(String communityName) {
-    return 'Moderation actions in $communityName require two-factor authentication. Enable 2FA to kick, ban, time out, or delete messages here.';
+    return '$communityName에서 관리 작업을 수행하려면 2단계 인증이 필요합니다. 추방, 차단, 타임아웃 또는 메시지 삭제를 하려면 2단계 인증을 활성화하세요.';
   }
 
   @override
@@ -315,23 +314,22 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
   String get logInWithPasskey => '보안 키로 로그인';
 
   @override
-  String get signInWithBrowser => 'Sign in with your browser';
+  String get signInWithBrowser => '브라우저로 로그인';
 
   @override
   String get signInWithBrowserPasskeyHint =>
-      'To use a passkey on this instance, sign in with your browser.';
+      '이 인스턴스에서 패스키를 사용하려면 브라우저로 로그인하세요.';
 
   @override
-  String get browserSignInFailed =>
-      'Couldn\'t sign in with your browser. Try again.';
+  String get browserSignInFailed => '브라우저로 로그인하지 못했습니다. 다시 시도해 주세요.';
 
   @override
   String get signInFinishInBrowser =>
-      'Finish signing in in your browser. This window closes when you\'re done.';
+      '브라우저에서 로그인을 완료해 주세요. 완료되면 이 창은 자동으로 닫힙니다.';
 
   @override
   String get signInBrowserOpenFailed =>
-      'Couldn\'t open your browser. Set a default browser and try again.';
+      '브라우저를 열지 못했습니다. 기본 브라우저를 설정한 후 다시 시도해 주세요.';
 
   @override
   String loginLegalAgreement(String links) {
@@ -371,16 +369,16 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
 
   @override
   String loginHeading(String productName) {
-    return 'Sign in to $productName';
+    return '$productName에 로그인';
   }
 
   @override
   String loginNewAccountPrompt(String productName) {
-    return 'New to $productName? ';
+    return '$productName이(가) 처음이신가요? ';
   }
 
   @override
-  String get loginCreateAccountLink => 'Create an account';
+  String get loginCreateAccountLink => '계정 만들기';
 
   @override
   String get orDivider => '또는';
@@ -456,7 +454,7 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
 
   @override
   String get mfaPasskeyUnavailableOnLinux =>
-      'This app can\'t use passkeys on Linux, and your account has no other verification method. Add an authenticator app to your account on another device, then sign in here with its code.';
+      '이 앱은 Linux에서 패스키를 사용할 수 없으며, 계정에 다른 인증 수단이 설정되어 있지 않습니다. 다른 기기에서 계정에 인증 앱을 추가한 뒤 해당 코드로 로그인해 주세요.';
 
   @override
   String get mfaUseSecurityKey => '보안 키/패스키로 시도하기';
@@ -502,7 +500,7 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
   String get profileTabMenuSwitchAccounts => '계정 전환';
 
   @override
-  String get profileTabMenuFriends => 'Friends';
+  String get profileTabMenuFriends => '친구';
 
   @override
   String get statusChangeSheetTitle => '상태 설정';
@@ -1343,7 +1341,7 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
   String get incomingVoiceCallTitle => '수신 음성 통화';
 
   @override
-  String get incomingVoiceCallSubtitle => 'Voice call';
+  String get incomingVoiceCallSubtitle => '음성 통화';
 
   @override
   String get incomingVoiceCallAccept => '수락';
@@ -1355,10 +1353,10 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
   String get incomingVoiceCallLabel => '수신 전화';
 
   @override
-  String get incomingVoiceCallNotificationChannel => 'Incoming calls';
+  String get incomingVoiceCallNotificationChannel => '수신 통화';
 
   @override
-  String get missedVoiceCallNotificationChannel => 'Missed calls';
+  String get missedVoiceCallNotificationChannel => '부재중 통화';
 
   @override
   String get incomingVoiceCallIgnore => '무시';
@@ -1650,7 +1648,7 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
   String get emojiAutocompleteDefaultLabel => '기본 이모티콘';
 
   @override
-  String get messageEmojiTooltipHint => 'Click to learn more';
+  String get messageEmojiTooltipHint => '클릭하여 자세히 보기';
 
   @override
   String emojiInfoDefaultDescription(String productName) {
@@ -2084,7 +2082,7 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
 
   @override
   String get aboutMePlaceholder =>
-      'Doc, I\'m from the future. I came here in a time machine that you invented. Now, I need your help to get back to the year 1985.';
+      '박사님, 전 미래에서 왔어요. 박사님이 발명하신 타임머신을 타고 여기까지 왔답니다. 이제 1985년으로 돌아갈 수 있게 도와주세요.';
 
   @override
   String get emojiPickerTitle => '이모티콘';
@@ -2310,7 +2308,7 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
 
   @override
   String get sudoPasskeyUnavailableOnLinux =>
-      'This app can\'t use passkeys on Linux. Confirm this action on the web or on another device instead.';
+      '이 앱은 Linux에서 패스키를 사용할 수 없습니다. 대신 웹이나 다른 기기에서 이 작업을 확인해 주세요.';
 
   @override
   String get securityAccountTitle => '계정';
@@ -3747,8 +3745,8 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count people are typing...',
-      one: '$count person is typing...',
+      other: '$count명이 입력 중...',
+      one: '$count명이 입력 중...',
     );
     return '$_temp0';
   }
@@ -4064,17 +4062,17 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
 
   @override
   String slowmodeDurationSeconds(int count) {
-    return '$count sec';
+    return '$count초';
   }
 
   @override
   String slowmodeDurationMinutes(int count) {
-    return '$count min';
+    return '$count분';
   }
 
   @override
   String slowmodeDurationHours(int count) {
-    return '$count hr';
+    return '$count시간';
   }
 
   @override
@@ -4082,8 +4080,8 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count days',
-      one: '1 day',
+      other: '$count일',
+      one: '1일',
     );
     return '$_temp0';
   }
@@ -4427,7 +4425,7 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
 
   @override
   String matureContentIosWebOptInInstanceBody(String webAddress) {
-    return 'Turn on age-restricted communities and channels at $webAddress in your browser or in the desktop app. They stay hidden in the iOS app until you do.';
+    return '브라우저나 데스크톱 앱의 $webAddress에서 연령 제한 커뮤니티와 채널을 활성화하세요. 활성화하기 전까지는 iOS 앱에서 숨겨집니다.';
   }
 
   @override
@@ -4453,56 +4451,55 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
 
   @override
   String get ageRangeUnderMinimumBodyGoogle =>
-      'The age range shared by your Google Account is under 13. OpenPak is only for people aged 13 and over.';
+      'Google 계정을 통해 공유된 연령대가 만 13세 미만입니다. OpenPak은 만 13세 이상만 이용할 수 있습니다.';
 
   @override
   String get ageRangeUnlockUnderAdult =>
-      'Mature content stays off because the age range on your Apple Account is under 18. The age range stays on this device and isn\'t sent to OpenPak.';
+      'Apple 계정의 연령대가 만 18세 미만이므로 성인 콘텐츠가 꺼진 상태로 유지됩니다. 연령대 정보는 이 기기에만 보관되며 OpenPak으로 전송되지 않습니다.';
 
   @override
   String get ageRangeUnlockUnderAdultGoogle =>
-      'Mature content stays off because the age range on your Google Account is under 18. The age range stays on this device and isn\'t sent to OpenPak.';
+      'Google 계정의 연령대가 만 18세 미만이므로 성인 콘텐츠가 꺼진 상태로 유지됩니다. 연령대 정보는 이 기기에만 보관되며 OpenPak으로 전송되지 않습니다.';
 
   @override
-  String get matureMediaBlurSkipTitle =>
-      'Show images and videos in 18+ channels without the blur';
+  String get matureMediaBlurSkipTitle => '18+ 채널의 이미지 및 동영상을 흐림 처리 없이 표시';
 
   @override
   String get matureMediaBlurSkipBody =>
-      'In some countries, images and videos in 18+ channels start blurred and you tap each one to show it. To skip the tapping, you can share the age range on your Apple Account. OpenPak only gets the age range if it\'s 18 or over. An age range under 18 stays on this device.';
+      '일부 국가에서는 18+ 채널의 이미지와 동영상이 기본적으로 흐리게 표시되며 각 항목을 탭해야 볼 수 있습니다. 매번 탭하지 않으려면 Apple 계정의 연령대를 공유할 수 있습니다. OpenPak은 만 18세 이상인 경우에만 연령대 정보를 받으며, 만 18세 미만인 경우 이 기기에만 보관됩니다.';
 
   @override
   String get matureMediaBlurSkipBodyGoogle =>
-      'In some countries, images and videos in 18+ channels start blurred and you tap each one to show it. To skip the tapping, you can share the age range on your Google Account. OpenPak only gets the age range if it\'s 18 or over. An age range under 18 stays on this device.';
+      '일부 국가에서는 18+ 채널의 이미지와 동영상이 기본적으로 흐리게 표시되며 각 항목을 탭해야 볼 수 있습니다. 매번 탭하지 않으려면 Google 계정의 연령대를 공유할 수 있습니다. OpenPak은 만 18세 이상인 경우에만 연령대 정보를 받으며, 만 18세 미만인 경우 이 기기에만 보관됩니다.';
 
   @override
-  String get matureMediaBlurSkipHelpLink => 'Learn more about 18+ content';
+  String get matureMediaBlurSkipHelpLink => '18+ 콘텐츠에 대해 자세히 알아보기';
 
   @override
-  String get matureMediaBlurSkipButton => 'Share age range';
+  String get matureMediaBlurSkipButton => '연령대 공유';
 
   @override
   String get matureMediaBlurSkipFailed =>
-      'OpenPak couldn\'t use your age range. Please try again later.';
+      'OpenPak에서 연령대 정보를 사용할 수 없습니다. 나중에 다시 시도해 주세요.';
 
   @override
   String get matureMediaBlurSkipSourceNotVerified =>
-      'Google hasn\'t verified the age on your Google Account, so OpenPak can\'t use it to skip the blur. You can still tap each image or video to show it.';
+      'Google에서 Google 계정의 연령을 확인하지 않았으므로 OpenPak에서 흐림 처리를 건너뛸 수 없습니다. 각 이미지나 동영상을 탭하여 계속 확인할 수 있습니다.';
 
   @override
   String get matureMediaBlurSkipInstallFromPlayHint =>
-      'Sharing the age range on your Google Account needs the copy of OpenPak from Google Play.';
+      'Google 계정의 연령대를 공유하려면 Google Play에서 설치한 OpenPak 앱이 필요합니다.';
 
   @override
   String get matureMediaBlurSkipFinishInPlayHint =>
-      'Google Play needs one more step before it can share an age range. Open the Play Store to finish it, then come back and press \"Share age range\" again.';
+      '연령대를 공유하기 전에 Google Play에서 한 단계를 더 완료해야 합니다. Play 스토어를 열어 절차를 마친 뒤 돌아와서 \"연령대 공유\"를 다시 누르세요.';
 
   @override
-  String get communityAdultsOnlyMessage => 'This community is for adults only.';
+  String get communityAdultsOnlyMessage => '이 커뮤니티는 성인 전용입니다.';
 
   @override
   String get ageRangeUnlockDateOfBirthRequired =>
-      'Your account needs a date of birth before OpenPak can use your age range.';
+      'OpenPak에서 연령대 정보를 사용하려면 먼저 계정에 생년월일이 등록되어 있어야 합니다.';
 
   @override
   String get matureContentProceedButton => '계속하기';
@@ -4750,30 +4747,30 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
 
   @override
   String get connectionsEmptyDescriptionAccounts =>
-      'Link your accounts or verify domain ownership to display them on your profile.';
+      '계정을 연결하거나 도메인 소유권을 인증하여 프로필에 표시하세요.';
 
   @override
   String connectionsAddProviderAriaLabel(String providerName) {
-    return 'Add $providerName connection';
+    return '$providerName 연결 추가';
   }
 
   @override
   String connectionConnectWithProvider(String providerName) {
-    return 'Connect with $providerName';
+    return '$providerName 연결하기';
   }
 
   @override
   String connectionProviderInstructions(String providerName) {
-    return '$providerName opens in your browser. Sign in there to connect your account.';
+    return '브라우저에서 $providerName 페이지가 열립니다. 해당 페이지에서 로그인하여 계정을 연결하세요.';
   }
 
   @override
   String connectionProviderAuthorizeFailed(String providerName) {
-    return 'Couldn\'t start $providerName authorization.';
+    return '$providerName 인증을 시작하지 못했습니다.';
   }
 
   @override
-  String get connectionUnavailable => 'No longer available';
+  String get connectionUnavailable => '더 이상 사용할 수 없음';
 
   @override
   String get lookAndFeelThemeSectionTitle => '테마';
@@ -4832,12 +4829,11 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
       '시스템 테마는 이 기기에서 시스템의 기본 설정을 추적하기 위해 동기화를 자동으로 비활성화합니다.';
 
   @override
-  String get lookAndFeelUseSystemDynamicColorsLabel =>
-      'Use Material You colors';
+  String get lookAndFeelUseSystemDynamicColorsLabel => 'Material You 색상 사용';
 
   @override
   String get lookAndFeelUseSystemDynamicColorsDescription =>
-      'Tint the theme with your device\'s system colors.';
+      '기기의 시스템 색상으로 테마 색조를 맞춥니다.';
 
   @override
   String get lookAndFeelThemeSyncFailed => '테마를 계정으로 동기화할 수 없습니다. 다시 시도해 주세요.';
@@ -4994,7 +4990,7 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
 
   @override
   String lookAndFeelPixelsAccessibleValue(int value) {
-    return '$value pixels';
+    return '$value픽셀';
   }
 
   @override
@@ -5758,11 +5754,11 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
 
   @override
   String get accessibilityStayInteractiveWhenUnfocusedLabel =>
-      'Stay fully interactive when unfocused';
+      '비활성 창에서도 모든 상호 작용 유지';
 
   @override
   String get accessibilityStayInteractiveWhenUnfocusedDescription =>
-      'Keep hover effects and message action buttons working while the window is unfocused.';
+      '창이 포커스되지 않은 상태에서도 마우스 오버 효과와 메시지 작업 버튼이 계속 작동하도록 유지합니다.';
 
   @override
   String get accessibilityReducedMotionOverrideSyncedDescription =>
@@ -6009,10 +6005,8 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       limit,
       locale: localeName,
-      other:
-          'You\'re already using all $limit allowed connections for this voice channel. Switch to this device or cancel.',
-      one:
-          'You\'re already using the one allowed connection for this voice channel. Switch to this device or cancel.',
+      other: '이 음성 채널에서 허용되는 $limit개의 연결을 모두 사용 중입니다. 이 기기로 전환하거나 취소하세요.',
+      one: '이 음성 채널에서 허용되는 1개의 연결을 이미 사용 중입니다. 이 기기로 전환하거나 취소하세요.',
     );
     return '$_temp0';
   }
@@ -6122,25 +6116,25 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
   String get voiceControlVideo => '비디오';
 
   @override
-  String get voiceControlMoreOptions => 'More options';
+  String get voiceControlMoreOptions => '옵션 더 보기';
 
   @override
-  String get voiceControlInputSettings => 'Input settings';
+  String get voiceControlInputSettings => '입력 설정';
 
   @override
-  String get voiceControlOutputSettings => 'Output settings';
+  String get voiceControlOutputSettings => '출력 설정';
 
   @override
-  String get voiceControlCameraSettings => 'Camera settings';
+  String get voiceControlCameraSettings => '카메라 설정';
 
   @override
-  String get voiceControlScreenShareSettings => 'Screen share settings';
+  String get voiceControlScreenShareSettings => '화면 공유 설정';
 
   @override
-  String get voiceControlStartScreenShare => 'Share your screen';
+  String get voiceControlStartScreenShare => '화면 공유하기';
 
   @override
-  String get voiceControlStopScreenShare => 'Stop sharing';
+  String get voiceControlStopScreenShare => '공유 중지';
 
   @override
   String get voiceControlFlipCamera => '카메라 전환';
@@ -6170,53 +6164,53 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
   String get voiceCallControlsSheetLabel => '음성 통화 컨트롤';
 
   @override
-  String get voiceCallBarOpenCallHint => 'Opens the call';
+  String get voiceCallBarOpenCallHint => '통화 화면을 엽니다';
 
   @override
-  String get voiceParticipantSpeaking => 'Speaking';
+  String get voiceParticipantSpeaking => '말하는 중';
 
   @override
-  String get voiceParticipantOptionsAction => 'Participant options';
+  String get voiceParticipantOptionsAction => '참가자 옵션';
 
   @override
   String voiceParticipantOtherDevicesLabel(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Show $count more devices',
-      one: 'Show 1 more device',
+      other: '기기 $count개 더 보기',
+      one: '기기 1개 더 보기',
     );
     return '$_temp0';
   }
 
   @override
   String voiceParticipantOptionsFor(String name) {
-    return 'Participant options for $name';
+    return '$name님의 참가자 옵션';
   }
 
   @override
-  String get voiceParticipantCollapseDevices => 'Collapse devices';
+  String get voiceParticipantCollapseDevices => '기기 접기';
 
   @override
-  String get voiceFocusShowMembers => 'Show members';
+  String get voiceFocusShowMembers => '멤버 표시';
 
   @override
-  String get voiceFocusHideMembers => 'Hide members';
+  String get voiceFocusHideMembers => '멤버 숨기기';
 
   @override
-  String get voiceFocusResizeMembersRow => 'Resize members row';
+  String get voiceFocusResizeMembersRow => '멤버 행 크기 조절';
 
   @override
-  String get voicePipReturnToCallLabel => 'Return to call';
+  String get voicePipReturnToCallLabel => '통화로 돌아가기';
 
   @override
   String voiceAnnounceUserJoined(String name) {
-    return '$name joined';
+    return '$name님이 참여했습니다';
   }
 
   @override
   String voiceAnnounceUserLeft(String name) {
-    return '$name left';
+    return '$name님이 나갔습니다';
   }
 
   @override
@@ -6224,8 +6218,8 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count people joined',
-      one: '1 person joined',
+      other: '$count명이 참여했습니다',
+      one: '1명이 참여했습니다',
     );
     return '$_temp0';
   }
@@ -6235,55 +6229,54 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count people left',
-      one: '1 person left',
+      other: '$count명이 나갔습니다',
+      one: '1명이 나갔습니다',
     );
     return '$_temp0';
   }
 
   @override
-  String get voiceAnnounceSomeone => 'Someone';
+  String get voiceAnnounceSomeone => '누군가';
 
   @override
-  String get voiceAnnounceConnected => 'Connected to voice';
+  String get voiceAnnounceConnected => '음성 채널에 연결되었습니다';
 
   @override
-  String get voiceAnnounceReconnecting => 'Reconnecting to voice';
+  String get voiceAnnounceReconnecting => '음성 채널에 다시 연결하는 중';
 
   @override
-  String get voiceAnnounceReconnected => 'Reconnected to voice';
+  String get voiceAnnounceReconnected => '음성 채널에 다시 연결되었습니다';
 
   @override
-  String get voiceAnnounceDisconnected => 'Disconnected from voice';
+  String get voiceAnnounceDisconnected => '음성 연결이 끊어졌습니다';
 
   @override
-  String get voiceAnnounceMoved => 'Now in a different voice channel';
+  String get voiceAnnounceMoved => '다른 음성 채널로 이동했습니다';
 
   @override
-  String get voiceAnnounceServerMuted => 'A moderator muted you';
+  String get voiceAnnounceServerMuted => '관리자가 회원님의 마이크를 음소거했습니다';
 
   @override
-  String get voiceAnnounceServerUnmuted => 'A moderator unmuted you';
+  String get voiceAnnounceServerUnmuted => '관리자가 회원님의 마이크 음소거를 해제했습니다';
 
   @override
-  String get voiceAnnounceServerDeafened => 'A moderator deafened you';
+  String get voiceAnnounceServerDeafened => '관리자가 회원님의 헤드셋을 음소거했습니다';
 
   @override
-  String get voiceAnnounceServerUndeafened => 'A moderator undeafened you';
+  String get voiceAnnounceServerUndeafened => '관리자가 회원님의 헤드셋 음소거를 해제했습니다';
 
   @override
-  String get voiceAnnounceMicMuted => 'Microphone muted';
+  String get voiceAnnounceMicMuted => '마이크 음소거됨';
 
   @override
-  String get voiceAnnounceMicUnmuted => 'Microphone unmuted';
+  String get voiceAnnounceMicUnmuted => '마이크 음소거 해제됨';
 
   @override
-  String get accessibilityAnnounceCallJoinsAndLeavesLabel =>
-      'Announce call joins and leaves';
+  String get accessibilityAnnounceCallJoinsAndLeavesLabel => '통화 참여 및 퇴장 알림 읽기';
 
   @override
   String get accessibilityAnnounceCallJoinsAndLeavesDescription =>
-      'Let screen readers say who joins or leaves the voice call you\'re in. Connection changes and moderator actions are always announced.';
+      '참여 중인 음성 통화에 누가 들어오거나 나가는지 스크린 리더로 안내합니다. 연결 상태 변경과 관리자 작업은 항상 안내됩니다.';
 
   @override
   String get voiceConnectionDisconnected => '연결 끊김';
@@ -6433,13 +6426,13 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
   String get voiceOutputRouteBluetooth => '블루투스';
 
   @override
-  String get voiceOutputRouteBluetoothLe => 'Bluetooth LE';
+  String get voiceOutputRouteBluetoothLe => '블루투스 LE';
 
   @override
-  String get voiceOutputRouteHearingAid => 'Hearing aid';
+  String get voiceOutputRouteHearingAid => '보청기';
 
   @override
-  String get voiceOutputRouteUsb => 'USB headset';
+  String get voiceOutputRouteUsb => 'USB 헤드셋';
 
   @override
   String get voiceChangeAudioOutputLabel => '오디오 출력 변경';
@@ -6501,100 +6494,92 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
   String get voiceScreenShareExitFullscreenTooltip => '전체 화면 종료';
 
   @override
-  String get voiceScreenSharePickerTitle => 'Choose something to share';
+  String get voiceScreenSharePickerTitle => '공유할 대상 선택';
 
   @override
-  String get voiceScreenSharePickerChangeTitle => 'Change stream source';
+  String get voiceScreenSharePickerChangeTitle => '스트림 소스 변경';
 
   @override
-  String get voiceScreenSharePickerApplicationsTab => 'Applications';
+  String get voiceScreenSharePickerApplicationsTab => '애플리케이션';
 
   @override
-  String get voiceScreenSharePickerEntireScreenTab => 'Entire screen';
+  String get voiceScreenSharePickerEntireScreenTab => '전체 화면';
 
   @override
-  String get voiceScreenSharePickerShareAction => 'Share screen';
+  String get voiceScreenSharePickerShareAction => '화면 공유';
 
   @override
-  String get voiceScreenSharePickerWindowFallback => 'App window';
+  String get voiceScreenSharePickerWindowFallback => '앱 창';
 
   @override
-  String get voiceScreenSharePickerDisplayFallback => 'Display';
+  String get voiceScreenSharePickerDisplayFallback => '디스플레이';
 
   @override
-  String get voiceScreenSharePickerNoWindowsTitle =>
-      'No application windows found';
+  String get voiceScreenSharePickerNoWindowsTitle => '애플리케이션 창을 찾을 수 없습니다';
 
   @override
-  String get voiceScreenSharePickerNoWindowsBody =>
-      'Open an application window, then try again.';
+  String get voiceScreenSharePickerNoWindowsBody => '애플리케이션 창을 연 후 다시 시도해 주세요.';
 
   @override
-  String get voiceScreenSharePickerNoDisplaysTitle => 'No displays found';
+  String get voiceScreenSharePickerNoDisplaysTitle => '디스플레이를 찾을 수 없습니다';
 
   @override
-  String get voiceScreenSharePickerNoDisplaysBody =>
-      'Connect a display, then try again.';
+  String get voiceScreenSharePickerNoDisplaysBody => '디스플레이를 연결한 후 다시 시도해 주세요.';
 
   @override
-  String get voiceScreenSharePickerLoadFailed =>
-      'Failed to load shareable sources.';
+  String get voiceScreenSharePickerLoadFailed => '공유 가능한 소스를 불러오지 못했습니다.';
 
   @override
-  String get voiceScreenSharePickerStreamSettings => 'Stream settings';
+  String get voiceScreenSharePickerStreamSettings => '스트림 설정';
 
   @override
-  String get voiceScreenSharePickerSmootherVideo => 'Smoother video';
+  String get voiceScreenSharePickerSmootherVideo => '더 부드러운 영상';
 
   @override
-  String get voiceScreenSharePickerClearerText => 'Clearer text';
+  String get voiceScreenSharePickerClearerText => '더 선명한 텍스트';
 
   @override
-  String get voiceScreenShareAudioEntireSystem => 'Entire system';
+  String get voiceScreenShareAudioEntireSystem => '전체 시스템';
 
   @override
-  String get voiceScreenShareAudioNone => 'No audio';
+  String get voiceScreenShareAudioNone => '오디오 없음';
 
   @override
-  String get voiceScreenSharePickerCheckingPermission =>
-      'Checking screen recording permission...';
+  String get voiceScreenSharePickerCheckingPermission => '화면 녹화 권한 확인 중...';
 
   @override
-  String get voiceScreenSharePickerPermissionRequired =>
-      'Screen recording permission required';
+  String get voiceScreenSharePickerPermissionRequired => '화면 녹화 권한이 필요합니다';
 
   @override
   String voiceScreenSharePickerPermissionBody(String productName) {
-    return 'Open System Settings → Privacy & Security → Screen Recording, then allow $productName.';
+    return '시스템 설정 → 개인정보 보호 및 보안 → 화면 녹화를 열어 $productName을(를) 허용해 주세요.';
   }
 
   @override
-  String get voiceScreenSharePickerPermissionWaiting =>
-      'Still waiting for screen recording access';
+  String get voiceScreenSharePickerPermissionWaiting => '화면 녹화 접근 권한 대기 중';
 
   @override
   String voiceScreenSharePickerPermissionRelaunchBody(String productName) {
-    return 'Allow $productName under Screen Recording in System Settings. If it is already allowed, relaunch $productName so macOS applies it.';
+    return '시스템 설정의 화면 녹화에서 $productName을(를) 허용해 주세요. 이미 허용되어 있다면 macOS에 적용되도록 $productName을(를) 다시 실행해 주세요.';
   }
 
   @override
-  String get voiceScreenShareHidePreviewThumbnail => 'Hide preview thumbnail';
+  String get voiceScreenShareHidePreviewThumbnail => '미리 보기 썸네일 숨기기';
 
   @override
-  String get voiceScreenShareChangeStream => 'Change stream';
+  String get voiceScreenShareChangeStream => '스트림 변경';
 
   @override
-  String get voiceScreenShareStreamQuality => 'Stream quality';
+  String get voiceScreenShareStreamQuality => '스트림 화질';
 
   @override
-  String get voiceScreenShareResolution => 'Resolution';
+  String get voiceScreenShareResolution => '해상도';
 
   @override
-  String get voiceScreenShareEndTooltip => 'End screen share';
+  String get voiceScreenShareEndTooltip => '화면 공유 종료';
 
   @override
-  String get voiceScreenShareConfigureTooltip =>
-      'Configure or end screen share';
+  String get voiceScreenShareConfigureTooltip => '화면 공유 설정 또는 종료';
 
   @override
   String voiceVideoZoomLevel(String scale) {
@@ -7302,7 +7287,7 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
   String get chatMessageAddReaction => '반응 추가';
 
   @override
-  String get chatMessageOtherReaction => 'Other reaction…';
+  String get chatMessageOtherReaction => '다른 반응…';
 
   @override
   String get doubleTapReactionHint => '메시지를 두 번 탭하여 반응:';
@@ -7388,7 +7373,7 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
   String get notificationReplyFailed => '답장을 보낼 수 없습니다';
 
   @override
-  String get notificationMarkReadFailed => 'Couldn\'t mark as read';
+  String get notificationMarkReadFailed => '읽음으로 표시하지 못했습니다';
 
   @override
   String get notificationChannelMessages => '메시지';
@@ -7422,16 +7407,16 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
 
   @override
   String notificationAttachmentPreview(String filename) {
-    return 'Attachment: $filename';
+    return '첨부 파일: $filename';
   }
 
   @override
   String notificationStickerPreview(String name) {
-    return 'Sticker: $name';
+    return '스티커: $name';
   }
 
   @override
-  String get notificationOpenAction => 'Open';
+  String get notificationOpenAction => '열기';
 
   @override
   String get chatMessageForward => '전달';
@@ -7661,11 +7646,11 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
       '규칙을 위반했다고 솔직하게 생각하는 내용만 신고해 주시고, 같은 신고를 두 번 보내지 마세요.';
 
   @override
-  String get reportFlowReceived => 'OpenPak Community received your report.';
+  String get reportFlowReceived => 'OpenPak 커뮤니티에서 신고를 접수했습니다.';
 
   @override
   String get reportFlowMessagePrivacy =>
-      'In a direct message, only the selected message and its attachments are shared from the conversation. In a community channel, the report may also include nearby messages.';
+      'DM에서는 선택한 메시지와 첨부 파일만 대화에서 공유됩니다. 커뮤니티 채널에서는 신고 시 주변 메시지도 함께 포함될 수 있습니다.';
 
   @override
   String get reportFlowSelectedMessage => '신고하려는 메시지';
@@ -7842,10 +7827,10 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
   String get chatMessagesLoadError => '메시지를 불러올 수 없습니다.';
 
   @override
-  String get dmEmptyStateTitle => 'No messages yet';
+  String get dmEmptyStateTitle => '아직 메시지가 없습니다';
 
   @override
-  String get dmEmptyStateBody => 'Send a message to start the conversation.';
+  String get dmEmptyStateBody => '메시지를 보내 대화를 시작해 보세요.';
 
   @override
   String get chatMessagesFailedToLoad => '메시지를 불러오지 못했습니다';
@@ -7874,31 +7859,29 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
 
   @override
   String chatReplyMentionWantsMentionTooltip(String authorNickname) {
-    return '$authorNickname wants to be @mentioned on replies.';
+    return '$authorNickname님은 답장 시 @멘션을 받기를 원합니다.';
   }
 
   @override
   String chatReplyMentionWantsNoMentionTooltip(String authorNickname) {
-    return '$authorNickname doesn\'t want to be @mentioned on replies.';
+    return '$authorNickname님은 답장 시 @멘션을 원하지 않습니다.';
   }
 
   @override
   String chatReplyMentionLikesMentionTooltip(String authorNickname) {
-    return '$authorNickname prefers to be @mentioned on replies but is fine if you turn it off.';
+    return '$authorNickname님은 답장 시 @멘션을 선호하지만 끄셔도 괜찮습니다.';
   }
 
   @override
   String chatReplyMentionLikesNoMentionTooltip(String authorNickname) {
-    return '$authorNickname prefers replies without an @mention but is fine if you turn it on.';
+    return '$authorNickname님은 @멘션 없는 답장을 선호하지만 켜셔도 괜찮습니다.';
   }
 
   @override
-  String get chatReplyMentionConfirmTurnOffTooltip =>
-      'You\'ll be asked to confirm before turning it off.';
+  String get chatReplyMentionConfirmTurnOffTooltip => '끄기 전에 확인 메시지가 표시됩니다.';
 
   @override
-  String get chatReplyMentionConfirmTurnOnTooltip =>
-      'You\'ll be asked to confirm before turning it on.';
+  String get chatReplyMentionConfirmTurnOnTooltip => '켜기 전에 확인 메시지가 표시됩니다.';
 
   @override
   String get chatReplyMentionAccessibilityLabel => '답장한 사용자 멘션';
@@ -9147,30 +9130,30 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
   }
 
   @override
-  String get channelSearchOpenFailedTitle => 'Couldn\'t open search result';
+  String get channelSearchOpenFailedTitle => '검색 결과를 열 수 없습니다';
 
   @override
   String get channelSearchOpenFailedBody =>
-      'That message is gone, or you lost access to the conversation.';
+      '해당 메시지가 삭제되었거나 대화에 대한 접근 권한이 없습니다.';
 
   @override
-  String get channelSearchErrorTitle => 'Error';
+  String get channelSearchErrorTitle => '오류';
 
   @override
-  String get channelSearchErrorFallback => 'An error occurred while searching.';
+  String get channelSearchErrorFallback => '검색하는 중 오류가 발생했습니다.';
 
   @override
-  String get channelSearchLoadMoreFailed => 'Couldn\'t load more results.';
+  String get channelSearchLoadMoreFailed => '결과를 더 불러오지 못했습니다.';
 
   @override
-  String get channelSearchTryAgain => 'Try again';
+  String get channelSearchTryAgain => '다시 시도';
 
   @override
-  String get channelSearchNothingToSearchTitle => 'Nothing to search for';
+  String get channelSearchNothingToSearchTitle => '검색할 내용이 없습니다';
 
   @override
   String channelSearchNothingToSearchBody(String query) {
-    return 'No part of $query could be applied. Fix the underlined value or add something to search for.';
+    return '$query의 어떤 부분도 적용할 수 없었습니다. 밑줄이 그어진 값을 수정하거나 검색할 내용을 입력하세요.';
   }
 
   @override
@@ -9179,28 +9162,28 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String maxPagesString = maxPagesNumberFormat.format(maxPages);
 
-    return 'Only the first $maxPagesString pages of results can be shown. Try a more specific search.';
+    return '결과는 처음 $maxPagesString페이지만 표시할 수 있습니다. 더 구체적으로 검색해 보세요.';
   }
 
   @override
   String uiPaginationGoToPage(int page) {
-    return 'Go to page $page';
+    return '$page페이지로 이동';
   }
 
   @override
-  String get uiPaginationJumpToPage => 'Jump to page';
+  String get uiPaginationJumpToPage => '페이지로 바로 이동';
 
   @override
-  String get uiPaginationPageInputLabel => 'Go to page';
+  String get uiPaginationPageInputLabel => '페이지로 이동';
 
   @override
   String channelSearchScopeStatus(String label) {
-    return 'Search scope: $label';
+    return '검색 범위: $label';
   }
 
   @override
   String channelSearchSortStatus(String label) {
-    return 'Sort mode: $label';
+    return '정렬 방식: $label';
   }
 
   @override
@@ -9250,61 +9233,60 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
   String get channelHeaderSearchFilterDescOrder => '오름차순 또는 내림차순';
 
   @override
-  String get channelHeaderSearchFilterDescExcludeUser => 'exclude a user';
+  String get channelHeaderSearchFilterDescExcludeUser => '특정 사용자 제외';
 
   @override
   String channelHeaderSearchFilterDescExcludeHas(String values) {
-    return 'exclude $values';
+    return '$values 제외';
   }
 
   @override
-  String get channelHeaderSearchFilterDescExcludeIn => 'exclude a channel';
+  String get channelHeaderSearchFilterDescExcludeIn => '특정 채널 제외';
 
   @override
   String get channelHeaderSearchFilterDescExcludeLink =>
-      'exclude a hostname, e.g. example.com';
+      '특정 호스트 이름 제외 (예: example.com)';
 
   @override
-  String get channelHeaderSearchFilterDescExcludeFileName =>
-      'exclude part of an attachment filename';
+  String get channelHeaderSearchFilterDescExcludeFileName => '첨부 파일 이름의 일부 제외';
 
   @override
   String get channelHeaderSearchFilterDescExcludeFileType =>
-      'exclude a file extension, e.g. png';
+      '파일 확장자 제외 (예: png)';
 
   @override
   String channelHeaderSearchScopeButtonLabel(String label) {
-    return 'Search scope: $label';
+    return '검색 범위: $label';
   }
 
   @override
-  String get channelHeaderSearchSuggestionsLabel => 'Search suggestions';
+  String get channelHeaderSearchSuggestionsLabel => '검색 추천';
 
   @override
   String get channelHeaderSearchShortcutsHint =>
-      'Arrow keys review suggestions. Enter selects, Escape clears, Tab moves on.';
+      '방향키로 추천 항목을 탐색합니다. Enter로 선택, Escape로 지우기, Tab으로 이동합니다.';
 
   @override
   String channelHeaderSearchSuggestionsAvailable(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count suggestions available',
-      one: '1 suggestion available',
+      other: '추천 항목 $count개 있음',
+      one: '추천 항목 1개 있음',
     );
     return '$_temp0';
   }
 
   @override
   String channelHeaderSearchSuggestionPosition(int position, int total) {
-    return 'Suggestion $position of $total';
+    return '전체 $total개 중 $position번째 추천 항목';
   }
 
   @override
-  String get channelHeaderSearchUnnamedChannel => 'Unnamed';
+  String get channelHeaderSearchUnnamedChannel => '이름 없음';
 
   @override
-  String get channelSearchDateNow => 'Now';
+  String get channelSearchDateNow => '지금';
 
   @override
   String channelDetailsSearchResultCount(int count) {
@@ -9957,63 +9939,62 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
   String get giftSettingsShareWithFriend => '친구에게 공유하기';
 
   @override
-  String get giftLinkExpiredMessage => 'This gift link has expired.';
+  String get giftLinkExpiredMessage => '이 선물 링크는 만료되었습니다.';
 
   @override
-  String get giftForSomeoneElse => 'This gift is for someone else.';
+  String get giftForSomeoneElse => '이 선물은 다른 사람에게 지정되어 있습니다.';
 
   @override
   String giftCommunityMembersOnly(String communityName) {
-    return 'Only members of $communityName can claim this gift.';
+    return '$communityName 멤버만 이 선물을 받을 수 있습니다.';
   }
 
   @override
   String get giftCommunityMembersOnlyUnknown =>
-      'Only members of the community this gift is for can claim it.';
+      '이 선물이 지정된 커뮤니티의 멤버만 받을 수 있습니다.';
 
   @override
   String giftNonPremiumOnlyMessage(String productName) {
-    return 'This gift is for people who don\'t have $productName yet.';
+    return '이 선물은 아직 $productName을(를) 이용하지 않는 사용자만 받을 수 있습니다.';
   }
 
   @override
   String giftForUser(String name) {
-    return 'For $name';
+    return '$name님 전용';
   }
 
   @override
   String giftForCommunityMembers(String communityName) {
-    return 'For members of $communityName';
+    return '$communityName 멤버 전용';
   }
 
   @override
-  String get giftForAnyone => 'Anyone with the link';
+  String get giftForAnyone => '링크를 가진 누구나';
 
   @override
   String giftOnlyWithoutPremium(String productName) {
-    return 'Only people without $productName';
+    return '$productName 미보유자만 가능';
   }
 
   @override
-  String get giftBusy =>
-      'Someone is claiming this gift right now. Try again in a moment.';
+  String get giftBusy => '지금 다른 사람이 이 선물을 수령하고 있습니다. 잠시 후 다시 시도해 주세요.';
 
   @override
-  String get giftUpdateFailedTitle => 'Couldn\'t update gift';
+  String get giftUpdateFailedTitle => '선물을 업데이트할 수 없습니다';
 
   @override
-  String get giftUpdateFailedMessage => 'Try again in a moment.';
+  String get giftUpdateFailedMessage => '잠시 후 다시 시도해 주세요.';
 
   @override
-  String get giftManage => 'Manage gift';
+  String get giftManage => '선물 관리';
 
   @override
   String giftLinkExpiresInMinutes(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Link stops working in $count minutes',
-      one: 'Link stops working in 1 minute',
+      other: '$count분 후 링크 만료',
+      one: '1분 후 링크 만료',
     );
     return '$_temp0';
   }
@@ -10023,8 +10004,8 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Link stops working in $count hours',
-      one: 'Link stops working in 1 hour',
+      other: '$count시간 후 링크 만료',
+      one: '1시간 후 링크 만료',
     );
     return '$_temp0';
   }
@@ -10034,25 +10015,25 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Link stops working in $count days',
-      one: 'Link stops working in 1 day',
+      other: '$count일 후 링크 만료',
+      one: '1일 후 링크 만료',
     );
     return '$_temp0';
   }
 
   @override
-  String get giftLinkExpiredShort => 'Link expired';
+  String get giftLinkExpiredShort => '링크 만료됨';
 
   @override
-  String get giftNewLinkMade => 'New link made. The old link no longer works.';
+  String get giftNewLinkMade => '새 링크가 생성되었습니다. 이전 링크는 더 이상 작동하지 않습니다.';
 
   @override
   String giftLengthDays(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count days',
-      one: '1 day',
+      other: '$count일',
+      one: '1일',
     );
     return '$_temp0';
   }
@@ -10062,8 +10043,8 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count weeks',
-      one: '1 week',
+      other: '$count주',
+      one: '1주',
     );
     return '$_temp0';
   }
@@ -10073,8 +10054,8 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count months',
-      one: '1 month',
+      other: '$count개월',
+      one: '1개월',
     );
     return '$_temp0';
   }
@@ -10084,32 +10065,31 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count years',
-      one: '1 year',
+      other: '$count년',
+      one: '1년',
     );
     return '$_temp0';
   }
 
   @override
-  String get giftInventoryReadyTitle => 'Ready to send';
+  String get giftInventoryReadyTitle => '보낼 준비 완료';
 
   @override
-  String get giftInventoryReadyDescription =>
-      'Nobody can claim these until you send them.';
+  String get giftInventoryReadyDescription => '선물을 보내기 전까지는 아무도 받을 수 없습니다.';
 
   @override
   String giftInventoryReadyCount(int count) {
-    return '$count ready';
+    return '$count개 준비됨';
   }
 
   @override
   String giftInventoryReadyMenuTitle(String length, int count) {
-    return '$length, $count ready';
+    return '$length, $count개 준비됨';
   }
 
   @override
   String giftInventorySentMenuTitleForUser(String length, String name) {
-    return '$length for $name';
+    return '$name님에게 보낸 $length';
   }
 
   @override
@@ -10117,219 +10097,214 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String length,
     String communityName,
   ) {
-    return '$length for members of $communityName';
+    return '$communityName 멤버용 $length';
   }
 
   @override
   String giftInventorySentMenuTitleForAnyone(String length) {
-    return '$length, anyone with the link';
+    return '$length, 링크를 가진 누구나';
   }
 
   @override
-  String get giftInventorySendOne => 'Send one';
+  String get giftInventorySendOne => '1개 보내기';
 
   @override
-  String get giftInventorySendSeveral => 'Send several';
+  String get giftInventorySendSeveral => '여러 개 보내기';
 
   @override
-  String get giftInventoryCopyLinks => 'Copy links';
+  String get giftInventoryCopyLinks => '링크 복사';
 
   @override
-  String get giftInventoryDownloadLinks => 'Download links';
+  String get giftInventoryDownloadLinks => '링크 다운로드';
 
   @override
-  String get giftInventoryLinksSaved => 'Gift links saved';
+  String get giftInventoryLinksSaved => '선물 링크가 저장되었습니다';
 
   @override
-  String get giftInventoryMoreActions => 'More actions';
+  String get giftInventoryMoreActions => '추가 작업';
 
   @override
-  String get giftInventoryRedeemOneForYourself => 'Redeem one for yourself';
+  String get giftInventoryRedeemOneForYourself => '본인 계정에 1개 사용하기';
 
   @override
-  String get giftInventoryRedeemConfirmTitle =>
-      'Redeem this gift for yourself?';
+  String get giftInventoryRedeemConfirmTitle => '이 선물을 본인 계정에 사용하시겠습니까?';
 
   @override
   String giftInventoryRedeemConfirmBody(String duration) {
-    return 'It adds $duration to your account, and you can\'t send it to anyone afterwards.';
+    return '계정에 $duration이(가) 추가되며, 사용 후에는 다른 사람에게 보낼 수 없습니다.';
   }
 
   @override
-  String get giftInventorySentTitle => 'Sent';
+  String get giftInventorySentTitle => '보낸 선물';
 
   @override
-  String get giftInventoryClaimedTitle => 'Claimed';
+  String get giftInventoryClaimedTitle => '수령됨';
 
   @override
-  String get giftInventoryClaimedDescription =>
-      'Gifts claimed in the last 7 days.';
+  String get giftInventoryClaimedDescription => '최근 7일 동안 수령된 선물입니다.';
 
   @override
   String giftInventoryClaimedBy(String name, String date) {
-    return 'Claimed by $name on $date';
+    return '$date에 $name님이 수령함';
   }
 
   @override
   String giftInventoryClaimedOn(String date) {
-    return 'Claimed on $date';
+    return '$date에 수령됨';
   }
 
   @override
-  String get giftInventoryCopyLink => 'Copy link';
+  String get giftInventoryCopyLink => '링크 복사';
 
   @override
-  String get giftInventoryEdit => 'Edit';
+  String get giftInventoryEdit => '편집';
 
   @override
-  String get giftInventoryNewLink => 'New link';
+  String get giftInventoryNewLink => '새 링크';
 
   @override
-  String get giftInventoryStopLink => 'Stop link';
+  String get giftInventoryStopLink => '링크 중지';
 
   @override
-  String get giftInventoryLinkStopped =>
-      'Link stopped. The gift is ready to send again.';
+  String get giftInventoryLinkStopped => '링크가 중지되었습니다. 선물을 다시 보낼 수 있습니다.';
 
   @override
-  String get giftInventoryCantBeClaimed =>
-      'Can\'t be claimed right now. Edit it to choose someone else.';
+  String get giftInventoryCantBeClaimed => '지금은 수령할 수 없습니다. 편집하여 다른 대상을 선택하세요.';
 
   @override
-  String get giftInventoryLinkCopied => 'Gift link copied';
+  String get giftInventoryLinkCopied => '선물 링크가 복사되었습니다';
 
   @override
-  String get giftSendTitle => 'Send a gift';
+  String get giftSendTitle => '선물 보내기';
 
   @override
   String giftSendDurationTitle(String duration) {
-    return 'Send $duration';
+    return '$duration 보내기';
   }
 
   @override
-  String get giftEditTitle => 'Edit gift';
+  String get giftEditTitle => '선물 편집';
 
   @override
-  String get giftSendGiftField => 'Gift';
+  String get giftSendGiftField => '선물';
 
   @override
   String giftSendReadyOption(String duration, int count) {
-    return '$duration, $count ready';
+    return '$duration, $count개 준비됨';
   }
 
   @override
-  String get giftSendWhoCanClaim => 'Who can claim it';
+  String get giftSendWhoCanClaim => '수령 가능 대상';
 
   @override
-  String get giftSendSpecificPerson => 'A specific person';
+  String get giftSendSpecificPerson => '특정 사용자';
 
   @override
-  String get giftSendCommunityMembers => 'Members of a community';
+  String get giftSendCommunityMembers => '커뮤니티 멤버';
 
   @override
-  String get giftSendPersonField => 'Person';
+  String get giftSendPersonField => '사용자';
 
   @override
-  String get giftSendChoosePerson => 'Choose a person';
+  String get giftSendChoosePerson => '사용자 선택';
 
   @override
-  String get giftSendSearchPeople => 'Search people';
+  String get giftSendSearchPeople => '사용자 검색';
 
   @override
-  String get giftSendNoPeople => 'No people found';
+  String get giftSendNoPeople => '사용자를 찾을 수 없습니다';
 
   @override
-  String get giftSendCommunityField => 'Community';
+  String get giftSendCommunityField => '커뮤니티';
 
   @override
-  String get giftSendChooseCommunity => 'Choose a community';
+  String get giftSendChooseCommunity => '커뮤니티 선택';
 
   @override
-  String get giftSendAnyoneNote =>
-      'Anyone who sees the link can claim it, even with a script.';
+  String get giftSendAnyoneNote => '링크를 보는 사람이라면 스크립트를 통해서라도 누구나 수령할 수 있습니다.';
 
   @override
-  String get giftSendLinkExpires => 'Link stops working';
+  String get giftSendLinkExpires => '링크 만료 시간';
 
   @override
-  String get giftSendKeepCurrent => 'Keep current';
+  String get giftSendKeepCurrent => '현재 설정 유지';
 
   @override
-  String get giftSendNever => 'Never';
+  String get giftSendNever => '만료 안 함';
 
   @override
-  String get giftSendOneHour => '1 hour';
+  String get giftSendOneHour => '1시간';
 
   @override
-  String get giftSendOneDay => '1 day';
+  String get giftSendOneDay => '1일';
 
   @override
-  String get giftSendSevenDays => '7 days';
+  String get giftSendSevenDays => '7일';
 
   @override
-  String get giftSendThirtyDays => '30 days';
+  String get giftSendThirtyDays => '30일';
 
   @override
   String giftSendPostInChannel(String channelName) {
-    return 'Post in #$channelName';
+    return '#$channelName에 게시';
   }
 
   @override
-  String get giftSendSend => 'Send';
+  String get giftSendSend => '보내기';
 
   @override
-  String get giftSendAsDm => 'Send as DM';
+  String get giftSendAsDm => 'DM으로 보내기';
 
   @override
-  String get giftSendAnother => 'Send another';
+  String get giftSendAnother => '다른 선물 보내기';
 
   @override
-  String get giftSendBuyMore => 'Buy more';
+  String get giftSendBuyMore => '더 구매하기';
 
   @override
-  String get giftSendBuyGift => 'Buy a gift';
+  String get giftSendBuyGift => '선물 구매하기';
 
   @override
-  String get giftSendNoGiftsReady => 'You have no gifts ready to send.';
+  String get giftSendNoGiftsReady => '보낼 수 있는 선물이 없습니다.';
 
   @override
-  String get giftSendSentTitle => 'Gift sent';
+  String get giftSendSentTitle => '선물 전송 완료';
 
   @override
-  String get giftSendLinkCopiedTitle => 'Gift link copied';
+  String get giftSendLinkCopiedTitle => '선물 링크 복사됨';
 
   @override
-  String get giftSendLinkReadyTitle => 'Gift link ready';
+  String get giftSendLinkReadyTitle => '선물 링크 준비됨';
 
   @override
   String get giftSendNotDelivered =>
-      'The gift link is ready, but it couldn\'t be sent. Copy it and send it yourself.';
+      '선물 링크는 생성되었지만 전송하지 못했습니다. 링크를 복사하여 직접 보내 주세요.';
 
   @override
-  String get giftSendCopy => 'Copy';
+  String get giftSendCopy => '복사';
 
   @override
-  String get giftSendUpdated => 'Gift updated';
+  String get giftSendUpdated => '선물이 업데이트되었습니다';
 
   @override
-  String get giftSendSave => 'Save';
+  String get giftSendSave => '저장';
 
   @override
-  String get giftSendCancel => 'Cancel';
+  String get giftSendCancel => '취소';
 
   @override
-  String get giftSendDone => 'Done';
+  String get giftSendDone => '완료';
 
   @override
-  String get giftSendHowMany => 'How many';
+  String get giftSendHowMany => '수량';
 
   @override
   String giftSendMakeLinks(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Make $count links',
-      one: 'Make 1 link',
+      other: '링크 $count개 만들기',
+      one: '링크 1개 만들기',
     );
     return '$_temp0';
   }
@@ -10339,8 +10314,8 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count links ready',
-      one: '1 link ready',
+      other: '링크 $count개 준비됨',
+      one: '링크 1개 준비됨',
     );
     return '$_temp0';
   }
@@ -10350,50 +10325,50 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       requested,
       locale: localeName,
-      other: 'You chose $requested gifts, but fewer were ready.',
-      one: 'You chose 1 gift, but fewer were ready.',
+      other: '선물 $requested개를 선택했지만 준비된 선물이 부족합니다.',
+      one: '선물 1개를 선택했지만 준비된 선물이 부족합니다.',
     );
     return '$_temp0';
   }
 
   @override
-  String get giftSendDownload => 'Download';
+  String get giftSendDownload => '다운로드';
 
   @override
-  String get giftSendPostFailedTitle => 'Couldn\'t post the gift';
+  String get giftSendPostFailedTitle => '선물을 게시하지 못했습니다';
 
   @override
-  String get giftSendPostFailedMessage => 'Try again in a moment.';
+  String get giftSendPostFailedMessage => '잠시 후 다시 시도해 주세요.';
 
   @override
-  String get giftQuantityLabel => 'How many';
+  String get giftQuantityLabel => '수량';
 
   @override
-  String get giftQuantityDecrease => 'One gift fewer';
+  String get giftQuantityDecrease => '선물 1개 줄이기';
 
   @override
-  String get giftQuantityIncrease => 'One gift more';
+  String get giftQuantityIncrease => '선물 1개 늘리기';
 
   @override
   String giftPurchaseTitle(String productName) {
-    return 'Gift $productName';
+    return '$productName 선물하기';
   }
 
   @override
-  String get giftPurchaseLength => 'Gift length';
+  String get giftPurchaseLength => '선물 기간';
 
   @override
-  String get giftPurchaseOneYear => '1 year';
+  String get giftPurchaseOneYear => '1년';
 
   @override
-  String get giftPurchaseSixMonths => '6 months';
+  String get giftPurchaseSixMonths => '6개월';
 
   @override
-  String get giftPurchaseOneMonth => '1 month';
+  String get giftPurchaseOneMonth => '1개월';
 
   @override
   String giftPurchaseSavePercent(int percent) {
-    return 'Save $percent%';
+    return '$percent% 할인';
   }
 
   @override
@@ -10401,22 +10376,22 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Buy $count gifts for $total',
-      one: 'Buy 1 gift for $total',
+      other: '선물 $count개 구매 ($total)',
+      one: '선물 1개 구매 ($total)',
     );
     return '$_temp0';
   }
 
   @override
-  String get giftPurchaseUnavailable => 'Gifts aren\'t available right now.';
+  String get giftPurchaseUnavailable => '지금은 선물을 구매할 수 없습니다.';
 
   @override
   String giftChatSendToPerson(int count, String length, String name) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Send your $count gifts to $name?',
-      one: 'Send your $length gift to $name?',
+      other: '선물 $count개를 $name님에게 보내시겠습니까?',
+      one: '$length 선물을 $name님에게 보내시겠습니까?',
     );
     return '$_temp0';
   }
@@ -10426,44 +10401,44 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Send your $count gifts here?',
-      one: 'Send your $length gift here?',
+      other: '선물 $count개를 여기에 보내시겠습니까?',
+      one: '$length 선물을 여기에 보내시겠습니까?',
     );
     return '$_temp0';
   }
 
   @override
-  String get giftChatSend => 'Send';
+  String get giftChatSend => '보내기';
 
   @override
-  String get giftChatNotNow => 'Not now';
+  String get giftChatNotNow => '나중에';
 
   @override
-  String get giftCsvLength => 'Length';
+  String get giftCsvLength => '기간';
 
   @override
-  String get giftCsvLink => 'Link';
+  String get giftCsvLink => '링크';
 
   @override
-  String get giftCsvRules => 'Who can claim it';
+  String get giftCsvRules => '수령 가능 대상';
 
   @override
-  String get giftCsvExpires => 'Link stops working';
+  String get giftCsvExpires => '링크 만료 시간';
 
   @override
-  String get giftCsvStatus => 'Status';
+  String get giftCsvStatus => '상태';
 
   @override
-  String get giftCsvNotClaimed => 'Not claimed yet';
+  String get giftCsvNotClaimed => '미수령';
 
   @override
-  String get giftCsvClaimed => 'Claimed';
+  String get giftCsvClaimed => '수령됨';
 
   @override
-  String get giftCsvReady => 'Ready to send';
+  String get giftCsvReady => '보낼 준비 완료';
 
   @override
-  String get giftCsvNever => 'Never';
+  String get giftCsvNever => '만료 안 함';
 
   @override
   String get premiumMonthly => '월간';
@@ -10772,11 +10747,11 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
 
   @override
   String get premiumPageTagFootnoteTags =>
-      'You can only pick a tag that nobody else with the same username already has. Usernames aren\'t case sensitive, so Mina#4821 and mina#4821 count as the same.';
+      '같은 사용자 이름을 가진 다른 사람이 사용하지 않는 태그만 선택할 수 있습니다. 사용자 이름은 대소문자를 구분하지 않으므로 Mina#4821과 mina#4821은 동일하게 취급됩니다.';
 
   @override
   String premiumPageTagFootnoteVisionary(String productName) {
-    return 'The #0000 tag is reserved for $productName Visionary members.';
+    return '#0000 태그는 $productName Visionary 멤버 전용입니다.';
   }
 
   @override
@@ -10784,12 +10759,12 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
 
   @override
   String premiumPageSummaryLead(String productName) {
-    return 'Subscribing funds $productName and unlocks';
+    return '구독으로 $productName을(를) 후원하고 다음 혜택을 누리세요';
   }
 
   @override
   String premiumPageSummaryFiles(String size) {
-    return 'Uploads up to $size';
+    return '최대 $size 파일 업로드';
   }
 
   @override
@@ -10797,8 +10772,8 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Send messages up to $countText characters',
-      one: 'Send messages up to $countText character',
+      other: '최대 $countText자까지 메시지 전송',
+      one: '최대 $countText자까지 메시지 전송',
     );
     return '$_temp0';
   }
@@ -10871,107 +10846,106 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
 
   @override
   String premiumPageYearlyPrice(String price) {
-    return '$price/yr';
+    return '$price/년';
   }
 
   @override
   String premiumPageMonthlyPrice(String price) {
-    return '$price/mo';
+    return '$price/월';
   }
 
   @override
   String premiumPagePriceSaving(int percent) {
-    return 'Paying yearly costs $percent% less than paying monthly.';
+    return '연간 결제 시 월간 결제보다 $percent% 절약할 수 있습니다.';
   }
 
   @override
   String premiumPagePlanSaving(int percent) {
-    return 'Save $percent%';
+    return '$percent% 할인';
   }
 
   @override
-  String get premiumPageSubscribeYearly => 'Subscribe yearly';
+  String get premiumPageSubscribeYearly => '연간 구독하기';
 
   @override
-  String get premiumPageSubscribeMonthly => 'Subscribe monthly';
+  String get premiumPageSubscribeMonthly => '월간 구독하기';
 
   @override
-  String get premiumPageRedeemGiftCode => 'Redeem a gift code';
+  String get premiumPageRedeemGiftCode => '선물 코드 사용하기';
 
   @override
   String premiumPageGift(String premiumProductName) {
-    return 'Gift $premiumProductName';
+    return '$premiumProductName 선물하기';
   }
 
   @override
   String premiumPageHeroLead(String premiumProductName, String productName) {
-    return '$premiumProductName is the main way people support $productName. You get higher limits and a few extras on your own account in return.';
+    return '$premiumProductName은(는) $productName을(를) 후원하는 가장 대표적인 방법입니다. 그 보답으로 계정의 한도가 높아지고 여러 추가 혜택이 제공됩니다.';
   }
 
   @override
   String premiumPagePremiumInfoLink(String premiumProductName) {
-    return 'Learn more about $premiumProductName';
+    return '$premiumProductName에 대해 자세히 알아보기';
   }
 
   @override
   String premiumPageMemberThanks(String premiumProductName) {
-    return 'You\'re a $premiumProductName member. Thanks for supporting an independent communication platform.';
+    return '$premiumProductName 멤버입니다. 독립 커뮤니케이션 플랫폼을 후원해 주셔서 감사합니다.';
   }
 
   @override
   String premiumPageMember(String premiumProductName) {
-    return 'You\'re a $premiumProductName member.';
+    return '$premiumProductName 멤버입니다.';
   }
 
   @override
   String premiumPageGiftedThanks(String premiumProductName, String date) {
-    return 'Someone gifted you $premiumProductName. Your perks stay active until $date.';
+    return '누군가 회원님께 $premiumProductName을(를) 선물했습니다. 혜택은 $date까지 유지됩니다.';
   }
 
   @override
   String premiumPageLapsed(String premiumProductName) {
-    return 'Your $premiumProductName perks have ended. Subscribe again to bring them back.';
+    return '$premiumProductName 혜택이 종료되었습니다. 다시 구독하여 혜택을 되살리세요.';
   }
 
   @override
-  String get premiumPageGrace =>
-      'We could not renew your subscription. Update your payment method to keep your perks.';
+  String get premiumPageGrace => '구독을 갱신하지 못했습니다. 혜택을 유지하려면 결제 수단을 업데이트하세요.';
 
   @override
   String premiumPageGiftGrace(String premiumProductName) {
-    return 'Your gift time has ended. Subscribe to keep $premiumProductName.';
+    return '선물 받은 기간이 종료되었습니다. $premiumProductName을(를) 계속 이용하려면 구독하세요.';
   }
 
   @override
   String get premiumPageAboutCompany =>
-      'OpenPak is made by OpenPak Platform AB, a small independent company in Sweden. We have no venture capital, and we won\'t take any. OpenPak is paid for by the people who use it and choose to support it.';
+      'OpenPak은 스웨덴의 작은 독립 기업인 OpenPak Platform AB가 만들고 있습니다. 저희는 벤처 캐피털 투자를 받지 않았으며 앞으로도 받지 않을 것입니다. OpenPak은 이를 사용하고 후원하기로 선택한 사람들의 힘으로 운영됩니다.';
 
   @override
-  String get premiumPageAboutFounderRole => 'Creator of OpenPak';
+  String get premiumPageAboutFounderRole => 'OpenPak 제작자';
 
   @override
   String premiumPageAboutLink(String productName, String premiumProductName) {
-    return 'Why $productName has $premiumProductName';
+    return '$productName에 $premiumProductName이(가) 있는 이유';
   }
 
   @override
   String premiumPageAddsTitle(String premiumProductName) {
-    return 'What $premiumProductName adds';
+    return '$premiumProductName 추가 혜택';
   }
 
   @override
   String premiumPageShowcaseStream(String resolution, String fps) {
-    return 'Screen share in up to $resolution at $fps fps';
+    return '최대 $resolution, ${fps}fps로 화면 공유';
   }
 
   @override
   String premiumPageShowcaseStreamIos(String resolution, String fps) {
-    return 'Screen share in up to $resolution at $fps fps in the desktop app';
+    return '데스크톱 앱에서 최대 $resolution, ${fps}fps로 화면 공유';
   }
 
   @override
   String premiumPageShowcaseUpload(String size) {
-    return 'Send files up to $size';
+    return '최대 $size 파일 전송';
   }
 
   @override
@@ -10981,42 +10955,40 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
 
   @override
   String premiumPageVideoQualityValue(String resolution, String fps) {
-    return '$resolution at $fps fps';
+    return '$resolution, ${fps}fps';
   }
 
   @override
-  String get premiumPagePerkCustomTag =>
-      'Pick the 4-digit number after your username';
+  String get premiumPagePerkCustomTag => '사용자 이름 뒤의 4자리 숫자 직접 선택';
 
   @override
-  String get premiumPagePerkScreenShare => 'Screen share quality';
+  String get premiumPagePerkScreenShare => '화면 공유 화질';
 
   @override
-  String get premiumPagePerkCamera => 'Camera quality';
+  String get premiumPagePerkCamera => '카메라 화질';
 
   @override
-  String get premiumPagePerkEntranceSound =>
-      'An entrance sound that plays when you join a voice channel';
+  String get premiumPagePerkEntranceSound => '음성 채널에 참여할 때 재생되는 입장 사운드';
 
   @override
-  String get premiumPageTagFootnoteMarker => 'Footnote about custom tags';
+  String get premiumPageTagFootnoteMarker => '사용자 지정 태그 관련 각주';
 
   @override
-  String get premiumPageFreeTitle => 'Free for everyone';
+  String get premiumPageFreeTitle => '모두에게 무료 제공';
 
   @override
-  String get premiumPageFreeAccountTitle => 'Your account';
+  String get premiumPageFreeAccountTitle => '내 계정';
 
   @override
-  String get premiumPageFreeCommunityTitle => 'Every community';
+  String get premiumPageFreeCommunityTitle => '모든 커뮤니티';
 
   @override
   String premiumPageFreeCommunities(int count, String countText) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Join up to $countText communities',
-      one: 'Join up to $countText community',
+      other: '커뮤니티 최대 $countText개 참여',
+      one: '커뮤니티 최대 $countText개 참여',
     );
     return '$_temp0';
   }
@@ -11026,22 +10998,22 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Messages up to $countText characters long',
-      one: 'Messages up to $countText character long',
+      other: '최대 $countText자 길이의 메시지',
+      one: '최대 $countText자 길이의 메시지',
     );
     return '$_temp0';
   }
 
   @override
-  String get premiumPageFreeCalls => 'Voice and video calls and screen sharing';
+  String get premiumPageFreeCalls => '음성 및 영상 통화와 화면 공유';
 
   @override
   String premiumPageFreeEmojis(int count, String countText) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$countText custom emojis',
-      one: '$countText custom emoji',
+      other: '커스텀 이모티콘 $countText개',
+      one: '커스텀 이모티콘 $countText개',
     );
     return '$_temp0';
   }
@@ -11051,25 +11023,25 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$countText stickers',
-      one: '$countText sticker',
+      other: '스티커 $countText개',
+      one: '스티커 $countText개',
     );
     return '$_temp0';
   }
 
   @override
-  String get premiumPageFreeRoleIcons => 'Role icons';
+  String get premiumPageFreeRoleIcons => '역할 아이콘';
 
   @override
-  String get premiumPageFreeAnimatedIcon => 'An animated icon and banner';
+  String get premiumPageFreeAnimatedIcon => '애니메이션 아이콘 및 배너';
 
   @override
   String premiumPageFreeRoles(int count, String countText) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$countText roles',
-      one: '$countText role',
+      other: '역할 $countText개',
+      one: '역할 $countText개',
     );
     return '$_temp0';
   }
@@ -11079,46 +11051,43 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$countText channels',
-      one: '$countText channel',
+      other: '채널 $countText개',
+      one: '채널 $countText개',
     );
     return '$_temp0';
   }
 
   @override
   String premiumPageFreeNoBoosts(String premiumProductName) {
-    return 'There are no boosts. $premiumProductName only changes your own account.';
+    return '부스트 기능은 없습니다. $premiumProductName은(는) 본인의 계정에만 적용됩니다.';
   }
 
   @override
   String premiumPageSupportTitle(String productName) {
-    return 'Other ways to support $productName';
+    return '$productName을(를) 후원하는 다른 방법';
   }
 
   @override
   String premiumPageSupportLead(String productName) {
-    return 'If open source and self-hosting are the parts you care about most, the Operator Pass and donations are good ways to support $productName.';
+    return '오픈 소스와 셀프 호스팅을 가장 중요하게 생각하신다면, Operator Pass와 기부를 통해 $productName을(를) 후원하실 수 있습니다.';
   }
 
   @override
-  String get premiumPageOperatorPassBody =>
-      'A one-time purchase that comes with a numbered certificate.';
+  String get premiumPageOperatorPassBody => '고유 번호가 부여된 인증서가 포함된 일회성 구매 상품입니다.';
 
   @override
-  String get premiumPageDonateTitle => 'Donate';
+  String get premiumPageDonateTitle => '기부하기';
 
   @override
-  String get premiumPageDonateBody =>
-      'Give any amount, once, every month or every year.';
+  String get premiumPageDonateBody => '원하는 금액을 일회성, 매월 또는 매년 자유롭게 후원할 수 있습니다.';
 
   @override
   String premiumPageClosing(String productName) {
-    return 'If you choose to support $productName, thank you.';
+    return '$productName을(를) 후원해 주시기로 선택하셨다면 진심으로 감사드립니다.';
   }
 
   @override
-  String get premiumPageClosingGift =>
-      'Your remaining gift time is added after your paid period.';
+  String get premiumPageClosingGift => '남은 선물 기간은 유료 구독 기간이 끝난 뒤에 이어서 추가됩니다.';
 
   @override
   String get storePlutoniumVisionaryStatus =>
@@ -11174,7 +11143,7 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
       '음성 및 영상 통화 중 확인 프롬프트를 제어합니다.';
 
   @override
-  String get audioAndVideoInputAndOutputTitle => 'Input and output';
+  String get audioAndVideoInputAndOutputTitle => '입력 및 출력';
 
   @override
   String get audioAndVideoInputDeviceLabel => '입력 장치';
@@ -11236,65 +11205,62 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
 
   @override
   String get audioAndVideoAutoGainControlDescription =>
-      'Evens out your mic volume so you are not too quiet.';
+      '목소리가 너무 작게 들리지 않도록 마이크 음량을 고르게 맞춥니다.';
 
   @override
-  String get audioAndVideoNoiseSuppressionGateLabel => 'Noise gate';
+  String get audioAndVideoNoiseSuppressionGateLabel => '노이즈 게이트';
 
   @override
   String get audioAndVideoNoiseSuppressionNoneDescription =>
-      'Keeps all background noise.';
+      '모든 배경 소음을 그대로 유지합니다.';
 
   @override
   String get audioAndVideoNoiseSuppressionStandardDescription =>
-      'Reduces steady sounds like fans.';
+      '팬 소리 같은 일정한 소음을 줄여줍니다.';
 
   @override
   String get audioAndVideoNoiseSuppressionGateDescription =>
-      'Mutes your mic while you\'re quiet. Doesn\'t remove noise while you talk.';
+      '말하지 않을 때 마이크를 음소거합니다. 말하는 동안의 소음은 제거하지 않습니다.';
 
   @override
   String get audioAndVideoNoiseSuppressionRnnoiseDescription =>
-      'Recommended. Removes noise like typing and fans while you talk.';
+      '권장. 말하는 동안에도 타이핑 소리나 팬 소리 같은 소음을 제거합니다.';
 
   @override
   String audioAndVideoNoiseSuppressionFallback(
     String requested,
     String effective,
   ) {
-    return '$requested could not start. Using $effective instead.';
+    return '$requested을(를) 시작할 수 없어 대신 $effective을(를) 사용합니다.';
   }
 
   @override
   String get audioAndVideoEchoCancellationDescription =>
-      'Stops your speakers from looping back into your mic.';
+      '스피커 소리가 마이크로 다시 들어가는 현상을 방지합니다.';
 
   @override
-  String get voiceAudioProcessingDirectInput =>
-      'Audio processing (direct input, raw)';
+  String get voiceAudioProcessingDirectInput => '오디오 처리 (직접 입력, 원본)';
 
   @override
-  String get voiceAudioProcessingFocusedVoice =>
-      'Audio processing (focused voice)';
+  String get voiceAudioProcessingFocusedVoice => '오디오 처리 (음성 집중)';
 
   @override
-  String get voiceAudioProcessingCustomEnhanced =>
-      'Audio processing (custom, enhanced)';
+  String get voiceAudioProcessingCustomEnhanced => '오디오 처리 (사용자 지정, 향상됨)';
 
   @override
-  String get voiceAudioProcessingCustom => 'Audio processing (custom)';
+  String get voiceAudioProcessingCustom => '오디오 처리 (사용자 지정)';
 
   @override
   String get voiceAudioProcessingCustomNoSuppression =>
-      'Audio processing (custom, no suppression)';
+      '오디오 처리 (사용자 지정, 소음 억제 없음)';
 
   @override
   String audioAndVideoExternalProcessorWarning(String processor) {
-    return 'Looks like you\'re using $processor. Stacking OpenPak\'s processing on top can cause pumping or distortion. Direct input passes your audio through untouched.';
+    return '$processor을(를) 사용 중인 것 같습니다. OpenPak의 오디오 처리를 중복 적용하면 음량이 출렁이거나 왜곡될 수 있습니다. 직접 입력을 사용하면 오디오를 가공 없이 그대로 전달합니다.';
   }
 
   @override
-  String get audioAndVideoSwitchToDirectInput => 'Switch to direct input';
+  String get audioAndVideoSwitchToDirectInput => '직접 입력으로 전환';
 
   @override
   String get audioAndVideoMicTestSectionTitle => '마이크 테스트';
@@ -11345,26 +11311,26 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
   String get audioAndVideoQuality1440pLabel => '1440p';
 
   @override
-  String get audioAndVideoQualitySourceLabel => 'Source';
+  String get audioAndVideoQualitySourceLabel => '원본';
 
   @override
-  String get audioAndVideoStreamingModeSectionTitle => 'Streaming mode';
+  String get audioAndVideoStreamingModeSectionTitle => '스트리밍 모드';
 
   @override
-  String get audioAndVideoStreamingModeGaming => 'Gaming';
+  String get audioAndVideoStreamingModeGaming => '게임';
 
   @override
-  String get audioAndVideoStreamingModeScreenShare => 'Screen share';
+  String get audioAndVideoStreamingModeScreenShare => '화면 공유';
 
   @override
-  String get audioAndVideoStreamingModeCustom => 'Custom';
+  String get audioAndVideoStreamingModeCustom => '사용자 지정';
 
   @override
   String audioAndVideoStreamingModeGamingDescription(
     int frameRate,
     String resolution,
   ) {
-    return 'Smooth $frameRate FPS at up to $resolution';
+    return '최대 $resolution에서 부드러운 $frameRate FPS';
   }
 
   @override
@@ -11372,16 +11338,15 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String resolution,
     int frameRate,
   ) {
-    return 'Sharp text at up to $resolution, $frameRate FPS';
+    return '최대 $resolution, $frameRate FPS의 선명한 텍스트';
   }
 
   @override
-  String get audioAndVideoStreamingModeCustomDescription =>
-      'Dial in your own numbers';
+  String get audioAndVideoStreamingModeCustomDescription => '원하는 수치를 직접 설정';
 
   @override
   String audioAndVideoScreenSharePresetOwned(String preset) {
-    return 'Set by the $preset preset. Picking a value here switches to Custom.';
+    return '$preset 프리셋으로 설정되어 있습니다. 여기에서 값을 선택하면 사용자 지정으로 전환됩니다.';
   }
 
   @override
@@ -11392,41 +11357,39 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String resolution,
     int frameRate,
   ) {
-    return 'Your saved $savedResolution at $savedFrameRate FPS needs $premiumProductName, so shares use $resolution at $frameRate FPS.';
+    return '저장된 $savedResolution($savedFrameRate FPS) 설정에는 $premiumProductName이(가) 필요하므로 $resolution($frameRate FPS)로 공유합니다.';
   }
 
   @override
-  String get audioAndVideoScreenShareGroupTitle => 'Screen share';
+  String get audioAndVideoScreenShareGroupTitle => '화면 공유';
 
   @override
   String audioAndVideoScreenShareUpsellTitle(String premiumProductName) {
-    return 'Unlock HD screen share with $premiumProductName';
+    return '$premiumProductName으로 HD 화면 공유 잠금 해제';
   }
 
   @override
   String get audioAndVideoScreenShareUpsellDescription =>
-      'Share your screen in high definition (1080p), quad HD (1440p), or native source resolution, at up to 60 FPS.';
+      '최대 60 FPS로 고화질(1080p), QHD(1440p) 또는 원본 해상도 화면 공유를 이용하세요.';
 
   @override
   String get audioAndVideoScreenShareUpsellDescriptionMobile =>
-      'Share your screen in 1080p in the app, and in quad HD (1440p) or native source resolution at up to 60 FPS in the desktop app.';
+      '모바일 앱에서는 1080p로, 데스크톱 앱에서는 최대 60 FPS의 QHD(1440p) 또는 원본 해상도로 화면을 공유하세요.';
 
   @override
   String audioAndVideoGetPremium(String premiumProductName) {
-    return 'Get $premiumProductName';
+    return '$premiumProductName 이용하기';
   }
 
   @override
-  String get audioAndVideoAdvancedVideoSettingsLabel =>
-      'Advanced video settings';
+  String get audioAndVideoAdvancedVideoSettingsLabel => '고급 비디오 설정';
 
   @override
-  String get audioAndVideoOpenAdvancedMediaSettings =>
-      'Open advanced media settings';
+  String get audioAndVideoOpenAdvancedMediaSettings => '고급 미디어 설정 열기';
 
   @override
   String audioAndVideoHighFrameRateRequiresPremium(String premiumProductName) {
-    return 'Frame rates above 30 FPS require $premiumProductName';
+    return '30 FPS 초과의 프레임 속도에는 $premiumProductName이(가) 필요합니다';
   }
 
   @override
@@ -11434,22 +11397,22 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String resolution,
     int frameRate,
   ) {
-    return 'This instance currently allows screen sharing up to $resolution at $frameRate FPS.';
+    return '이 인스턴스는 현재 최대 $resolution, $frameRate FPS의 화면 공유를 허용합니다.';
   }
 
   @override
   String get audioAndVideoIosScreenShareLimit =>
-      'Screen sharing on iOS is limited to 1080p.';
+      'iOS에서의 화면 공유는 최대 1080p로 제한됩니다.';
 
   @override
-  String get audioAndVideoScreenShareBitrateLabel => 'Bitrate';
+  String get audioAndVideoScreenShareBitrateLabel => '비트레이트';
 
   @override
   String get audioAndVideoScreenShareBitrateDescription =>
-      'With Automatic, the bitrate follows your resolution and frame rate. Higher values keep fast motion sharper and use more upload bandwidth.';
+      '자동으로 설정하면 해상도와 프레임 속도에 맞춰 비트레이트가 조절됩니다. 값이 높을수록 빠른 화면 전환이 선명해지지만 업로드 대역폭을 더 많이 사용합니다.';
 
   @override
-  String get audioAndVideoScreenShareBitrateAutomatic => 'Automatic';
+  String get audioAndVideoScreenShareBitrateAutomatic => '자동';
 
   @override
   String audioAndVideoScreenShareBitrateMbps(String bitrate) {
@@ -11513,43 +11476,42 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
 
   @override
   String get notificationsMentionNoPreferenceBody =>
-      'People choose whether to @mention you when they reply.';
+      '상대방이 답장할 때 @멘션 여부를 직접 선택합니다.';
 
   @override
   String get notificationsMentionPreferMentionName => '@멘션 받기 선호';
 
   @override
   String get notificationsMentionPreferMentionBody =>
-      'Replies @mention you by default. People can turn it off without a warning.';
+      '답장 시 기본적으로 회원님을 @멘션합니다. 상대방이 경고 없이 끌 수 있습니다.';
 
   @override
-  String get notificationsMentionPreferMentionWarnName =>
-      'Prefer @mention, with a warning';
+  String get notificationsMentionPreferMentionWarnName => '@멘션 선호 (경고 표시)';
 
   @override
   String get notificationsMentionPreferMentionWarnBody =>
-      'Replies @mention you by default. People see a lock on the @ button and are asked to confirm before turning it off.';
+      '답장 시 기본적으로 회원님을 @멘션합니다. 상대방의 @ 버튼에 잠금 표시가 나타나며 끄기 전에 확인을 요청합니다.';
 
   @override
   String get notificationsMentionPreferNoMentionName => '@멘션 안 받기 선호';
 
   @override
   String get notificationsMentionPreferNoMentionBody =>
-      'Replies don\'t @mention you by default. People can turn it on without a warning.';
+      '답장 시 기본적으로 회원님을 @멘션하지 않습니다. 상대방이 경고 없이 켤 수 있습니다.';
 
   @override
   String get notificationsMentionPreferNoMentionWarnName =>
-      'Prefer no @mention, with a warning';
+      '@멘션 안 함 선호 (경고 표시)';
 
   @override
   String get notificationsMentionPreferNoMentionWarnBody =>
-      'Replies don\'t @mention you by default. People see a lock on the @ button and are asked to confirm before turning it on.';
+      '답장 시 기본적으로 회원님을 @멘션하지 않습니다. 상대방의 @ 버튼에 잠금 표시가 나타나며 켜기 전에 확인을 요청합니다.';
 
   @override
-  String get notificationsMentionPreferenceSearchWarning => 'Warning';
+  String get notificationsMentionPreferenceSearchWarning => '경고';
 
   @override
-  String get notificationsMentionPreferenceSearchLock => 'Lock';
+  String get notificationsMentionPreferenceSearchLock => '잠금';
 
   @override
   String get notificationsTtsSectionTitle => '텍스트 음성 변환 알림';
@@ -11621,14 +11583,14 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
   String get notificationsDisableAllSoundsDescription => '기존 알림음 설정은 유지됩니다.';
 
   @override
-  String get notificationsSoundCooldownLabel => 'Quiet follow-up messages';
+  String get notificationsSoundCooldownLabel => '연속 메시지 알림음 끄기';
 
   @override
   String get notificationsSoundCooldownDescription =>
-      'Only the first message in a conversation plays a sound. Messages that follow soon after arrive silently until you open it. While the app is open, messages that mention you always play a sound.';
+      '대화에서 첫 번째 메시지에만 알림음이 울립니다. 곧바로 이어지는 메시지는 대화를 열 때까지 무음으로 도착합니다. 앱이 열려 있을 때 회원님을 멘션하는 메시지에는 항상 알림음이 울립니다.';
 
   @override
-  String get notificationsSoundCooldownDurationLabel => 'Stay quiet for';
+  String get notificationsSoundCooldownDurationLabel => '무음 유지 시간';
 
   @override
   String get notificationsShowMoreSoundEffects => '효과음 더 보기';
@@ -11763,14 +11725,14 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
   String get notificationsPushDeliveryGatewayLabel => '게이트웨이';
 
   @override
-  String get notificationsPushDeliveryBackgroundLabel => 'Background delivery';
+  String get notificationsPushDeliveryBackgroundLabel => '백그라운드 전달';
 
   @override
-  String get notificationsPushDeliveryBackgroundRestricted => 'Restricted';
+  String get notificationsPushDeliveryBackgroundRestricted => '제한됨';
 
   @override
   String get notificationsPushDeliveryBackgroundAllowAccessibility =>
-      'Background delivery restricted. Allow OpenPak to run in the background so notifications arrive on time';
+      '백그라운드 전달이 제한되었습니다. 알림이 제때 도착하도록 OpenPak의 백그라운드 실행을 허용하세요';
 
   @override
   String get notificationsPushDeliveryRelayLabel => 'OpenPak 푸시 릴레이';
@@ -11824,7 +11786,7 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
 
   @override
   String pushRelayConsentDeclinedToast(String settingLabel) {
-    return 'Push notifications stay off for this account on this device. You can turn them on later with \"$settingLabel\" in notification settings.';
+    return '이 기기에서 해당 계정의 푸시 알림이 꺼진 상태로 유지됩니다. 나중에 알림 설정의 \"$settingLabel\"에서 켤 수 있습니다.';
   }
 
   @override
@@ -12574,7 +12536,7 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
       '다른 이름을 사용하거나 @ / # / ! / * 접두사를 사용하여 결과를 필터링해 보세요.';
 
   @override
-  String get quickSwitcherTitle => 'Quick switcher';
+  String get quickSwitcherTitle => '빠른 전환';
 
   @override
   String quickSwitcherFooterPrefixHint(
@@ -12583,21 +12545,21 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String voiceChannelPrefix,
     String communityPrefix,
   ) {
-    return 'Start searches with $peoplePrefix $textChannelPrefix $voiceChannelPrefix $communityPrefix to narrow down results.';
+    return '검색어 앞에 $peoplePrefix $textChannelPrefix $voiceChannelPrefix $communityPrefix를 입력하여 결과를 좁힐 수 있습니다.';
   }
 
   @override
-  String get discoverySidebarApps => 'Apps';
+  String get discoverySidebarApps => '앱';
 
   @override
-  String get discoverySidebarThemes => 'Themes';
+  String get discoverySidebarThemes => '테마';
 
   @override
-  String get discoverySidebarComingSoon => 'Coming soon';
+  String get discoverySidebarComingSoon => '출시 예정';
 
   @override
   String discoverySidebarComingSoonItem(String itemLabel) {
-    return '$itemLabel, coming soon';
+    return '$itemLabel, 출시 예정';
   }
 
   @override
@@ -12709,10 +12671,10 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
   String get uiReset => '초기화';
 
   @override
-  String get uiUnsavedChangesCareful => 'Careful — you have unsaved changes';
+  String get uiUnsavedChangesCareful => '주의 — 저장하지 않은 변경 사항이 있습니다';
 
   @override
-  String get uiSaveChanges => 'Save changes';
+  String get uiSaveChanges => '변경 사항 저장';
 
   @override
   String get uiOpenColorPicker => '색상 선택기 열기';
@@ -12859,12 +12821,12 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
 
   @override
   String discoveryFilteringByLanguage(String language) {
-    return 'Filtering by $language';
+    return '$language 필터링 중';
   }
 
   @override
   String discoverySearchResultsFor(String query) {
-    return 'Search results for “$query”';
+    return '“$query” 검색 결과';
   }
 
   @override
@@ -12907,14 +12869,14 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
   String get discoveryJoinCommunity => '커뮤니티 참여하기';
 
   @override
-  String get discoveryOpenCommunity => 'Open community';
+  String get discoveryOpenCommunity => '커뮤니티 열기';
 
   @override
-  String get discoveryPublicCommunity => 'Public community';
+  String get discoveryPublicCommunity => '공개 커뮤니티';
 
   @override
   String discoveryPreviewCommunity(String communityName) {
-    return 'Preview $communityName';
+    return '$communityName 미리 보기';
   }
 
   @override
@@ -13302,7 +13264,7 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
 
   @override
   String get guildNavbarInvitesPausedWarning =>
-      'Invites are paused in this community by an admin. While this invite can be created, it cannot be accepted until invites are re-enabled.';
+      '관리자가 이 커뮤니티의 초대를 일시 중지했습니다. 이 초대 링크를 만들 수는 있지만 초대가 다시 활성화되기 전까지는 수락할 수 없습니다.';
 
   @override
   String get guildNavbarSearchFriends => '친구 검색';
@@ -14035,25 +13997,25 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
       '스레드와 포럼 게시물에 메시지를 보낼 수 있습니다.';
 
   @override
-  String get permissionCreatePosts => 'Create posts';
+  String get permissionCreatePosts => '게시물 만들기';
 
   @override
   String get permissionCreatePostsDescription =>
-      'Allows members to create posts in this channel.';
+      '멤버가 이 채널에서 게시물을 만들 수 있도록 허용합니다.';
 
   @override
-  String get permissionSendMessagesInPosts => 'Send messages in posts';
+  String get permissionSendMessagesInPosts => '게시물에서 메시지 보내기';
 
   @override
   String get permissionSendMessagesInPostsDescription =>
-      'Allows members to send messages in posts.';
+      '멤버가 게시물에서 메시지를 보낼 수 있도록 허용합니다.';
 
   @override
-  String get permissionManagePosts => 'Manage posts';
+  String get permissionManagePosts => '게시물 관리';
 
   @override
   String get permissionManagePostsDescription =>
-      'Allows members to rename, close, lock, pin and delete posts, and to edit their tags.';
+      '멤버가 게시물의 이름을 변경하고, 닫고, 잠그고, 고정 및 삭제하고, 태그를 편집할 수 있도록 허용합니다.';
 
   @override
   String get threadErrorArchived => '보관된 스레드입니다.';
@@ -16464,12 +16426,11 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
       '다른 커뮤니티에서 이 채널을 팔로우하고 게시하는 내용의 복사본을 받을 수 있습니다.';
 
   @override
-  String get channelSettingsModeratorsSeeAnonymousVotes =>
-      'Moderators can see anonymous votes';
+  String get channelSettingsModeratorsSeeAnonymousVotes => '관리자가 익명 투표를 볼 수 있음';
 
   @override
   String get channelSettingsModeratorsSeeAnonymousVotesDescription =>
-      'Members with the See votes on anonymous polls permission can see who voted on anonymous polls in this channel. Polls keep the setting they had when they were posted.';
+      '익명 투표 내역 보기 권한이 있는 멤버가 이 채널의 익명 투표에서 누가 투표했는지 볼 수 있습니다. 투표는 게시될 당시의 설정을 유지합니다.';
 
   @override
   String get channelSettingsStopAnnouncementTitle => '공지 채널 사용을 중지하시겠어요?';
@@ -16818,17 +16779,17 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count new',
-      one: '1 new',
+      other: '새 메시지 $count',
+      one: '새 메시지 1',
     );
     return '$_temp0';
   }
 
   @override
-  String get forumPostHasNewMessagesShort => 'New';
+  String get forumPostHasNewMessagesShort => '새 글';
 
   @override
-  String get forumPostHasNewMessages => 'New messages';
+  String get forumPostHasNewMessages => '새 메시지';
 
   @override
   String get forumPostReact => '기본 반응 추가';
@@ -17188,19 +17149,17 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
   String get errorUnexpectedTryAgain => '예기치 않은 오류가 발생했습니다. 다시 시도해 주세요.';
 
   @override
-  String get errorTwoFactorRequiredTitle =>
-      'Two-factor authentication required';
+  String get errorTwoFactorRequiredTitle => '2단계 인증 필요';
 
   @override
   String get errorTwoFactorRequiredMessage =>
-      'This community requires two-factor authentication for moderation actions. Set up 2FA on your account to continue.';
+      '이 커뮤니티에서는 관리 작업을 수행하려면 2단계 인증이 필요합니다. 계속하려면 계정에 2단계 인증을 설정하세요.';
 
   @override
-  String get errorTwoFactorRequiredSetUp => 'Set up 2FA';
+  String get errorTwoFactorRequiredSetUp => '2단계 인증 설정';
 
   @override
-  String get memberRolesUpdateFailed =>
-      'Couldn\'t update this member\'s roles. Try again.';
+  String get memberRolesUpdateFailed => '이 멤버의 역할을 업데이트하지 못했습니다. 다시 시도해 주세요.';
 
   @override
   String get errorMessagingPausedTitle => '메시지 기능이 잠시 멈춰 있어요';
@@ -17726,166 +17685,163 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
   }
 
   @override
-  String get appLockSettingTitle => 'App lock';
+  String get appLockSettingTitle => '앱 잠금';
 
   @override
-  String get appLockConfigure => 'Configure';
+  String get appLockConfigure => '설정';
 
   @override
   String get appLockSettingDescription =>
-      'OpenPak asks for your PIN after it has been in the background for the time you choose. App lock applies to every account on this device.';
+      '선택한 시간 동안 백그라운드에 머문 뒤 OpenPak이 PIN을 요청합니다. 앱 잠금은 이 기기의 모든 계정에 적용됩니다.';
 
   @override
-  String get appLockTimeoutLabel => 'Lock after';
+  String get appLockTimeoutLabel => '잠금 대기 시간';
 
   @override
-  String get appLockTimeoutImmediately => 'Immediately';
+  String get appLockTimeoutImmediately => '즉시';
 
   @override
-  String get appLockTimeoutThirtySeconds => '30 seconds';
+  String get appLockTimeoutThirtySeconds => '30초';
 
   @override
-  String get appLockTimeoutOneMinute => '1 minute';
+  String get appLockTimeoutOneMinute => '1분';
 
   @override
-  String get appLockTimeoutFiveMinutes => '5 minutes';
+  String get appLockTimeoutFiveMinutes => '5분';
 
   @override
-  String get appLockTimeoutFifteenMinutes => '15 minutes';
+  String get appLockTimeoutFifteenMinutes => '15분';
 
   @override
-  String get appLockTimeoutOneHour => '1 hour';
+  String get appLockTimeoutOneHour => '1시간';
 
   @override
-  String get appLockTurnOff => 'Turn off app lock';
+  String get appLockTurnOff => '앱 잠금 끄기';
 
   @override
-  String get appLockTurnOffConfirmTitle => 'Turn off app lock?';
+  String get appLockTurnOffConfirmTitle => '앱 잠금을 끄시겠습니까?';
 
   @override
-  String get appLockTurnOffConfirmBody =>
-      'OpenPak will open without asking for your PIN.';
+  String get appLockTurnOffConfirmBody => '이제 PIN을 입력하지 않고도 OpenPak을 열 수 있습니다.';
 
   @override
-  String get appLockEnterCurrentPinTitle => 'Enter your PIN';
+  String get appLockEnterCurrentPinTitle => 'PIN 입력';
 
   @override
   String appLockEnterCurrentPinSubtitle(int digits) {
-    return 'Enter your current $digits-digit PIN to continue.';
+    return '계속하려면 현재 $digits자리 PIN을 입력하세요.';
   }
 
   @override
-  String get appLockSetPinTitle => 'Set a PIN';
+  String get appLockSetPinTitle => 'PIN 설정';
 
   @override
   String appLockCreatePinSubtitle(int digits) {
-    return 'Choose a $digits-digit PIN.';
+    return '$digits자리 PIN을 설정하세요.';
   }
 
   @override
-  String get appLockConfirmPinSubtitle => 'Enter the PIN again to confirm';
+  String get appLockConfirmPinSubtitle => '확인을 위해 PIN을 다시 입력하세요';
 
   @override
-  String get appLockPinMismatch => 'The PINs don\'t match. Try again.';
+  String get appLockPinMismatch => 'PIN이 일치하지 않습니다. 다시 시도해 주세요.';
 
   @override
-  String get appLockTooManyAttemptsShort =>
-      'Too many attempts. Wait before trying again.';
+  String get appLockTooManyAttemptsShort => '시도 횟수가 너무 많습니다. 잠시 후 다시 시도해 주세요.';
 
   @override
-  String get appLockUnlockTitle => 'Unlock OpenPak';
+  String get appLockUnlockTitle => 'OpenPak 잠금 해제';
 
   @override
   String appLockUnlockSubtitlePin(int digits) {
-    return 'Enter your $digits-digit PIN';
+    return '$digits자리 PIN을 입력하세요';
   }
 
   @override
   String appLockCooldownMessage(String time) {
-    return 'Too many attempts. Try again in $time.';
+    return '시도 횟수가 너무 많습니다. $time 후에 다시 시도해 주세요.';
   }
 
   @override
-  String get appLockWrongPin => 'Incorrect PIN';
+  String get appLockWrongPin => '잘못된 PIN입니다';
 
   @override
-  String get appLockForgotPin => 'Forgot PIN? Sign out';
+  String get appLockForgotPin => 'PIN을 잊으셨나요? 로그아웃';
 
   @override
-  String get appLockSignOutConfirmTitle => 'Sign out and turn off app lock?';
+  String get appLockSignOutConfirmTitle => '로그아웃하고 앱 잠금을 끄시겠습니까?';
 
   @override
-  String get appLockSignOutConfirmBody =>
-      'Every account on this device will be signed out and app lock will be turned off.';
+  String get appLockSignOutConfirmBody => '이 기기의 모든 계정에서 로그아웃되며 앱 잠금이 해제됩니다.';
 
   @override
-  String get appLockBiometricReason => 'Unlock OpenPak';
+  String get appLockBiometricReason => 'OpenPak 잠금 해제';
 
   @override
   String get appLockPinFieldLabel => 'PIN';
 
   @override
-  String get appLockBiometricFailed => 'That didn\'t match. Try again.';
+  String get appLockBiometricFailed => '일치하지 않습니다. 다시 시도해 주세요.';
 
   @override
   String get appLockBiometricFaceId => 'Face ID';
 
   @override
-  String get appLockBiometricFaceUnlock => 'face unlock';
+  String get appLockBiometricFaceUnlock => '얼굴 잠금 해제';
 
   @override
-  String get appLockBiometricFingerprint => 'fingerprint';
+  String get appLockBiometricFingerprint => '지문';
 
   @override
   String get appLockBiometricTouchId => 'Touch ID';
 
   @override
-  String get appLockBiometricGeneric => 'biometrics';
+  String get appLockBiometricGeneric => '생체 인증';
 
   @override
   String appLockUseBiometric(String method) {
-    return 'Use $method';
+    return '$method 사용';
   }
 
   @override
   String appLockUnlockSubtitleWithBiometric(String method) {
-    return 'Use $method or enter your PIN';
+    return '$method을(를) 사용하거나 PIN을 입력하세요';
   }
 
   @override
   String appLockBiometricSwitchLabel(String method) {
-    return 'Unlock with $method';
+    return '$method(으)로 잠금 해제';
   }
 
   @override
-  String get appLockSetPinButton => 'Set PIN';
+  String get appLockSetPinButton => 'PIN 설정';
 
   @override
-  String get appLockChangePinButton => 'Change PIN';
+  String get appLockChangePinButton => 'PIN 변경';
 
   @override
-  String get appLockRowDescription => 'Require a PIN to open OpenPak';
+  String get appLockRowDescription => 'OpenPak을 열 때 PIN 필요';
 
   @override
   String appLockRowDescriptionEnabled(String duration) {
-    return 'On. Locks after $duration in the background.';
+    return '켜짐. 백그라운드에서 $duration 후 잠깁니다.';
   }
 
   @override
   String get appLockRowDescriptionEnabledImmediately =>
-      'On. Locks as soon as you leave OpenPak.';
+      '켜짐. OpenPak에서 나가면 즉시 잠깁니다.';
 
   @override
   String appLockRowDescriptionWithBiometric(String method) {
-    return 'Require a PIN or $method to open OpenPak';
+    return 'OpenPak을 열 때 PIN 또는 $method 필요';
   }
 
   @override
-  String get appLockBiometricSwitchHint => 'Your PIN still works too';
+  String get appLockBiometricSwitchHint => 'PIN도 계속 사용할 수 있습니다';
 
   @override
   String appLockBiometricEither(String first, String second) {
-    return '$first or $second';
+    return '$first 또는 $second';
   }
 
   @override
@@ -17902,18 +17858,18 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
   String get voiceDiagnosticsInCallHint => 'In a call';
 
   @override
-  String get oxygenUpdateAvailable => 'Update available';
+  String get oxygenUpdateAvailable => '업데이트 가능';
 
   @override
-  String get oxygenUpdating => 'Updating…';
+  String get oxygenUpdating => '업데이트 중…';
 
   @override
   String oxygenUpdatingProgress(int percent) {
-    return 'Updating… $percent%';
+    return '업데이트 중… $percent%';
   }
 
   @override
-  String get desktopDownloadsView => 'View downloads';
+  String get desktopDownloadsView => '다운로드 보기';
 
   @override
   String desktopDownloadsViewActive(int count) {
@@ -17924,59 +17880,58 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$countString downloads in progress',
-      one: '$countString download in progress',
+      other: '다운로드 $countString개 진행 중',
+      one: '다운로드 $countString개 진행 중',
     );
-    return 'View downloads. $_temp0';
+    return '다운로드 보기. $_temp0';
   }
 
   @override
-  String get desktopDownloadsTitle => 'Downloads';
+  String get desktopDownloadsTitle => '다운로드';
 
   @override
-  String get desktopDownloadsClear => 'Clear list';
+  String get desktopDownloadsClear => '목록 지우기';
 
   @override
-  String get desktopDownloadsShowInFolder => 'Show in folder';
+  String get desktopDownloadsShowInFolder => '폴더에서 보기';
 
   @override
-  String get desktopDownloadsCancel => 'Cancel download';
+  String get desktopDownloadsCancel => '다운로드 취소';
 
   @override
-  String get desktopDownloadsRemove => 'Remove from list';
+  String get desktopDownloadsRemove => '목록에서 제거';
 
   @override
-  String get desktopDownloadsCompleted => 'Completed';
+  String get desktopDownloadsCompleted => '완료됨';
 
   @override
-  String get desktopDownloadsCancelled =>
-      'Cancelled. The partial file was deleted.';
+  String get desktopDownloadsCancelled => '취소됨. 일부 다운로드된 파일이 삭제되었습니다.';
 
   @override
-  String get desktopDownloadsFileMissing => 'The file was moved or deleted.';
+  String get desktopDownloadsFileMissing => '파일이 이동되었거나 삭제되었습니다.';
 
   @override
-  String get desktopDownloadsFailed => 'Failed';
+  String get desktopDownloadsFailed => '실패함';
 
   @override
-  String get desktopDownloadsStarting => 'Starting';
+  String get desktopDownloadsStarting => '시작 중';
 
   @override
   String desktopDownloadsProgress(String progress, String total) {
-    return '$progress of $total';
+    return '$total 중 $progress';
   }
 
   @override
-  String get desktopDownloadCompleteToast => 'Download complete';
+  String get desktopDownloadCompleteToast => '다운로드 완료';
 
   @override
   String desktopTrayShow(String productName) {
-    return 'Show $productName';
+    return '$productName 표시';
   }
 
   @override
   String desktopTrayHide(String productName) {
-    return 'Hide $productName';
+    return '$productName 숨기기';
   }
 
   @override
@@ -17985,694 +17940,663 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
-    return 'Unread messages: $countString';
+    return '읽지 않은 메시지: $countString';
   }
 
   @override
-  String get desktopTrayOpenSettings => 'Open settings';
+  String get desktopTrayOpenSettings => '설정 열기';
 
   @override
-  String get desktopTrayStatus => 'Status';
+  String get desktopTrayStatus => '상태';
 
   @override
-  String get desktopTrayAccounts => 'Accounts';
+  String get desktopTrayAccounts => '계정';
 
   @override
-  String get desktopTrayMuteMic => 'Mute microphone';
+  String get desktopTrayMuteMic => '마이크 음소거';
 
   @override
-  String get desktopTrayUnmuteMic => 'Unmute microphone';
+  String get desktopTrayUnmuteMic => '마이크 음소거 해제';
 
   @override
-  String get desktopTrayDeafen => 'Deafen';
+  String get desktopTrayDeafen => '헤드셋 음소거';
 
   @override
-  String get desktopTrayUndeafen => 'Undeafen';
+  String get desktopTrayUndeafen => '헤드셋 음소거 해제';
 
   @override
   String desktopTrayDisconnectFrom(String channel) {
-    return 'Disconnect from $channel';
+    return '$channel 연결 끊기';
   }
 
   @override
-  String get desktopTrayDisconnectVoice => 'Disconnect from voice';
+  String get desktopTrayDisconnectVoice => '음성 연결 끊기';
 
   @override
-  String get desktopTrayCheckForUpdates => 'Check for updates';
+  String get desktopTrayCheckForUpdates => '업데이트 확인';
 
   @override
   String desktopTrayUpdateNow(String productName) {
-    return 'Update $productName now';
+    return '지금 $productName 업데이트';
   }
 
   @override
-  String get desktopTrayCopyBuildInfo => 'Copy build info';
+  String get desktopTrayCopyBuildInfo => '빌드 정보 복사';
 
   @override
   String desktopTrayRestart(String productName) {
-    return 'Restart $productName';
+    return '$productName 다시 시작';
   }
 
   @override
   String desktopTrayQuit(String productName) {
-    return 'Quit $productName';
+    return '$productName 종료';
   }
 
   @override
-  String get userSettingsNavDesktop => 'Desktop';
+  String get userSettingsNavDesktop => '데스크톱';
 
   @override
-  String get desktopSettingsWindowSectionTitle => 'Desktop window';
+  String get desktopSettingsWindowSectionTitle => '데스크톱 창';
 
   @override
-  String get desktopSettingsShowTrayIcon => 'Show system tray icon';
+  String get desktopSettingsShowTrayIcon => '시스템 트레이 아이콘 표시';
 
   @override
-  String get desktopSettingsShowMenuBarIcon => 'Show menu bar icon';
+  String get desktopSettingsShowMenuBarIcon => '메뉴 막대 아이콘 표시';
 
   @override
-  String get desktopSettingsMinimizeToTray => 'Minimize to tray';
+  String get desktopSettingsMinimizeToTray => '트레이로 최소화';
 
   @override
-  String get desktopSettingsMinimizeToMenuBar => 'Minimize to menu bar';
+  String get desktopSettingsMinimizeToMenuBar => '메뉴 막대로 최소화';
 
   @override
-  String get desktopSettingsCloseToTray => 'Close to tray';
+  String get desktopSettingsCloseToTray => '닫을 때 트레이로 최소화';
 
   @override
-  String get desktopSettingsCloseToMenuBar => 'Close to menu bar';
+  String get desktopSettingsCloseToMenuBar => '닫을 때 메뉴 막대로 최소화';
 
   @override
-  String get desktopSettingsLaunchAtLogin => 'Launch at login';
+  String get desktopSettingsLaunchAtLogin => '로그인 시 자동 실행';
 
   @override
-  String get desktopSettingsStartMinimized => 'Start minimized';
+  String get desktopSettingsStartMinimized => '최소화된 상태로 시작';
 
   @override
   String get desktopSettingsStartMinimizedTrayDescription =>
-      'When launched at login, start in the system tray instead of opening the window';
+      '로그인 시 실행될 때 창을 열지 않고 시스템 트레이에서 시작합니다';
 
   @override
   String get desktopSettingsStartMinimizedMenuBarDescription =>
-      'When launched at login, start in the menu bar instead of opening the window';
+      '로그인 시 실행될 때 창을 열지 않고 메뉴 막대에서 시작합니다';
 
   @override
-  String get desktopSettingsRememberWindowState =>
-      'Remember window size and position';
+  String get desktopSettingsRememberWindowState => '창 크기 및 위치 기억';
 
   @override
-  String get desktopSettingsColoredTrayIcon => 'Use colored tray icon';
+  String get desktopSettingsColoredTrayIcon => '컬러 트레이 아이콘 사용';
 
   @override
   String get desktopSettingsColoredTrayIconDescription =>
-      'Show the full-color icon instead of a monochrome one that matches your taskbar.';
+      '작업 표시줄에 맞춘 단색 아이콘 대신 풀 컬러 아이콘을 표시합니다.';
 
   @override
   String get desktopSettingsUnreadLauncherBadge =>
-      'Badge the app icon for unread messages';
+      '읽지 않은 메시지가 있을 때 앱 아이콘에 배지 표시';
 
   @override
   String get desktopSettingsUnreadLauncherBadgeDescription =>
-      'Linux taskbars can only show a number, so unread messages without mentions show as 1. Mentions always show their count.';
+      'Linux 작업 표시줄에는 숫자만 표시할 수 있으므로 멘션이 없는 읽지 않은 메시지는 1로 표시됩니다. 멘션은 항상 실제 개수가 표시됩니다.';
 
   @override
-  String get desktopSettingsDarkTaskbarBadge => 'Use dark taskbar badge';
+  String get desktopSettingsDarkTaskbarBadge => '어두운 작업 표시줄 배지 사용';
 
   @override
   String get desktopSettingsDarkTaskbarBadgeDescription =>
-      'Draw the unread badge on the taskbar button in dark gray instead of red.';
+      '작업 표시줄 버튼의 읽지 않은 메시지 배지를 빨간색 대신 어두운 회색으로 표시합니다.';
 
   @override
-  String get desktopSettingsUseNativeTitleBar => 'Use native title bar';
+  String get desktopSettingsUseNativeTitleBar => '기본 제목 표시줄 사용';
 
   @override
-  String get desktopSettingsRestartRequiredDescription =>
-      'Takes effect after you restart the app.';
+  String get desktopSettingsRestartRequiredDescription => '앱을 다시 시작한 후에 적용됩니다.';
 
   @override
-  String get desktopSettingsTrayIconColorTitle => 'Tray icon color';
+  String get desktopSettingsTrayIconColorTitle => '트레이 아이콘 색상';
 
   @override
   String get desktopSettingsTrayIconColorColoredNotice =>
-      'Turn off the colored tray icon to choose a color here.';
+      '여기에서 색상을 선택하려면 컬러 트레이 아이콘을 꺼주세요.';
 
   @override
-  String get desktopSettingsTrayIconColorAuto => 'Match the taskbar';
+  String get desktopSettingsTrayIconColorAuto => '작업 표시줄에 맞추기';
 
   @override
   String get desktopSettingsTrayIconColorAutoDescription =>
-      'Pick white or black from the color of your taskbar or panel.';
+      '작업 표시줄 또는 패널 색상에 따라 흰색 또는 검은색을 자동으로 선택합니다.';
 
   @override
-  String get desktopSettingsTrayIconColorWhite => 'White';
+  String get desktopSettingsTrayIconColorWhite => '흰색';
 
   @override
-  String get desktopSettingsTrayIconColorBlack => 'Black';
+  String get desktopSettingsTrayIconColorBlack => '검은색';
 
   @override
-  String get desktopBadgeUnreadMessagesNoCount => 'Unread messages';
+  String get desktopBadgeUnreadMessagesNoCount => '읽지 않은 메시지';
 
   @override
-  String get notificationsInAppLabel => 'Show in-app notifications';
+  String get notificationsInAppLabel => '앱 내 알림 표시';
 
   @override
   String get notificationsInAppDescription =>
-      'Show a banner at the top of the app when a new message arrives while you\'re using it.';
+      '앱을 사용하는 중에 새 메시지가 도착하면 화면 상단에 배너를 표시합니다.';
 
   @override
   String get inAppNotificationSemanticsHint =>
-      'Double tap to open. Swipe left for the next notification.';
+      '두 번 탭하여 엽니다. 왼쪽으로 스와이프하면 다음 알림을 봅니다.';
 
   @override
-  String get notificationsUnreadMessageBadgeLabel =>
-      'Enable unread message badge';
+  String get notificationsUnreadMessageBadgeLabel => '읽지 않은 메시지 배지 사용';
 
   @override
-  String get keybindActionPushToTalk => 'Push to talk';
+  String get keybindActionPushToTalk => '눌러서 말하기';
 
   @override
-  String get keybindActionPushToMute => 'Push to mute';
+  String get keybindActionPushToMute => '눌러서 음소거';
 
   @override
-  String get keybindActionToggleVoiceActivity =>
-      'Toggle voice activity / push-to-talk';
+  String get keybindActionToggleVoiceActivity => '음성 감지 / 눌러서 말하기 전환';
 
   @override
-  String get keybindRecorderSemanticLabel => 'Record keybind';
+  String get keybindRecorderSemanticLabel => '단축키 녹화';
 
   @override
-  String get keybindRecorderRecording =>
-      'Press a key combination or mouse button…';
+  String get keybindRecorderRecording => '키 조합 또는 마우스 버튼을 누르세요…';
 
   @override
-  String get keybindRecorderUnassigned => 'Not assigned';
+  String get keybindRecorderUnassigned => '할당되지 않음';
 
   @override
-  String get keybindMouseButtonLeft => 'Left mouse button';
+  String get keybindMouseButtonLeft => '마우스 왼쪽 버튼';
 
   @override
-  String get keybindMouseButtonMiddle => 'Middle mouse button';
+  String get keybindMouseButtonMiddle => '마우스 가운데 버튼';
 
   @override
-  String get keybindMouseButtonRight => 'Right mouse button';
+  String get keybindMouseButtonRight => '마우스 오른쪽 버튼';
 
   @override
-  String get keybindMouseButtonBack => 'Mouse back button';
+  String get keybindMouseButtonBack => '마우스 뒤로 버튼';
 
   @override
-  String get keybindMouseButtonForward => 'Mouse forward button';
+  String get keybindMouseButtonForward => '마우스 앞으로 버튼';
 
   @override
   String keybindMouseButtonNumber(int button) {
-    return 'Mouse button $button';
+    return '마우스 버튼 $button';
   }
 
   @override
-  String get keybindsCustomSectionTitle => 'Custom keybinds';
+  String get keybindsCustomSectionTitle => '사용자 지정 단축키';
 
   @override
   String get keybindsCustomSectionDescription =>
-      'Add your own keybinds. A custom keybind replaces the built-in shortcut for the same action.';
+      '나만의 단축키를 추가하세요. 사용자 지정 단축키는 동일한 작업의 기본 단축키를 대체합니다.';
 
   @override
-  String get keybindsAddKeybind => 'Add keybind';
+  String get keybindsAddKeybind => '단축키 추가';
 
   @override
-  String get keybindsRemoveKeybind => 'Remove keybind';
+  String get keybindsRemoveKeybind => '단축키 제거';
 
   @override
-  String get keybindsChooseAction => 'Choose an action';
+  String get keybindsChooseAction => '작업 선택';
 
   @override
-  String get keybindsDisableBuiltinLabel => 'Disable built-in shortcuts';
+  String get keybindsDisableBuiltinLabel => '기본 단축키 비활성화';
 
   @override
-  String get keybindsDisableBuiltinDescription =>
-      'Only your custom keybinds will work.';
+  String get keybindsDisableBuiltinDescription => '사용자 지정 단축키만 작동합니다.';
 
   @override
-  String get keybindsSyncAcrossDevicesLabel => 'Sync keybinds across devices';
+  String get keybindsSyncAcrossDevicesLabel => '기기 간 단축키 동기화';
 
   @override
   String get keybindsSyncAcrossDevicesDescription =>
-      'Use the same custom keybinds and push-to-talk settings on every device signed in to this account.';
+      '이 계정에 로그인된 모든 기기에서 동일한 사용자 지정 단축키와 눌러서 말하기 설정을 사용합니다.';
 
   @override
-  String get audioAndVideoInputModeTitle => 'Input mode';
+  String get audioAndVideoInputModeTitle => '입력 모드';
 
   @override
-  String get audioAndVideoPushToTalkLabel => 'Push-to-talk';
+  String get audioAndVideoPushToTalkLabel => '눌러서 말하기';
 
   @override
   String get audioAndVideoPushToTalkDescription =>
-      'Your microphone only transmits while you hold the push-to-talk key and the app is focused.';
+      '앱에 포커스가 있고 눌러서 말하기 키를 누르고 있는 동안에만 마이크가 전송됩니다.';
 
   @override
-  String get audioAndVideoPushToTalkKeybindLabel => 'Push-to-talk keybind';
+  String get audioAndVideoPushToTalkKeybindLabel => '눌러서 말하기 단축키';
 
   @override
-  String get audioAndVideoReleaseDelayLabel => 'Release delay';
+  String get audioAndVideoReleaseDelayLabel => '해제 지연 시간';
 
   @override
   String get audioAndVideoReleaseDelayDescription =>
-      'How long your microphone stays on after you let go of the key.';
+      '키에서 손을 뗀 후 마이크가 켜져 있는 시간입니다.';
 
   @override
   String audioAndVideoReleaseDelayMilliseconds(int milliseconds) {
-    return '$milliseconds ms';
+    return '${milliseconds}ms';
   }
 
   @override
   String audioAndVideoReleaseDelaySeconds(String seconds) {
-    return '$seconds s';
+    return '$seconds초';
   }
 
   @override
-  String get audioAndVideoAutoActivityThresholdLabel =>
-      'Auto-set activity threshold';
+  String get audioAndVideoAutoActivityThresholdLabel => '음성 감지 임계값 자동 설정';
 
   @override
   String get audioAndVideoAutoActivityThresholdDescription =>
-      'Turn off to choose how loud you need to be before your microphone transmits.';
+      '끄면 마이크가 전송되기 시작하는 소리 크기를 직접 지정할 수 있습니다.';
 
   @override
-  String get audioAndVideoActivityThresholdLabel => 'Activity threshold';
+  String get audioAndVideoActivityThresholdLabel => '음성 감지 임계값';
 
   @override
   String get audioAndVideoActivityThresholdDescription =>
-      'Your microphone transmits when your input is above this level. Use the mic test to check your levels.';
+      '입력 음량이 이 수준을 넘으면 마이크가 전송됩니다. 마이크 테스트로 수준을 확인해 보세요.';
 
   @override
-  String get audioAndVideoShowConnectionIdsLabel => 'Show connection IDs';
+  String get audioAndVideoShowConnectionIdsLabel => '연결 ID 표시';
 
   @override
   String get audioAndVideoShowConnectionIdsDescription =>
-      'Show the connection ID in the voice connection panel, useful when reporting call problems.';
+      '음성 연결 패널에 연결 ID를 표시합니다. 통화 문제를 신고할 때 유용합니다.';
 
   @override
   String get advancedSettingDisableScreenSharePipLabel =>
-      'Disable picture-in-picture popout for screen shares';
+      '화면 공유 PIP(화면 속 화면) 팝아웃 비활성화';
 
   @override
-  String get advancedSettingScreenShareAv1OptInLabel =>
-      'Allow AV1 screen sharing';
+  String get advancedSettingScreenShareAv1OptInLabel => 'AV1 화면 공유 허용';
 
   @override
   String get advancedSettingScreenShareHevcOptInLabel =>
-      'Allow H.265 (HEVC) screen sharing';
+      'H.265 (HEVC) 화면 공유 허용';
 
   @override
   String get advancedSettingScreenShareOptInDescription =>
-      'Off by default because it may cause compatibility issues for viewers.';
+      '시청자에게 호환성 문제가 발생할 수 있으므로 기본적으로 꺼져 있습니다.';
 
   @override
-  String get entranceSoundSectionTitle => 'Entrance sound';
+  String get entranceSoundSectionTitle => '입장 사운드';
 
   @override
   String get entranceSoundSectionDescription =>
-      'Play a short sound for everyone when you join a voice channel.';
+      '음성 채널에 참여할 때 모두에게 들리는 짧은 사운드를 재생합니다.';
 
   @override
-  String get entranceSoundUnavailable =>
-      'Custom entrance sounds aren\'t available on your account.';
+  String get entranceSoundUnavailable => '계정에서 사용자 지정 입장 사운드를 사용할 수 없습니다.';
 
   @override
-  String get entranceSoundLoadFailed => 'Couldn\'t load your entrance sounds.';
+  String get entranceSoundLoadFailed => '입장 사운드를 불러오지 못했습니다.';
 
   @override
   String get entranceSoundUploadFailed =>
-      'Couldn\'t upload that sound. Use an MP3, OGG, M4A or WAV clip up to 5.2 seconds.';
+      '사운드를 업로드하지 못했습니다. 5.2초 이하의 MP3, OGG, M4A 또는 WAV 클립을 사용하세요.';
 
   @override
-  String get entranceSoundUpdateFailed =>
-      'Couldn\'t update your entrance sound.';
+  String get entranceSoundUpdateFailed => '입장 사운드를 업데이트하지 못했습니다.';
 
   @override
-  String get entranceSoundTooLarge => 'That file is larger than 1 MB.';
+  String get entranceSoundTooLarge => '파일 크기가 1MB를 초과합니다.';
 
   @override
-  String get entranceSoundAppliesTo => 'Applies to';
+  String get entranceSoundAppliesTo => '적용 대상';
 
   @override
-  String get entranceSoundScopeGlobal => 'All communities and DMs';
+  String get entranceSoundScopeGlobal => '모든 커뮤니티 및 DM';
 
   @override
   String get entranceSoundScopeGlobalDescription =>
-      'Used by default unless a community or DM sound overrides it.';
+      '별도로 지정된 커뮤니티나 DM 사운드가 없을 때 기본으로 사용됩니다.';
 
   @override
-  String get entranceSoundScopeGuilds => 'All communities';
+  String get entranceSoundScopeGuilds => '모든 커뮤니티';
 
   @override
-  String get entranceSoundScopeGuildsDescription =>
-      'Used in communities that do not have their own sound.';
+  String get entranceSoundScopeGuildsDescription => '자체 사운드가 없는 커뮤니티에서 사용됩니다.';
 
   @override
-  String get entranceSoundScopeDms => 'Direct messages';
+  String get entranceSoundScopeDms => 'DM';
 
   @override
-  String get entranceSoundScopeDmsDescription =>
-      'Used for all direct-message calls.';
+  String get entranceSoundScopeDmsDescription => '모든 DM 통화에 사용됩니다.';
 
   @override
-  String get entranceSoundScopeGuildDescription =>
-      'Used only in this community.';
+  String get entranceSoundScopeGuildDescription => '이 커뮤니티에서만 사용됩니다.';
 
   @override
-  String get entranceSoundNone => 'No sound';
+  String get entranceSoundNone => '사운드 없음';
 
   @override
   String entranceSoundDuration(String seconds) {
-    return '$seconds s';
+    return '$seconds초';
   }
 
   @override
-  String get entranceSoundPreview => 'Play sound';
+  String get entranceSoundPreview => '사운드 재생';
 
   @override
-  String get entranceSoundDelete => 'Delete from library';
+  String get entranceSoundDelete => '라이브러리에서 삭제';
 
   @override
-  String get entranceSoundUpload => 'Upload new';
+  String get entranceSoundUpload => '새로 업로드';
 
   @override
   String entranceSoundLibraryCount(int count, int max) {
-    return 'Library: $count of $max';
+    return '라이브러리: $count/$max';
   }
 
   @override
-  String get streamerModeSectionTitle => 'Streamer mode';
+  String get streamerModeSectionTitle => '스트리머 모드';
 
   @override
   String get streamerModeSectionDescription =>
-      'Hide personal details and quiet the app while you stream or share your screen.';
+      '방송하거나 화면을 공유하는 동안 개인 정보를 숨기고 알림을 조용히 합니다.';
 
   @override
-  String get streamerModeEnableLabel => 'Enable streamer mode';
+  String get streamerModeEnableLabel => '스트리머 모드 활성화';
 
   @override
-  String get streamerModeAutoEnableLabel =>
-      'Automatically enable streamer mode';
+  String get streamerModeAutoEnableLabel => '스트리머 모드 자동 활성화';
 
   @override
   String get streamerModeAutoEnableDescription =>
-      'Turns on when OBS or XSplit is running.';
+      'OBS 또는 XSplit이 실행 중일 때 자동으로 켜집니다.';
 
   @override
-  String get streamerModeHidePersonalLabel => 'Hide personal information';
+  String get streamerModeHidePersonalLabel => '개인 정보 숨기기';
 
   @override
-  String get streamerModeHidePersonalDescription =>
-      'Hides your email, profile connections and notes.';
+  String get streamerModeHidePersonalDescription => '이메일, 프로필 연결 및 메모를 숨깁니다.';
 
   @override
-  String get streamerModeHideInviteLinksLabel => 'Hide invite links';
+  String get streamerModeHideInviteLinksLabel => '초대 링크 숨기기';
 
   @override
   String get streamerModeHideInviteLinksDescription =>
-      'Invite links are hidden but can still be copied.';
+      '초대 링크가 화면에서 숨겨지지만 복사는 계속할 수 있습니다.';
 
   @override
-  String get streamerModeDisableSoundsLabel => 'Disable all sound effects';
+  String get streamerModeDisableSoundsLabel => '모든 효과음 비활성화';
 
   @override
-  String get streamerModeDisableNotificationsLabel => 'Disable notifications';
+  String get streamerModeDisableNotificationsLabel => '알림 비활성화';
 
   @override
-  String get streamerModeNagbarMessage =>
-      'Streamer mode is on. Personal details are hidden.';
+  String get streamerModeNagbarMessage => '스트리머 모드가 켜져 있습니다. 개인 정보가 숨겨집니다.';
 
   @override
-  String get streamerModeNagbarDisable => 'Turn off';
+  String get streamerModeNagbarDisable => '끄기';
 
   @override
-  String get languageAndTimeRegionalFormatTitle => 'Regional format';
+  String get languageAndTimeRegionalFormatTitle => '지역 형식';
 
   @override
   String get languageAndTimeRegionalFormatDescription =>
-      'Dates, times and numbers follow this format. Prices stay in the currency of your billing country.';
+      '날짜, 시간 및 숫자가 이 형식을 따릅니다. 가격은 결제 국가의 통화로 유지됩니다.';
 
   @override
-  String get languageAndTimeRegionalFormatSearch => 'Search formats…';
+  String get languageAndTimeRegionalFormatSearch => '형식 검색…';
 
   @override
-  String get languageAndTimeRegionalFormatSameAsLanguage => 'Same as language';
+  String get languageAndTimeRegionalFormatSameAsLanguage => '언어와 동일';
 
   @override
-  String get languageAndTimeRegionalFormatSystem => 'System format';
+  String get languageAndTimeRegionalFormatSystem => '시스템 형식';
 
   @override
-  String get languageAndTimeDateFormatTitle => 'Date format';
+  String get languageAndTimeDateFormatTitle => '날짜 형식';
 
   @override
-  String get languageAndTimeDateFormatAuto => 'Auto';
+  String get languageAndTimeDateFormatAuto => '자동';
 
   @override
   String get languageAndTimeDateFormatIso => 'ISO 8601';
 
   @override
-  String get languageAndTimeDateFormatDayFirst => 'Day first';
+  String get languageAndTimeDateFormatDayFirst => '일/월/년';
 
   @override
-  String get languageAndTimeDateFormatMonthFirst => 'Month first';
+  String get languageAndTimeDateFormatMonthFirst => '월/일/년';
 
   @override
-  String get languageAndTimeFormatSyncFailed =>
-      'Couldn\'t save your format. Try again.';
+  String get languageAndTimeFormatSyncFailed => '형식을 저장하지 못했습니다. 다시 시도해 주세요.';
 
   @override
-  String get advancedSettingSequentialFileSendLabel =>
-      'Send file messages in order';
+  String get advancedSettingSequentialFileSendLabel => '파일 메시지 순서대로 전송';
 
   @override
   String get advancedSettingSequentialFileSendDescription =>
-      'Wait for earlier uploads to finish so messages with files arrive in the order you sent them.';
+      '파일이 포함된 메시지가 보낸 순서대로 도착하도록 이전 업로드가 완료될 때까지 기다립니다.';
 
   @override
   String get advancedSettingKeepAttachmentsOnEmptyEditLabel =>
-      'Keep attachments when clearing an edit';
+      '편집 시 텍스트를 비워도 첨부 파일 유지';
 
   @override
   String get advancedSettingKeepAttachmentsOnEmptyEditDescription =>
-      'Saving an edit with no text keeps the attachments instead of doing nothing.';
+      '텍스트 없이 편집을 저장할 때 아무 작업도 하지 않는 대신 첨부 파일을 유지합니다.';
 
   @override
-  String get advancedSettingDoubleClickActionsLabel =>
-      'Double-click a message to edit or reply';
+  String get advancedSettingDoubleClickActionsLabel => '메시지를 더블 클릭하여 편집 또는 답장';
 
   @override
   String get advancedSettingDoubleClickActionsDescription =>
-      'Double-click your own message to edit it, or someone else\'s to reply.';
+      '내 메시지를 더블 클릭하면 편집하고, 다른 사람의 메시지를 더블 클릭하면 답장합니다.';
 
   @override
-  String get messagesMediaConvertEmoticonsLabel => 'Convert emoticons to emoji';
+  String get messagesMediaConvertEmoticonsLabel => '텍스트 이모티콘을 이모지로 변환';
 
   @override
   String get messagesMediaConvertEmoticonsDescription =>
-      'Turns text like :) into 🙂 when you send a message.';
+      '메시지를 보낼 때 :) 같은 텍스트를 🙂로 변환합니다.';
 
   @override
-  String get languageAndTimeSpellcheckTitle => 'Spellcheck';
+  String get languageAndTimeSpellcheckTitle => '맞춤법 검사';
 
   @override
-  String get languageAndTimeSpellcheckLabel => 'Enable spellcheck';
+  String get languageAndTimeSpellcheckLabel => '맞춤법 검사 사용';
 
   @override
   String get languageAndTimeSpellcheckDescription =>
-      'Underline misspelled words while you type messages.';
+      '메시지를 입력하는 동안 철자가 틀린 단어에 밑줄을 표시합니다.';
 
   @override
-  String get securityPasskeyTwoFactorLabel =>
-      'Require a passkey as your second factor';
+  String get securityPasskeyTwoFactorLabel => '2단계 인증으로 패스키 요구';
 
   @override
   String get securityPasskeyTwoFactorDescription =>
-      'Ask for a passkey after your password when you sign in.';
+      '로그인할 때 비밀번호 입력 후 패스키를 요구합니다.';
 
   @override
-  String get securityPasskeyTwoFactorFailed =>
-      'Couldn\'t update passkey two-factor authentication.';
+  String get securityPasskeyTwoFactorFailed => '패스키 2단계 인증 설정을 업데이트하지 못했습니다.';
 
   @override
-  String get advancedSettingShowHelpButtonLabel => 'Show help center button';
+  String get advancedSettingShowHelpButtonLabel => '고객센터 버튼 표시';
 
   @override
   String get advancedSettingShowHelpButtonDescription =>
-      'Show the question mark button at the bottom of the community list.';
+      '커뮤니티 목록 하단에 물음표 버튼을 표시합니다.';
 
   @override
-  String get advancedSettingsCategoryExperimental => 'Experimental';
+  String get advancedSettingsCategoryExperimental => '실험실';
 
   @override
-  String get advancedSettingHideBlockedMessagesLabel =>
-      'Hide messages from blocked users';
+  String get advancedSettingHideBlockedMessagesLabel => '차단한 사용자의 메시지 숨기기';
 
   @override
   String get advancedSettingHideBlockedMessagesDescription =>
-      'Blocked messages are removed from the chat instead of showing a collapsed row.';
+      '차단된 메시지를 접힌 행으로 표시하는 대신 채팅에서 완전히 숨깁니다.';
 
   @override
-  String get accessibilityAnimateGifPickerLabel =>
-      'Play GIFs in the GIF picker';
+  String get accessibilityAnimateGifPickerLabel => 'GIF 선택기에서 GIF 자동 재생';
 
   @override
-  String get guildVanityUrlTitle => 'Vanity URL';
+  String get guildVanityUrlTitle => '맞춤 URL';
 
   @override
-  String get guildVanityUrlDescription =>
-      'Give your community a custom invite link. Leave it empty to remove it.';
+  String get guildVanityUrlDescription => '커뮤니티에 맞춤 초대 링크를 설정하세요. 비워 두면 제거됩니다.';
 
   @override
-  String get guildVanityUrlHint => 'your-community';
+  String get guildVanityUrlHint => 'my-community';
 
   @override
-  String get guildVanityUrlSave => 'Save';
+  String get guildVanityUrlSave => '저장';
 
   @override
   String guildVanityUrlUses(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count uses',
-      one: '1 use',
+      other: '$count회 사용',
+      one: '1회 사용',
     );
     return '$_temp0';
   }
 
   @override
-  String get guildVanityUrlSaved => 'Vanity URL saved.';
+  String get guildVanityUrlSaved => '맞춤 URL이 저장되었습니다.';
 
   @override
-  String get guildVanityUrlRemoved => 'Your vanity URL has been removed.';
+  String get guildVanityUrlRemoved => '맞춤 URL이 제거되었습니다.';
 
   @override
-  String get guildVanityUrlSaveFailed =>
-      'Couldn\'t save the vanity URL. It may already be taken.';
+  String get guildVanityUrlSaveFailed => '맞춤 URL을 저장하지 못했습니다. 이미 사용 중일 수 있습니다.';
 
   @override
-  String get guildVanityUrlLoadFailed =>
-      'Failed to load vanity URL. Try again.';
+  String get guildVanityUrlLoadFailed => '맞춤 URL을 불러오지 못했습니다. 다시 시도해 주세요.';
 
   @override
-  String get guildVanityUrlTooShort =>
-      'Vanity URL must be at least 2 characters long.';
+  String get guildVanityUrlTooShort => '맞춤 URL은 최소 2자 이상이어야 합니다.';
 
   @override
-  String get guildVanityUrlTooLong =>
-      'Vanity URL must be no more than 32 characters long.';
+  String get guildVanityUrlTooLong => '맞춤 URL은 최대 32자 이하여야 합니다.';
 
   @override
   String get guildVanityUrlInvalidCharacters =>
-      'Vanity URL can only contain letters, numbers and hyphens between them.';
+      '맞춤 URL에는 영문자, 숫자 및 그 사이의 하이픈만 사용할 수 있습니다.';
 
   @override
-  String get operatorPassWallTitle => 'Operators\' wall';
+  String get operatorPassWallTitle => '운영자의 벽';
 
   @override
-  String get operatorPassWallShowMeLabel => 'Show me on the wall';
+  String get operatorPassWallShowMeLabel => '벽에 내 프로필 표시';
 
   @override
-  String get operatorPassWallSendChangesLabel =>
-      'Send profile changes to the wall';
+  String get operatorPassWallSendChangesLabel => '프로필 변경 사항을 벽에 바로 반영';
 
   @override
-  String get operatorPassWallReleaseListLabel =>
-      'Add my name to the yearly Operators list';
+  String get operatorPassWallReleaseListLabel => '연간 Operators 목록에 내 이름 추가';
 
   @override
   String get operatorPassWallReleaseListDescription =>
-      'Each yearly list goes into the notes of a OpenPak release and a file in its source code. Earlier versions and copies others made can\'t be recalled.';
+      '각 연간 목록은 OpenPak 릴리스 노트와 소스 코드 파일에 포함됩니다. 이전 버전이나 다른 사람이 만든 사본은 회수할 수 없습니다.';
 
   @override
   String get operatorPassLabsTitle => 'OpenPak Labs';
 
   @override
   String get operatorPassLabsDescription =>
-      'Your pass opens #operators in OpenPak Labs, where you can talk about self-hosting, bots and the API.';
+      '패스를 사용하면 OpenPak Labs의 #operators 채널에 참여하여 셀프 호스팅, 봇 및 API에 대해 이야기할 수 있습니다.';
 
   @override
-  String get operatorPassShowOperatorsLabel => 'Show #operators';
+  String get operatorPassShowOperatorsLabel => '#operators 표시';
 
   @override
   String get operatorPassShowOperatorsDescription =>
-      'Turning this off takes away your access to #operators until you turn it on again.';
+      '이 옵션을 끄면 다시 켤 때까지 #operators 채널에 접근할 수 없게 됩니다.';
 
   @override
-  String get operatorPassGreetingLabel => 'Welcome me in #operators';
+  String get operatorPassGreetingLabel => '#operators에서 환영 인사 받기';
 
   @override
   String get operatorPassGreetingDescription =>
-      'We welcome you by name in #operators once, soon after your pass is delivered or you turn this on.';
+      '패스가 발급되거나 이 옵션을 켠 직후 #operators에서 이름으로 한 번 환영 인사를 보내드립니다.';
 
   @override
-  String get operatorPassUpdateFailed =>
-      'Couldn\'t update your Operator Pass settings.';
+  String get operatorPassUpdateFailed => 'Operator Pass 설정을 업데이트하지 못했습니다.';
 
   @override
-  String get macPermissionMicrophone => 'Microphone';
+  String get macPermissionMicrophone => '마이크';
 
   @override
-  String get macPermissionCamera => 'Camera';
+  String get macPermissionCamera => '카메라';
 
   @override
-  String get macPermissionScreenRecording => 'Screen Recording';
+  String get macPermissionScreenRecording => '화면 녹화';
 
   @override
-  String get macPermissionInputMonitoring => 'Input Monitoring';
+  String get macPermissionInputMonitoring => '입력 모니터링';
 
   @override
-  String get macPermissionMicrophonePurpose => 'Lets people hear you in calls.';
+  String get macPermissionMicrophonePurpose =>
+      '통화에서 다른 사람이 회원님의 목소리를 들을 수 있습니다.';
 
   @override
-  String get macPermissionCameraPurpose => 'Lets people see you on video.';
+  String get macPermissionCameraPurpose => '영상 통화에서 다른 사람이 회원님의 화면을 볼 수 있습니다.';
 
   @override
-  String get macPermissionScreenRecordingPurpose =>
-      'Lets you share your screen or a window.';
+  String get macPermissionScreenRecordingPurpose => '화면이나 창을 공유할 수 있습니다.';
 
   @override
   String get macPermissionInputMonitoringPurpose =>
-      'Lets push-to-talk and keybinds work in other apps.';
+      '다른 앱을 사용하는 중에도 눌러서 말하기와 단축키가 작동합니다.';
 
   @override
-  String get macPermissionAllow => 'Allow';
+  String get macPermissionAllow => '허용';
 
   @override
-  String get macPermissionOpenSystemSettings => 'Open System Settings';
+  String get macPermissionOpenSystemSettings => '시스템 설정 열기';
 
   @override
   String macPermissionQuitPromptAdvice(String productName) {
-    return 'If macOS asks to quit and reopen $productName, choose Later.';
+    return 'macOS에서 $productName을(를) 종료하고 다시 열지 묻는 경우 \'나중에\'를 선택하세요.';
   }
 
   @override
-  String get macPermissionAllowed => 'Allowed';
+  String get macPermissionAllowed => '허용됨';
 
   @override
-  String get macPermissionNotAllowed => 'Not allowed';
+  String get macPermissionNotAllowed => '허용되지 않음';
 
   @override
-  String get macPermissionNotNow => 'Not now';
+  String get macPermissionNotNow => '나중에';
 
   @override
-  String get macPermissionRelaunchToApply => 'Relaunch to apply';
+  String get macPermissionRelaunchToApply => '다시 실행하여 적용';
 
   @override
   String macPermissionProgress(int current, int total) {
-    return 'Step $current of $total';
+    return '총 $total단계 중 $current단계';
   }
 
   @override
-  String get macPermissionsSettingsTitle => 'macOS permissions';
+  String get macPermissionsSettingsTitle => 'macOS 권한';
 
   @override
   String macPermissionsSettingsDescription(String productName) {
-    return 'Review the permissions $productName uses for voice, video, screen sharing, and keybinds.';
+    return '$productName이(가) 음성, 영상, 화면 공유 및 단축키에 사용하는 권한을 확인하세요.';
   }
 
   @override
   String audioAndVideoEnablePlatformPermission(String permissionName) {
-    return 'Enable $permissionName permission';
+    return '$permissionName 권한 활성화';
   }
 
   @override
@@ -18680,48 +18604,46 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String productName,
     String permissionName,
   ) {
-    return 'Push-to-talk only works while $productName is focused until $permissionName is enabled.';
+    return '$permissionName 권한을 활성화하기 전까지는 $productName에 포커스가 있을 때만 눌러서 말하기가 작동합니다.';
   }
 
   @override
   String get audioAndVideoPushToTalkGlobalDescription =>
-      'Your microphone only transmits while you hold the push-to-talk key.';
+      '눌러서 말하기 키를 누르고 있는 동안에만 마이크가 전송됩니다.';
 
   @override
-  String get mediaPermissionBlockedMicrophoneTitle =>
-      'Microphone permission required';
+  String get mediaPermissionBlockedMicrophoneTitle => '마이크 권한 필요';
 
   @override
-  String get mediaPermissionBlockedCameraTitle => 'Camera permission required';
+  String get mediaPermissionBlockedCameraTitle => '카메라 권한 필요';
 
   @override
-  String get mediaPermissionBlockedScreenTitle =>
-      'Screen recording permission required';
+  String get mediaPermissionBlockedScreenTitle => '화면 녹화 권한 필요';
 
   @override
   String mediaPermissionBlockedMicrophoneBody(String productName) {
-    return '$productName needs access to your microphone. Allow microphone access in your operating system privacy settings and restart the app.';
+    return '$productName에 마이크 접근 권한이 필요합니다. 운영 체제의 개인정보 보호 설정에서 마이크 접근을 허용한 뒤 앱을 다시 시작하세요.';
   }
 
   @override
   String mediaPermissionBlockedCameraBody(String productName) {
-    return '$productName needs access to your camera. Allow camera access in your operating system privacy settings and restart the app.';
+    return '$productName에 카메라 접근 권한이 필요합니다. 운영 체제의 개인정보 보호 설정에서 카메라 접근을 허용한 뒤 앱을 다시 시작하세요.';
   }
 
   @override
   String mediaPermissionBlockedScreenBody(String productName) {
-    return '$productName needs screen recording access. Allow screen recording in your operating system privacy settings and restart the app.';
+    return '$productName에 화면 녹화 접근 권한이 필요합니다. 운영 체제의 개인정보 보호 설정에서 화면 녹화를 허용한 뒤 앱을 다시 시작하세요.';
   }
 
   @override
-  String get messageAuthorMenuMention => 'Mention';
+  String get messageAuthorMenuMention => '멘션';
 
   @override
-  String get messageAuthorMenuCopyWebhookId => 'Copy webhook ID';
+  String get messageAuthorMenuCopyWebhookId => '웹후크 ID 복사';
 
   @override
   String reactionTooltipReactedBy(String emojiName, String reactors) {
-    return '$emojiName reacted by $reactors';
+    return '$reactors님이 $emojiName 반응을 남겼습니다';
   }
 
   @override
@@ -18729,116 +18651,115 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count others',
-      one: '1 other',
+      other: '외 $count명',
+      one: '외 1명',
     );
     return '$_temp0';
   }
 
   @override
   String reactionTooltipListPair(String first, String second) {
-    return '$first and $second';
+    return '$first, $second';
   }
 
   @override
   String reactionTooltipListMany(String items, String last) {
-    return '$items, and $last';
+    return '$items, $last';
   }
 
   @override
-  String get reactionTooltipViewAll => 'Click to view all reactions';
+  String get reactionTooltipViewAll => '클릭하여 모든 반응 보기';
 
   @override
-  String get emojiMenuFavorite => 'Favorite emoji';
+  String get emojiMenuFavorite => '이모티콘 즐겨찾기';
 
   @override
-  String get emojiMenuUnfavorite => 'Unfavorite emoji';
+  String get emojiMenuUnfavorite => '이모티콘 즐겨찾기 해제';
 
   @override
-  String get emojiMenuCopyUrl => 'Copy emoji URL';
+  String get emojiMenuCopyUrl => '이모티콘 URL 복사';
 
   @override
-  String get emojiMenuOpenInBrowser => 'Open emoji in browser';
+  String get emojiMenuOpenInBrowser => '브라우저에서 이모티콘 열기';
 
   @override
-  String get emojiMenuCopyId => 'Copy emoji ID';
+  String get emojiMenuCopyId => '이모티콘 ID 복사';
 
   @override
-  String get stickerMenuFavorite => 'Favorite sticker';
+  String get stickerMenuFavorite => '스티커 즐겨찾기';
 
   @override
-  String get stickerMenuUnfavorite => 'Unfavorite sticker';
+  String get stickerMenuUnfavorite => '스티커 즐겨찾기 해제';
 
   @override
-  String get stickerMenuCopyId => 'Copy sticker ID';
+  String get stickerMenuCopyId => '스티커 ID 복사';
 
   @override
-  String get stickerMenuCopyUrl => 'Copy sticker URL';
+  String get stickerMenuCopyUrl => '스티커 URL 복사';
 
   @override
-  String get stickerMenuOpenInBrowser => 'Open sticker in browser';
+  String get stickerMenuOpenInBrowser => '브라우저에서 스티커 열기';
 
   @override
-  String get emojiMenuCloneTo => 'Clone emoji to…';
+  String get emojiMenuCloneTo => '이모티콘 복제 대상…';
 
   @override
-  String get stickerMenuCloneTo => 'Clone sticker to…';
+  String get stickerMenuCloneTo => '스티커 복제 대상…';
 
   @override
-  String get expressionMenuEmojiSlotsFull => 'Emoji slots full';
+  String get expressionMenuEmojiSlotsFull => '이모티콘 슬롯 가득 참';
 
   @override
-  String get expressionMenuStickerSlotsFull => 'Sticker slots full';
+  String get expressionMenuStickerSlotsFull => '스티커 슬롯 가득 참';
 
   @override
   String emojiClonedToast(String sourceName, String targetName) {
-    return 'Cloned :$sourceName: to $targetName';
+    return ':$sourceName: 이모티콘을 $targetName(으)로 복제했습니다';
   }
 
   @override
   String stickerClonedToast(String stickerName, String targetName) {
-    return 'Cloned sticker $stickerName to $targetName';
+    return '$stickerName 스티커를 $targetName(으)로 복제했습니다';
   }
 
   @override
-  String get gifPickerImportFavorites => 'Import GIFs';
+  String get gifPickerImportFavorites => 'GIF 가져오기';
 
   @override
-  String get gifPickerExportFavorites => 'Export GIF URLs';
+  String get gifPickerExportFavorites => 'GIF URL 내보내기';
 
   @override
-  String get gifExportFailed => 'Couldn\'t export GIF URLs';
+  String get gifExportFailed => 'GIF URL을 내보내지 못했습니다';
 
   @override
-  String get gifImportTitle => 'Import favorite GIFs';
+  String get gifImportTitle => '즐겨찾기 GIF 가져오기';
 
   @override
-  String get gifImportUrlsLabel => 'GIF URLs';
+  String get gifImportUrlsLabel => 'GIF URL';
 
   @override
-  String get gifImportInstructions => 'Paste GIF URLs below, one per line.';
+  String get gifImportInstructions => '아래에 GIF URL을 한 줄에 하나씩 붙여넣으세요.';
 
   @override
-  String get gifImportLimitReached => 'You\'re at the favorite GIF limit.';
+  String get gifImportLimitReached => '즐겨찾기 GIF 한도에 도달했습니다.';
 
   @override
-  String get gifImportStart => 'Import';
+  String get gifImportStart => '가져오기';
 
   @override
-  String get gifImportCancel => 'Cancel import';
+  String get gifImportCancel => '가져오기 취소';
 
   @override
-  String get gifImportClose => 'Close';
+  String get gifImportClose => '닫기';
 
   @override
-  String get gifImportDone => 'Done';
+  String get gifImportDone => '완료';
 
   @override
-  String get gifImportMore => 'Import more';
+  String get gifImportMore => '더 가져오기';
 
   @override
-  String get gifImportBackground =>
-      'You can close this modal. The import will continue in the background.';
+  String get gifImportBackground => '이 창을 닫아도 됩니다. 가져오기는 백그라운드에서 계속 진행됩니다.';
 
   @override
   String gifImportProgress(
@@ -18846,7 +18767,7 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     int totalCount,
     int importedCount,
   ) {
-    return 'Importing… $processedCount / $totalCount processed, $importedCount added.';
+    return '가져오는 중… $processedCount / $totalCount 처리됨, $importedCount개 추가됨.';
   }
 
   @override
@@ -18854,8 +18775,8 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       importedCount,
       locale: localeName,
-      other: 'Import complete. Added $importedCount GIFs.',
-      one: 'Import complete. Added 1 GIF.',
+      other: '가져오기 완료. GIF $importedCount개를 추가했습니다.',
+      one: '가져오기 완료. GIF 1개를 추가했습니다.',
     );
     return '$_temp0';
   }
@@ -18866,79 +18787,75 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
       importedCount,
       locale: localeName,
       other:
-          'Import complete. Added $importedCount GIFs, skipped $skippedCount (duplicates or over the limit).',
-      one:
-          'Import complete. Added 1 GIF, skipped $skippedCount (duplicates or over the limit).',
+          '가져오기 완료. GIF $importedCount개를 추가했고 $skippedCount개를 건너뛰었습니다(중복 또는 한도 초과).',
+      one: '가져오기 완료. GIF 1개를 추가했고 $skippedCount개를 건너뛰었습니다(중복 또는 한도 초과).',
     );
     return '$_temp0';
   }
 
   @override
-  String get mediaViewerDownload => 'Download media';
+  String get mediaViewerDownload => '미디어 다운로드';
 
   @override
-  String get mediaViewerRotateClockwise => 'Rotate clockwise';
+  String get mediaViewerRotateClockwise => '시계 방향으로 회전';
 
   @override
-  String get mediaViewerRotateCounterclockwise => 'Rotate counterclockwise';
+  String get mediaViewerRotateCounterclockwise => '반시계 방향으로 회전';
 
   @override
-  String get mediaViewerResetPosition => 'Reset media position';
+  String get mediaViewerResetPosition => '미디어 위치 초기화';
 
   @override
-  String get keybindActionReplyAdjacent => 'Reply to messages above or below';
+  String get keybindActionReplyAdjacent => '위 또는 아래 메시지에 답장';
 
   @override
-  String get keybindActionEditAdjacent => 'Edit your messages above or below';
+  String get keybindActionEditAdjacent => '위 또는 아래의 내 메시지 편집';
 
   @override
-  String get keybindActionToggleEmbeds => 'Toggle embed suppression';
+  String get keybindActionToggleEmbeds => '임베드 숨기기 전환';
 
   @override
-  String get chatMediaUrlCopied => 'URL copied to clipboard';
+  String get chatMediaUrlCopied => 'URL이 클립보드에 복사되었습니다';
 
   @override
-  String get chatMediaMoreActions => 'More media actions';
+  String get chatMediaMoreActions => '추가 미디어 작업';
 
   @override
-  String get chatMediaReverseImageSearch => 'Reverse image search';
+  String get chatMediaReverseImageSearch => '역방향 이미지 검색';
 
   @override
-  String get chatMediaCopyAttachmentId => 'Copy attachment ID';
+  String get chatMediaCopyAttachmentId => '첨부 파일 ID 복사';
 
   @override
-  String get chatMessageRemoveReactions => 'Remove reactions';
+  String get chatMessageRemoveReactions => '반응 제거';
 
   @override
-  String get searchProviderDefaultHint => 'Default';
+  String get searchProviderDefaultHint => '기본값';
 
   @override
-  String get searchProviderPickerWebSearchTitle => 'Pick a web search provider';
+  String get searchProviderPickerWebSearchTitle => '웹 검색 공급자 선택';
 
   @override
-  String get searchProviderPickerReverseImageTitle =>
-      'Pick a reverse image search provider';
+  String get searchProviderPickerReverseImageTitle => '역방향 이미지 검색 공급자 선택';
 
   @override
-  String get searchProviderPickerTranslationTitle =>
-      'Pick a translation provider';
+  String get searchProviderPickerTranslationTitle => '번역 공급자 선택';
 
   @override
-  String get searchProviderPickerWebSearchLabel => 'Web search provider';
+  String get searchProviderPickerWebSearchLabel => '웹 검색 공급자';
 
   @override
-  String get searchProviderPickerReverseImageLabel =>
-      'Reverse image search provider';
+  String get searchProviderPickerReverseImageLabel => '역방향 이미지 검색 공급자';
 
   @override
-  String get searchProviderPickerTranslationLabel => 'Translation provider';
+  String get searchProviderPickerTranslationLabel => '번역 공급자';
 
   @override
   String searchProviderPickerWebSearchDescription(
     String productName,
     String settingsPath,
   ) {
-    return 'Choose where $productName should search highlighted text. We\'ll remember your pick. You can change it or add your own provider later in $settingsPath.';
+    return '$productName에서 선택한 텍스트를 검색할 곳을 고르세요. 선택 사항은 기억되며 나중에 $settingsPath에서 변경하거나 직접 공급자를 추가할 수 있습니다.';
   }
 
   @override
@@ -18946,7 +18863,7 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String productName,
     String settingsPath,
   ) {
-    return 'Choose where $productName should send images for reverse image search. We\'ll remember your pick. You can change it or add your own provider later in $settingsPath.';
+    return '$productName에서 역방향 이미지 검색을 위해 이미지를 보낼 곳을 고르세요. 선택 사항은 기억되며 나중에 $settingsPath에서 변경하거나 직접 공급자를 추가할 수 있습니다.';
   }
 
   @override
@@ -18954,7 +18871,7 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String productName,
     String settingsPath,
   ) {
-    return 'Choose where $productName should send highlighted text for translation. We\'ll remember your pick. You can change it or add your own provider later in $settingsPath.';
+    return '$productName에서 선택한 텍스트를 번역하기 위해 보낼 곳을 고르세요. 선택 사항은 기억되며 나중에 $settingsPath에서 변경하거나 직접 공급자를 추가할 수 있습니다.';
   }
 
   @override
@@ -18963,24 +18880,24 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
   }
 
   @override
-  String get searchProviderPickerSearchAction => 'Search';
+  String get searchProviderPickerSearchAction => '검색';
 
   @override
-  String get chatMessageCopySelection => 'Copy';
+  String get chatMessageCopySelection => '복사';
 
   @override
-  String get chatMessageSearchWeb => 'Search the web';
+  String get chatMessageSearchWeb => '웹에서 검색';
 
   @override
   String chatMediaCopy(String kind) {
     String _temp0 = intl.Intl.selectLogic(kind, {
-      'image': 'Copy image',
-      'gif': 'Copy GIF',
-      'gifv': 'Copy GIF',
-      'video': 'Copy video',
-      'audio': 'Copy audio',
-      'file': 'Copy link',
-      'other': 'Copy media',
+      'image': '이미지 복사',
+      'gif': 'GIF 복사',
+      'gifv': 'GIF 복사',
+      'video': '동영상 복사',
+      'audio': '오디오 복사',
+      'file': '링크 복사',
+      'other': '미디어 복사',
     });
     return '$_temp0';
   }
@@ -18988,13 +18905,13 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
   @override
   String chatMediaCopyLink(String kind) {
     String _temp0 = intl.Intl.selectLogic(kind, {
-      'image': 'Copy image link',
-      'gif': 'Copy GIF link',
-      'gifv': 'Copy GIF link',
-      'video': 'Copy video link',
-      'audio': 'Copy audio link',
-      'file': 'Copy file link',
-      'other': 'Copy link',
+      'image': '이미지 링크 복사',
+      'gif': 'GIF 링크 복사',
+      'gifv': 'GIF 링크 복사',
+      'video': '동영상 링크 복사',
+      'audio': '오디오 링크 복사',
+      'file': '파일 링크 복사',
+      'other': '링크 복사',
     });
     return '$_temp0';
   }
@@ -19002,13 +18919,13 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
   @override
   String chatMediaOpenLink(String kind) {
     String _temp0 = intl.Intl.selectLogic(kind, {
-      'image': 'Open image link',
-      'gif': 'Open GIF link',
-      'gifv': 'Open GIF link',
-      'video': 'Open video link',
-      'audio': 'Open audio link',
-      'file': 'Open file link',
-      'other': 'Open link',
+      'image': '이미지 링크 열기',
+      'gif': 'GIF 링크 열기',
+      'gifv': 'GIF 링크 열기',
+      'video': '동영상 링크 열기',
+      'audio': '오디오 링크 열기',
+      'file': '파일 링크 열기',
+      'other': '링크 열기',
     });
     return '$_temp0';
   }
@@ -19016,307 +18933,301 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
   @override
   String chatMediaDownload(String kind) {
     String _temp0 = intl.Intl.selectLogic(kind, {
-      'image': 'Download image',
-      'gif': 'Download GIF',
-      'gifv': 'Download GIF',
-      'video': 'Download video',
-      'audio': 'Download audio',
-      'file': 'Download file',
-      'other': 'Download media',
+      'image': '이미지 다운로드',
+      'gif': 'GIF 다운로드',
+      'gifv': 'GIF 다운로드',
+      'video': '동영상 다운로드',
+      'audio': '오디오 다운로드',
+      'file': '파일 다운로드',
+      'other': '미디어 다운로드',
     });
     return '$_temp0';
   }
 
   @override
   String chatMessagePressShortcutToReact(String shortcut) {
-    return 'Press $shortcut to react';
+    return '$shortcut 키를 눌러 반응하기';
   }
 
   @override
-  String get railMenuMarkAllDmsRead => 'Mark all DMs as read';
+  String get railMenuMarkAllDmsRead => '모든 DM을 읽음으로 표시';
 
   @override
-  String get railMenuShowInlineDmList => 'Show inline DM list';
+  String get railMenuShowInlineDmList => '인라인 DM 목록 표시';
 
   @override
-  String get railMenuCollapseInlineDmList => 'Collapse inline DM list';
+  String get railMenuCollapseInlineDmList => '인라인 DM 목록 접기';
 
   @override
-  String get railMenuShowUnreadDmCountWhenCollapsed =>
-      'Show unread DM count when collapsed';
+  String get railMenuShowUnreadDmCountWhenCollapsed => '접혔을 때 읽지 않은 DM 수 표시';
 
   @override
-  String get railMenuShowIncomingFriendRequestCount =>
-      'Show incoming friend request count';
+  String get railMenuShowIncomingFriendRequestCount => '받은 친구 요청 수 표시';
 
   @override
-  String get railMenuMarkAllCommunitiesRead => 'Mark all communities as read';
+  String get railMenuMarkAllCommunitiesRead => '모든 커뮤니티를 읽음으로 표시';
 
   @override
-  String get railMenuMuteDms => 'Mute DMs';
+  String get railMenuMuteDms => 'DM 알림 끄기';
 
   @override
-  String get railMenuUnmuteDms => 'Unmute DMs';
+  String get railMenuUnmuteDms => 'DM 알림 켜기';
 
   @override
-  String get railMenuDmNotificationSettings => 'DM notification settings';
+  String get railMenuDmNotificationSettings => 'DM 알림 설정';
 
   @override
-  String get railMenuDmPrivacySettings => 'DM privacy settings';
+  String get railMenuDmPrivacySettings => 'DM 개인정보 보호 설정';
 
   @override
-  String get railMenuIncomingCallsNobody => 'Incoming calls: nobody';
+  String get railMenuIncomingCallsNobody => '수신 통화: 허용 안 함';
 
   @override
-  String get railMenuIncomingCallsFriendsOnly => 'Incoming calls: friends only';
+  String get railMenuIncomingCallsFriendsOnly => '수신 통화: 친구만';
 
   @override
-  String get railMenuIncomingCallsEveryone => 'Incoming calls: everyone';
+  String get railMenuIncomingCallsEveryone => '수신 통화: 모든 사용자';
 
   @override
-  String get railMenuGroupChatAddsNobody => 'Group chat adds: nobody';
+  String get railMenuGroupChatAddsNobody => '그룹 채팅 초대: 허용 안 함';
 
   @override
-  String get railMenuGroupChatAddsFriendsOnly =>
-      'Group chat adds: friends only';
+  String get railMenuGroupChatAddsFriendsOnly => '그룹 채팅 초대: 친구만';
 
   @override
-  String get railMenuGroupChatAddsEveryone => 'Group chat adds: everyone';
+  String get railMenuGroupChatAddsEveryone => '그룹 채팅 초대: 모든 사용자';
 
   @override
-  String get railMenuHideHelpButton => 'Hide help center button';
+  String get railMenuHideHelpButton => '고객센터 버튼 숨기기';
 
   @override
-  String get channelHeaderShowMembers => 'Show members';
+  String get channelHeaderShowMembers => '멤버 표시';
 
   @override
-  String get channelHeaderHideMembers => 'Hide members';
+  String get channelHeaderHideMembers => '멤버 숨기기';
 
   @override
-  String get channelHeaderMembersUnavailable =>
-      'Member list unavailable at this screen width';
+  String get channelHeaderMembersUnavailable => '이 화면 너비에서는 멤버 목록을 사용할 수 없습니다';
 
   @override
   String chatInlineEditEscapeHint(String action) {
-    return 'Escape to $action';
+    return 'Esc 키로 $action';
   }
 
   @override
   String chatInlineEditEnterHint(String action) {
-    return 'Enter to $action';
+    return 'Enter 키로 $action';
   }
 
   @override
-  String get chatInlineEditCancelAction => 'cancel';
+  String get chatInlineEditCancelAction => '취소';
 
   @override
-  String get chatInlineEditSaveAction => 'save';
+  String get chatInlineEditSaveAction => '저장';
 
   @override
   String chatReplyJumpToMessage(String authorName) {
-    return 'Jump to the message from $authorName';
+    return '$authorName님의 메시지로 이동';
   }
 
   @override
-  String get composerPlusMenuOpen => 'Open menu';
+  String get composerPlusMenuOpen => '메뉴 열기';
 
   @override
-  String get composerPlusUploadFile => 'Upload file';
+  String get composerPlusUploadFile => '파일 업로드';
 
   @override
-  String get composerPlusUploadAsFile => 'Upload your message as a file';
+  String get composerPlusUploadAsFile => '메시지를 파일로 업로드';
 
   @override
-  String get composerPlusSendGift => 'Send gift';
+  String get composerPlusSendGift => '선물 보내기';
 
   @override
-  String get composerPlusSendVoiceMessage => 'Send voice message';
+  String get composerPlusSendVoiceMessage => '음성 메시지 보내기';
 
   @override
-  String get composerPlusCustomize => 'Customize';
+  String get composerPlusCustomize => '사용자 지정';
 
   @override
-  String get composerPlusCannotUploadFiles =>
-      'You can\'t upload files in this channel.';
+  String get composerPlusCannotUploadFiles => '이 채널에는 파일을 업로드할 수 없습니다.';
 
   @override
-  String get composerPendingStickerRemove => 'Remove sticker';
+  String get composerPendingStickerRemove => '스티커 제거';
 
   @override
   String uploadDropTitle(String destination) {
-    return 'Upload to $destination';
+    return '$destination에 업로드';
   }
 
   @override
   String uploadDropDirectTitle(String destination) {
-    return 'Upload directly to $destination';
+    return '$destination에 바로 업로드';
   }
 
   @override
   String get uploadDropDescription =>
-      'You can add comments before uploading. Hold Shift to upload directly.';
+      '업로드하기 전에 메시지를 추가할 수 있습니다. Shift 키를 누른 채 놓으면 바로 업로드됩니다.';
 
   @override
-  String get uploadDropDirectDescription =>
-      'Files will be sent immediately without preview.';
+  String get uploadDropDirectDescription => '미리 보기 없이 파일이 즉시 전송됩니다.';
 
   @override
   String get uploadDropSlowmodeDescription =>
-      'You can add comments before uploading. Direct upload is disabled during slowmode.';
+      '업로드하기 전에 메시지를 추가할 수 있습니다. 슬로우 모드에서는 바로 업로드가 비활성화됩니다.';
 
   @override
-  String get uploadDropDirectActive => 'Direct upload active';
+  String get uploadDropDirectActive => '바로 업로드 활성화됨';
 
   @override
-  String get uploadDropHoldHint => 'Hold for instant upload';
+  String get uploadDropHoldHint => '누르고 있으면 즉시 업로드';
 
   @override
-  String get userMenuViewProfile => 'View profile';
+  String get userMenuViewProfile => '프로필 보기';
 
   @override
-  String get userMenuMention => 'Mention';
+  String get userMenuMention => '멘션';
 
   @override
-  String get userMenuMessage => 'Message';
+  String get userMenuMessage => '메시지 보내기';
 
   @override
-  String get userMenuStartVoiceCall => 'Start voice call';
+  String get userMenuStartVoiceCall => '음성 통화 시작';
 
   @override
-  String get userMenuAddNote => 'Add note';
+  String get userMenuAddNote => '메모 추가';
 
   @override
-  String get userMenuChangeFriendNickname => 'Change friend nickname';
+  String get userMenuChangeFriendNickname => '친구 별명 변경';
 
   @override
-  String get userMenuInviteToCommunity => 'Invite to community';
+  String get userMenuInviteToCommunity => '커뮤니티에 초대';
 
   @override
-  String get userMenuAddFriend => 'Add friend';
+  String get userMenuAddFriend => '친구 추가';
 
   @override
-  String get userMenuFriendRequestSent => 'Friend request sent';
+  String get userMenuFriendRequestSent => '친구 요청 보냄';
 
   @override
-  String get userMenuAcceptFriendRequest => 'Accept friend request';
+  String get userMenuAcceptFriendRequest => '친구 요청 수락';
 
   @override
-  String get userMenuIgnoreFriendRequest => 'Ignore friend request';
+  String get userMenuIgnoreFriendRequest => '친구 요청 무시';
 
   @override
-  String get userMenuCancelFriendRequest => 'Cancel friend request';
+  String get userMenuCancelFriendRequest => '친구 요청 취소';
 
   @override
-  String get userMenuRemoveFriend => 'Remove friend';
+  String get userMenuRemoveFriend => '친구 삭제';
 
   @override
-  String get userMenuReportMessage => 'Report message';
+  String get userMenuReportMessage => '메시지 신고';
 
   @override
-  String get userMenuReportProfile => 'Report profile';
+  String get userMenuReportProfile => '프로필 신고';
 
   @override
-  String get userMenuBlock => 'Block';
+  String get userMenuBlock => '차단';
 
   @override
-  String get userMenuUnblock => 'Unblock';
+  String get userMenuUnblock => '차단 해제';
 
   @override
-  String get userMenuRemoveFromThread => 'Remove from thread';
+  String get userMenuRemoveFromThread => '스레드에서 내보내기';
 
   @override
-  String get userMenuDebugUser => 'Debug user';
+  String get userMenuDebugUser => '사용자 디버그';
 
   @override
-  String get userMenuDebugMember => 'Debug member';
+  String get userMenuDebugMember => '멤버 디버그';
 
   @override
-  String get userMenuCopyUserId => 'Copy user ID';
+  String get userMenuCopyUserId => '사용자 ID 복사';
 
   @override
-  String get confirmShiftSkipTipLabel => 'Pro tip:';
+  String get confirmShiftSkipTipLabel => '팁:';
 
   @override
   String confirmShiftSkipTipBody(String key) {
-    return 'Hold $key while choosing this action to skip this confirmation.';
+    return '이 작업을 선택할 때 $key 키를 누르고 있으면 확인 창을 건너뛸 수 있습니다.';
   }
 
   @override
   String get confirmShiftKeyLabel => 'Shift';
 
   @override
-  String get roleMenuCopyId => 'Copy role ID';
+  String get roleMenuCopyId => '역할 ID 복사';
 
   @override
-  String get roleMenuDuplicate => 'Duplicate role';
+  String get roleMenuDuplicate => '역할 복제';
 
   @override
   String roleDuplicateName(String name) {
-    return '$name copy';
+    return '$name 사본';
   }
 
   @override
-  String get userProfileEditNoteLabel => 'Edit note';
+  String get userProfileEditNoteLabel => '메모 편집';
 
   @override
   String get userProfileLimitedNotice =>
-      'This user has limited their profile. Some details are hidden from people who aren\'t their friends.';
+      '이 사용자는 프로필을 제한했습니다. 친구가 아닌 사람에게는 일부 정보가 표시되지 않습니다.';
 
   @override
-  String get userProfileVoiceInVoice => 'In voice';
+  String get userProfileVoiceInVoice => '음성 채널 참여 중';
 
   @override
-  String get userProfileVoiceStreaming => 'Streaming';
+  String get userProfileVoiceStreaming => '화면 공유 중';
 
   @override
-  String get userProfileVoiceJoin => 'Join voice';
+  String get userProfileVoiceJoin => '음성 참여';
 
   @override
-  String get userProfileVoiceOpen => 'Open voice';
+  String get userProfileVoiceOpen => '음성 열기';
 
   @override
-  String get userProfileVoiceActivityCall => 'Call';
+  String get userProfileVoiceActivityCall => '통화';
 
   @override
   String userProfileVoiceOtherCalls(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'And $count other calls',
-      one: 'And 1 other call',
+      other: '외 $count개의 다른 통화',
+      one: '외 1개의 다른 통화',
     );
     return '$_temp0';
   }
 
   @override
-  String get userProfileCopyAvatarUrl => 'Copy avatar URL';
+  String get userProfileCopyAvatarUrl => '아바타 URL 복사';
 
   @override
-  String get userProfileOpenAvatar => 'Open avatar in browser';
+  String get userProfileOpenAvatar => '브라우저에서 아바타 열기';
 
   @override
-  String get userProfileReverseSearchAvatar => 'Reverse search avatar';
+  String get userProfileReverseSearchAvatar => '아바타 역방향 이미지 검색';
 
   @override
-  String get userProfileCopyBannerUrl => 'Copy banner URL';
+  String get userProfileCopyBannerUrl => '배너 URL 복사';
 
   @override
-  String get userProfileOpenBanner => 'Open banner in browser';
+  String get userProfileOpenBanner => '브라우저에서 배너 열기';
 
   @override
-  String get userProfileReverseSearchBanner => 'Reverse search banner';
+  String get userProfileReverseSearchBanner => '배너 역방향 이미지 검색';
 
   @override
-  String get userProfileTabOverview => 'Overview';
+  String get userProfileTabOverview => '개요';
 
   @override
   String userProfileTabMutualGroups(int count) {
-    return 'Mutual groups ($count)';
+    return '함께 있는 그룹 ($count)';
   }
 
   @override
   String userProfileTabMutualPlaces(int count) {
-    return 'Mutual places ($count)';
+    return '함께 있는 공간 ($count)';
   }
 
   @override
@@ -19324,112 +19235,110 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count members',
-      one: '1 member',
+      other: '멤버 $count명',
+      one: '멤버 1명',
     );
     return '$_temp0';
   }
 
   @override
-  String get userProfileVoiceNoPreview => 'No preview yet';
+  String get userProfileVoiceNoPreview => '아직 미리 보기 없음';
 
   @override
-  String get userProfileVoiceWatching => 'Watching';
+  String get userProfileVoiceWatching => '시청 중';
 
   @override
-  String get userProfileVoiceCannotJoin => 'You can\'t join this voice channel';
+  String get userProfileVoiceCannotJoin => '이 음성 채널에 참여할 수 없습니다';
 
   @override
-  String get userProfileNotePlaceholder => 'Click to add a note';
+  String get userProfileNotePlaceholder => '클릭하여 메모 추가';
 
   @override
-  String get userProfileMutualPlacesTitle => 'Mutual places';
+  String get userProfileMutualPlacesTitle => '함께 있는 공간';
 
   @override
-  String get userProfileMutualGroupsTitle => 'Mutual groups';
+  String get userProfileMutualGroupsTitle => '함께 있는 그룹';
 
   @override
-  String get keybindCheatsheetTitle => 'Keybinds';
+  String get keybindCheatsheetTitle => '단축키';
 
   @override
-  String get keybindSectionAccounts => 'Accounts';
+  String get keybindSectionAccounts => '계정';
 
   @override
-  String get keybindActionSwitchVoiceChannel => 'Switch voice channel';
+  String get keybindActionSwitchVoiceChannel => '음성 채널 전환';
 
   @override
-  String get keybindActionToggleDownloads => 'Toggle the downloads panel';
+  String get keybindActionToggleDownloads => '다운로드 패널 전환';
 
   @override
-  String get keybindActionOpenAccountSwitcher => 'Open account switcher';
+  String get keybindActionOpenAccountSwitcher => '계정 전환기 열기';
 
   @override
-  String get keybindActionSwitchAccountNext => 'Switch to next account';
+  String get keybindActionSwitchAccountNext => '다음 계정으로 전환';
 
   @override
-  String get keybindActionSwitchAccountPrevious => 'Switch to previous account';
+  String get keybindActionSwitchAccountPrevious => '이전 계정으로 전환';
 
   @override
-  String get keybindActionSwitchAccountRecent => 'Switch back to last account';
+  String get keybindActionSwitchAccountRecent => '최근 사용한 계정으로 돌아가기';
 
   @override
-  String get keybindActionJumpOtherAccountMention =>
-      'Jump to newest mention on another account';
+  String get keybindActionJumpOtherAccountMention => '다른 계정의 최신 멘션으로 이동';
 
   @override
-  String get keybindActionSearchOtherAccounts => 'Search other accounts';
+  String get keybindActionSearchOtherAccounts => '다른 계정 검색';
 
   @override
   String keybindActionSwitchAccountSlot(int slot) {
-    return 'Switch to account $slot';
+    return '계정 $slot(으)로 전환';
   }
 
   @override
-  String get keybindsNoOtherAccountMentions =>
-      'No new mentions on your other accounts.';
+  String get keybindsNoOtherAccountMentions => '다른 계정에 새 멘션이 없습니다.';
 
   @override
-  String get quickSwitcherSectionOtherAccounts => 'Other accounts';
+  String get quickSwitcherSectionOtherAccounts => '다른 계정';
 
   @override
-  String get quickSwitcherSearchingAllUsers => 'Searching all users';
+  String get quickSwitcherSearchingAllUsers => '모든 사용자 검색 중';
 
   @override
   String quickSwitcherSearchingCommunityUsers(String communityName) {
-    return 'Searching users in $communityName';
+    return '$communityName의 사용자 검색 중';
   }
 
   @override
   String quickSwitcherAccountOnHost(String accountName, String host) {
-    return '$accountName on $host';
+    return '$host의 $accountName';
   }
 
   @override
-  String get quickSwitcherAccountSessionExpired => 'Session expired';
+  String get quickSwitcherAccountSessionExpired => '세션 만료됨';
 
   @override
-  String get quickSwitcherSectionPreviousChannels => 'Previous channels';
+  String get quickSwitcherSectionPreviousChannels => '이전 채널';
 
   @override
-  String get quickSwitcherSectionUnreadChannels => 'Unread channels';
+  String get quickSwitcherSectionUnreadChannels => '읽지 않은 채널';
 
   @override
-  String get quickSwitcherSearchingTextChannels => 'Searching text channels';
+  String get quickSwitcherSearchingTextChannels => '텍스트 채널 검색 중';
 
   @override
-  String get quickSwitcherSearchingVoiceChannels => 'Searching voice channels';
+  String get quickSwitcherSearchingVoiceChannels => '음성 채널 검색 중';
 
   @override
-  String get quickSwitcherSearchingCommunities => 'Searching communities';
+  String get quickSwitcherSearchingCommunities => '커뮤니티 검색 중';
 
   @override
-  String get quickSwitcherGoToMessage => 'Go to message';
+  String get quickSwitcherGoToMessage => '메시지로 이동';
 
   @override
-  String get quickSwitcherOpenLink => 'Open link';
+  String get quickSwitcherOpenLink => '링크 열기';
 
   @override
-  String get quickSwitcherSearchingPeople => 'Searching for people...';
+  String get quickSwitcherSearchingPeople => '사용자 검색 중...';
 
   @override
   String quickSwitcherSuggestionForQuery(
@@ -19438,553 +19347,540 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     int position,
     int count,
   ) {
-    return 'Autocomplete suggestion for $query: $label, $position of $count';
+    return '$query 자동 완성 추천: $label, 총 $count개 중 $position번째';
   }
 
   @override
   String quickSwitcherSuggestion(String label, int position, int count) {
-    return 'Autocomplete suggestion: $label, $position of $count';
+    return '자동 완성 추천: $label, 총 $count개 중 $position번째';
   }
 
   @override
   String quickSwitcherResultPosition(int position, int count) {
-    return '$position of $count';
+    return '총 $count개 중 $position번째';
   }
 
   @override
-  String get quickSwitcherRecentChannelsEmpty =>
-      'Your recent channels show up here';
+  String get quickSwitcherRecentChannelsEmpty => '최근 방문한 채널이 여기에 표시됩니다';
 
   @override
-  String get quickSwitcherNoOtherAccounts => 'No other accounts are signed in';
+  String get quickSwitcherNoOtherAccounts => '로그인된 다른 계정이 없습니다';
 
   @override
-  String get keybindsMoreOptions => 'More keybind options';
+  String get keybindsMoreOptions => '추가 단축키 옵션';
 
   @override
-  String get keybindsCustomOptions => 'Custom keybind options';
+  String get keybindsCustomOptions => '사용자 지정 단축키 옵션';
 
   @override
-  String get keybindsSetCustom => 'Set custom keybind';
+  String get keybindsSetCustom => '사용자 지정 단축키 설정';
 
   @override
   String keybindsSetCustomFor(String label) {
-    return 'Set custom keybind for \"$label\"';
+    return '\"$label\"의 사용자 지정 단축키 설정';
   }
 
   @override
-  String get keybindsDisableBuiltin => 'Disable built-in keybind';
+  String get keybindsDisableBuiltin => '기본 단축키 비활성화';
 
   @override
-  String get keybindsReEnableBuiltin => 'Re-enable built-in keybind';
+  String get keybindsReEnableBuiltin => '기본 단축키 다시 활성화';
 
   @override
-  String get keybindsResetToBuiltin => 'Reset to built-in';
+  String get keybindsResetToBuiltin => '기본값으로 재설정';
 
   @override
   String keybindsResetActionToBuiltin(String label) {
-    return 'Reset \"$label\" to built-in';
+    return '\"$label\"을(를) 기본값으로 재설정';
   }
 
   @override
-  String get keybindsAddAnotherCustom => 'Add another custom keybind';
+  String get keybindsAddAnotherCustom => '다른 사용자 지정 단축키 추가';
 
   @override
-  String get keybindsGlobalKeybind => 'Global keybind';
+  String get keybindsGlobalKeybind => '전역 단축키';
 
   @override
-  String get keybindsDeleteKeybind => 'Delete keybind';
+  String get keybindsDeleteKeybind => '단축키 삭제';
 
   @override
-  String get keybindsResetToDefaults => 'Reset to defaults';
+  String get keybindsResetToDefaults => '기본값으로 초기화';
 
   @override
-  String get keybindsResetAllTitle => 'Reset all keybinds?';
+  String get keybindsResetAllTitle => '모든 단축키를 초기화하시겠습니까?';
 
   @override
   String get keybindsResetAllDescription =>
-      'This removes every custom keybind and re-enables all built-in keybinds. This cannot be undone.';
+      '모든 사용자 지정 단축키가 삭제되고 기본 단축키가 모두 다시 활성화됩니다. 이 작업은 되돌릴 수 없습니다.';
 
   @override
   String keybindsConflictsWith(String label) {
-    return 'Conflicts with $label';
+    return '$label과(와) 충돌함';
   }
 
   @override
-  String get keybindsUnassignedAction => '(unassigned)';
+  String get keybindsUnassignedAction => '(할당되지 않음)';
 
   @override
-  String get keybindsNoCustomYet => 'No custom keybinds yet.';
+  String get keybindsNoCustomYet => '아직 사용자 지정 단축키가 없습니다.';
 
   @override
-  String get keybindsNoCustomMatch => 'No custom keybinds match that search.';
+  String get keybindsNoCustomMatch => '검색 결과와 일치하는 사용자 지정 단축키가 없습니다.';
 
   @override
-  String get keybindsNoDefaultsMatch => 'No keybinds match that search.';
+  String get keybindsNoDefaultsMatch => '검색 결과와 일치하는 단축키가 없습니다.';
 
   @override
-  String get keybindsChipOverridden => 'Overridden';
+  String get keybindsChipOverridden => '재정의됨';
 
   @override
-  String get keybindsChipDisabled => 'Disabled';
+  String get keybindsChipDisabled => '비활성화됨';
 
   @override
-  String get keybindsChipUnassigned => 'Unassigned';
+  String get keybindsChipUnassigned => '할당되지 않음';
 
   @override
-  String get keybindsPausedWhileRecording =>
-      'Keybinds are paused while recording.';
+  String get keybindsPausedWhileRecording => '녹화하는 동안 단축키가 일시 중지됩니다.';
 
   @override
-  String get keybindRecorderClear => 'Clear keybind';
+  String get keybindRecorderClear => '단축키 지우기';
 
   @override
-  String get keybindsChooseActionHint => 'Choose an action.';
+  String get keybindsChooseActionHint => '작업을 선택하세요.';
 
   @override
-  String get accountSwitcherSlotHint => 'Press 1 to 9 to switch directly.';
+  String get accountSwitcherSlotHint => '1~9 키를 눌러 바로 전환할 수 있습니다.';
 
   @override
-  String get accountSwitcherOpenHint => 'Open this anytime with';
+  String get accountSwitcherOpenHint => '언제든지 다음 단축키로 열기:';
 
   @override
-  String get accountSwitcherManageHint =>
-      'Choose an account to manage it, or drag accounts to reorder them.';
+  String get accountSwitcherManageHint => '관리할 계정을 선택하거나 계정을 드래그하여 순서를 변경하세요.';
 
   @override
-  String get accountSwitcherDone => 'Done';
+  String get accountSwitcherDone => '완료';
 
   @override
-  String get accountSwitcherCurrentAccount => 'Current account';
+  String get accountSwitcherCurrentAccount => '현재 계정';
 
   @override
   String accountSwitcherSlotPosition(int slot) {
-    return 'Press $slot';
+    return '$slot 키 누르기';
   }
 
   @override
-  String get accountSwitcherMoveLeft => 'Move left';
+  String get accountSwitcherMoveLeft => '왼쪽으로 이동';
 
   @override
-  String get accountSwitcherMoveRight => 'Move right';
+  String get accountSwitcherMoveRight => '오른쪽으로 이동';
 
   @override
   String accountSwitcherMoved(String displayName, int position, int count) {
-    return 'Moved $displayName to position $position of $count';
+    return '$displayName 계정을 총 $count개 중 $position번 위치로 이동했습니다';
   }
 
   @override
-  String get accountSwitcherSearch => 'Search accounts';
+  String get accountSwitcherSearch => '계정 검색';
 
   @override
   String accountSwitcherNoMatches(String query) {
-    return 'No accounts match \"$query\".';
+    return '\"$query\"와(과) 일치하는 계정이 없습니다.';
   }
 
   @override
   String userAreaPushToTalkOn(String pushToTalkHint) {
-    return 'Push to talk is on. Hold $pushToTalkHint to speak.';
+    return '눌러서 말하기가 켜져 있습니다. 말하려면 $pushToTalkHint 키를 누르고 있으세요.';
   }
 
   @override
   String get userAreaPushToTalkOnNoKey =>
-      'Push-to-talk is on. Hold your push-to-talk key to speak.';
+      '눌러서 말하기가 켜져 있습니다. 말하려면 눌러서 말하기 키를 누르고 있으세요.';
 
   @override
-  String get voiceMutedByModerators => 'Muted by moderators';
+  String get voiceMutedByModerators => '관리자에 의해 마이크 음소거됨';
 
   @override
-  String get voiceDeafenedByModerators => 'Deafened by moderators';
+  String get voiceDeafenedByModerators => '관리자에 의해 헤드셋 음소거됨';
 
   @override
-  String get voiceNoSpeakPermission => 'You can\'t speak in this channel';
+  String get voiceNoSpeakPermission => '이 채널에서는 말할 수 없습니다';
 
   @override
-  String get voiceMenuInputProfile => 'Input profile';
+  String get voiceMenuInputProfile => '입력 프로필';
 
   @override
-  String get voiceMenuInputLevel => 'Input level';
+  String get voiceMenuInputLevel => '입력 음량';
 
   @override
-  String get voiceMenuVideoSettings => 'Video settings';
+  String get voiceMenuVideoSettings => '비디오 설정';
 
   @override
-  String get voiceMenuPreviewCamera => 'Preview camera';
+  String get voiceMenuPreviewCamera => '카메라 미리 보기';
 
   @override
-  String get voiceMenuShowMyScreenShare => 'Show my screen share';
+  String get voiceMenuShowMyScreenShare => '내 화면 공유 표시';
 
   @override
-  String get voiceMenuVoiceRegionFailed => 'Couldn\'t change the voice region.';
+  String get voiceMenuVoiceRegionFailed => '음성 지역을 변경하지 못했습니다.';
 
   @override
-  String get voiceMenuMoveTo => 'Move to…';
+  String get voiceMenuMoveTo => '이동 대상…';
 
   @override
-  String get voiceMenuSwitchTo => 'Switch to…';
+  String get voiceMenuSwitchTo => '전환 대상…';
 
   @override
-  String get voiceMenuMuteEntranceSound => 'Mute entrance sound';
+  String get voiceMenuMuteEntranceSound => '입장 사운드 음소거';
 
   @override
-  String get voiceMenuEntranceSoundVolume => 'Entrance sound volume';
+  String get voiceMenuEntranceSoundVolume => '입장 사운드 음량';
 
   @override
-  String get voiceMenuDisableVideoLocally => 'Disable video locally';
+  String get voiceMenuDisableVideoLocally => '이 기기에서 비디오 끄기';
 
   @override
-  String get voiceMenuShowNonVideoParticipants => 'Show non-video participants';
+  String get voiceMenuShowNonVideoParticipants => '비디오 없는 참가자 표시';
 
   @override
   String voiceMenuDevices(int count) {
-    return 'Devices ($count)';
+    return '기기 ($count)';
   }
 
   @override
-  String get voiceMenuThisDevice => 'This device';
+  String get voiceMenuThisDevice => '이 기기';
 
   @override
-  String get voiceMenuDesktopDevice => 'Desktop';
+  String get voiceMenuDesktopDevice => '데스크톱';
 
   @override
-  String get voiceMenuMobileDevice => 'Mobile';
+  String get voiceMenuMobileDevice => '모바일';
 
   @override
-  String get voiceMenuMuteDevice => 'Mute device';
+  String get voiceMenuMuteDevice => '기기 마이크 음소거';
 
   @override
-  String get voiceMenuDeafenDevice => 'Deafen device';
+  String get voiceMenuDeafenDevice => '기기 헤드셋 음소거';
 
   @override
-  String get voiceMenuTurnOffDeviceCamera => 'Turn off device camera';
+  String get voiceMenuTurnOffDeviceCamera => '기기 카메라 끄기';
 
   @override
-  String get voiceMenuTurnOffDeviceStream => 'Turn off device stream';
+  String get voiceMenuTurnOffDeviceStream => '기기 스트림 끄기';
 
   @override
-  String get voiceMenuDisconnectDevice => 'Disconnect device';
+  String get voiceMenuDisconnectDevice => '기기 연결 끊기';
 
   @override
-  String get voiceMenuCopyDeviceId => 'Copy device ID';
+  String get voiceMenuCopyDeviceId => '기기 ID 복사';
 
   @override
   String voiceMenuExpandDevices(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Expand $count other devices',
-      one: 'Expand 1 other device',
+      other: '다른 기기 $count개 펼치기',
+      one: '다른 기기 1개 펼치기',
     );
     return '$_temp0';
   }
 
   @override
-  String get voiceMenuCollapseDevices => 'Collapse devices';
+  String get voiceMenuCollapseDevices => '기기 접기';
 
   @override
-  String get voiceStreamDoubleClickTip =>
-      'Double-click someone to watch their stream.';
+  String get voiceStreamDoubleClickTip => '시청하려면 사용자를 더블 클릭하세요.';
 
   @override
-  String get voicePipResize => 'Resize picture-in-picture';
+  String get voicePipResize => 'PIP 크기 조절';
 
   @override
-  String get voicePipDisableScreenSharePopouts =>
-      'Disable screen share picture-in-picture popouts';
+  String get voicePipDisableScreenSharePopouts => '화면 공유 PIP 팝아웃 비활성화';
 
   @override
   String get voicePipDisableScreenSharePopoutsTitle =>
-      'Disable screen share picture-in-picture popouts?';
+      '화면 공유 PIP 팝아웃을 비활성화하시겠습니까?';
 
   @override
   String voicePipDisableScreenSharePopoutsDescription(String settingsPath) {
-    return 'This will stop screen share picture-in-picture popouts from opening automatically. You can turn them back on in $settingsPath.';
+    return '화면 공유 PIP 팝아웃이 자동으로 열리지 않게 됩니다. 나중에 $settingsPath에서 다시 켤 수 있습니다.';
   }
 
   @override
-  String get voicePipDisableScreenSharePopoutsConfirm => 'Disable popouts';
+  String get voicePipDisableScreenSharePopoutsConfirm => '팝아웃 비활성화';
 
   @override
-  String get voiceScreenShareShareAudio => 'Share audio';
+  String get voiceScreenShareShareAudio => '오디오 공유';
 
   @override
-  String get voiceScreenSharePreviewsEnabled =>
-      'Screen share previews are enabled.';
+  String get voiceScreenSharePreviewsEnabled => '화면 공유 미리 보기가 활성화되어 있습니다.';
 
   @override
-  String get voiceScreenSharePreviewsDisabled =>
-      'Screen share previews are disabled.';
+  String get voiceScreenSharePreviewsDisabled => '화면 공유 미리 보기가 비활성화되어 있습니다.';
 
   @override
-  String get voiceScreenSharePreviewsDisable => 'Disable';
+  String get voiceScreenSharePreviewsDisable => '비활성화';
 
   @override
-  String get voiceScreenSharePreviewsEnable => 'Enable';
+  String get voiceScreenSharePreviewsEnable => '활성화';
 
   @override
-  String get voiceScreenSharePreviewsLearnMore =>
-      'Learn about screen share previews';
+  String get voiceScreenSharePreviewsLearnMore => '화면 공유 미리 보기에 대해 알아보기';
 
   @override
-  String get voiceScreenSharePreviewsTitle => 'Screen share previews';
+  String get voiceScreenSharePreviewsTitle => '화면 공유 미리 보기';
 
   @override
   String get voiceScreenSharePreviewsToggleDescription =>
-      'Upload preview frames for screen shares.';
+      '화면 공유의 미리 보기 프레임을 업로드합니다.';
 
   @override
   String voiceScreenSharePreviewsInfoGuild(String productName) {
-    return 'When previews are enabled, $productName uploads occasional JPEG frames from your screen share so people with permission to connect to this voice channel can see a thumbnail before they watch.';
+    return '미리 보기가 활성화되면 이 음성 채널에 연결할 권한이 있는 사람들이 시청하기 전에 썸네일을 볼 수 있도록 $productName이(가) 화면 공유의 JPEG 프레임을 주기적으로 업로드합니다.';
   }
 
   @override
   String voiceScreenSharePreviewsInfoGroupDm(String productName) {
-    return 'When previews are enabled, $productName uploads occasional JPEG frames from your screen share so other people in this group DM can see a thumbnail before they watch.';
+    return '미리 보기가 활성화되면 이 그룹 DM의 다른 사람들이 시청하기 전에 썸네일을 볼 수 있도록 $productName이(가) 화면 공유의 JPEG 프레임을 주기적으로 업로드합니다.';
   }
 
   @override
   String voiceScreenSharePreviewsInfoDm(String productName) {
-    return 'When previews are enabled, $productName uploads occasional JPEG frames from your screen share so the other person in this DM can see a thumbnail before they watch.';
+    return '미리 보기가 활성화되면 이 DM의 상대방이 시청하기 전에 썸네일을 볼 수 있도록 $productName이(가) 화면 공유의 JPEG 프레임을 주기적으로 업로드합니다.';
   }
 
   @override
   String voiceScreenSharePreviewsPrivacyGuild(String productName) {
-    return 'Preview images are stored by $productName temporarily for delivery and are not end-to-end encrypted. People still need permission to connect, but they do not need to be actively watching your stream.';
+    return '미리 보기 이미지는 전달을 위해 $productName에 임시로 저장되며 종단간 암호화되지 않습니다. 채널 연결 권한은 필요하지만, 스트림을 직접 시청하지 않아도 썸네일을 볼 수 있습니다.';
   }
 
   @override
   String voiceScreenSharePreviewsPrivacyGroupDm(String productName) {
-    return 'Preview images are stored by $productName temporarily for delivery and are not end-to-end encrypted. People in this group DM do not need to be actively watching your stream to see the thumbnail.';
+    return '미리 보기 이미지는 전달을 위해 $productName에 임시로 저장되며 종단간 암호화되지 않습니다. 이 그룹 DM의 멤버는 스트림을 직접 시청하지 않아도 썸네일을 볼 수 있습니다.';
   }
 
   @override
   String voiceScreenSharePreviewsPrivacyDm(String productName) {
-    return 'Preview images are stored by $productName temporarily for delivery and are not end-to-end encrypted. Disable previews if you do not want screen-share frames uploaded for thumbnails.';
+    return '미리 보기 이미지는 전달을 위해 $productName에 임시로 저장되며 종단간 암호화되지 않습니다. 썸네일용 화면 공유 프레임이 업로드되는 것을 원하지 않으면 미리 보기를 비활성화하세요.';
   }
 
   @override
   String get voiceScreenSharePreviewsDisableBody =>
-      'Disabling previews stops future preview uploads. Existing preview images may remain visible until the stream ends or the preview refreshes.';
+      '미리 보기를 비활성화하면 이후 미리 보기 업로드가 중단됩니다. 기존 미리 보기 이미지는 스트림이 종료되거나 새로고침될 때까지 표시될 수 있습니다.';
 
   @override
-  String get stageAudienceHeading => 'Listening';
+  String get stageAudienceHeading => '청취 중';
 
   @override
-  String get stageNotStarted => 'This stage hasn\'t started yet';
+  String get stageNotStarted => '이 스테이지는 아직 시작되지 않았습니다';
 
   @override
-  String get stageEnded => 'This stage has ended';
+  String get stageEnded => '이 스테이지는 종료되었습니다';
 
   @override
-  String get stageJoin => 'Join';
+  String get stageJoin => '참여';
 
   @override
-  String get stageStart => 'Go live';
+  String get stageStart => '스테이지 시작';
 
   @override
-  String get stageEnd => 'End stage';
+  String get stageEnd => '스테이지 종료';
 
   @override
-  String get stageEndConfirmTitle => 'End the stage?';
+  String get stageEndConfirmTitle => '스테이지를 종료하시겠습니까?';
 
   @override
-  String get stageEndConfirmBody => 'Everyone in the stage is disconnected.';
+  String get stageEndConfirmBody => '스테이지에 있는 모든 사용자의 연결이 끊어집니다.';
 
   @override
-  String get stageEditTopic => 'Change the topic';
+  String get stageEditTopic => '주제 변경';
 
   @override
-  String get stageTopicLabel => 'Topic';
+  String get stageTopicLabel => '주제';
 
   @override
-  String get stageTopicPlaceholder => 'Ask me anything about the next update';
+  String get stageTopicPlaceholder => '다음 업데이트에 대해 무엇이든 물어보세요';
 
   @override
-  String get stageTopicRequired => 'The topic cannot be empty.';
+  String get stageTopicRequired => '주제는 비워 둘 수 없습니다.';
 
   @override
   String stageTopicTooLong(int max) {
-    return 'Keep the topic to $max characters or fewer.';
+    return '주제는 $max자 이하로 입력해 주세요.';
   }
 
   @override
-  String get stageNotifyEveryone => 'Mention everyone in this community';
+  String get stageNotifyEveryone => '이 커뮤니티의 모든 멤버 멘션';
 
   @override
-  String get stageNotifyEveryoneDescription =>
-      'They get a notification when you go live.';
+  String get stageNotifyEveryoneDescription => '스테이지가 시작되면 모든 멤버에게 알림이 전송됩니다.';
 
   @override
-  String get stageSaveTopic => 'Save';
+  String get stageSaveTopic => '저장';
 
   @override
-  String get stageRequestToSpeak => 'Raise hand';
+  String get stageRequestToSpeak => '손 들기';
 
   @override
-  String get stageCancelRequest => 'Lower hand';
+  String get stageCancelRequest => '손 내리기';
 
   @override
-  String get stageMoveToAudience => 'Move to listeners';
+  String get stageMoveToAudience => '청중으로 이동';
 
   @override
-  String get stageInviteToSpeak => 'Ask to go on stage';
+  String get stageInviteToSpeak => '발언자로 초대';
 
   @override
-  String get stageCancelInvite => 'Cancel invite';
+  String get stageCancelInvite => '초대 취소';
 
   @override
-  String get stageDismissRequest => 'Dismiss';
+  String get stageDismissRequest => '거절';
 
   @override
-  String get stageInvitedStatus => 'Invited to speak';
+  String get stageInvitedStatus => '발언자로 초대됨';
 
   @override
-  String get stageSpeakersFull => 'The stage is full.';
+  String get stageSpeakersFull => '스테이지 발언자 정원이 가득 찼습니다.';
 
   @override
-  String get stageRequestQueueFull =>
-      'Too many people are asking to speak right now.';
+  String get stageRequestQueueFull => '현재 발언을 요청하는 사람이 너무 많습니다.';
 
   @override
-  String get stageNotLive => 'This stage isn\'t live.';
+  String get stageNotLive => '이 스테이지는 진행 중이 아닙니다.';
 
   @override
-  String get stageUnavailable =>
-      'Stages aren\'t available in this community right now.';
+  String get stageUnavailable => '현재 이 커뮤니티에서는 스테이지를 사용할 수 없습니다.';
 
   @override
-  String get stageNotInStage => 'This member isn\'t in the stage anymore.';
+  String get stageNotInStage => '이 멤버는 더 이상 스테이지에 있지 않습니다.';
 
   @override
   String get stageRequestClock =>
-      'Your device\'s clock is set too far ahead. Check its date and time, then raise your hand again.';
+      '기기의 시계가 너무 앞서 있습니다. 날짜와 시간을 확인한 후 다시 손을 들어 주세요.';
 
   @override
-  String get stageJoinFull =>
-      'This stage is full right now. Try again in a little while.';
+  String get stageJoinFull => '현재 이 스테이지가 가득 찼습니다. 잠시 후 다시 시도해 주세요.';
 
   @override
   String get stageJoinClientUnsupported =>
-      'This stage can\'t be joined from this connection yet. Restart OpenPak and try again.';
+      '이 연결에서는 아직 스테이지에 참여할 수 없습니다. OpenPak을 다시 시작한 후 시도해 주세요.';
 
   @override
-  String get channelTypeStage => 'Stage';
+  String get channelTypeStage => '스테이지';
 
   @override
-  String get stageChannelLabel => 'Stage channel';
+  String get stageChannelLabel => '스테이지 채널';
 
   @override
-  String get createChannelTypeStageDescription =>
-      'Host talks and events for a large audience';
+  String get createChannelTypeStageDescription => '많은 청중을 대상으로 토크와 이벤트를 진행합니다';
 
   @override
-  String get channelA11yStageKind => 'stage channel';
+  String get channelA11yStageKind => '스테이지 채널';
 
   @override
-  String get channelA11yStageLive => 'live';
+  String get channelA11yStageLive => '라이브';
 
   @override
   String duplicateChannelStageHelper(String channel) {
-    return 'The new stage channel will reuse the permissions, participant limit, and bitrate from $channel.';
+    return '새 스테이지 채널은 $channel의 권한, 참가자 제한 및 비트레이트를 그대로 사용합니다.';
   }
 
   @override
   String systemStageStartedWithTopic(String username, String topic) {
-    return '$username started the stage $topic.';
+    return '$username님이 $topic 스테이지를 시작했습니다.';
   }
 
   @override
   String systemStageStarted(String username) {
-    return '$username started the stage.';
+    return '$username님이 스테이지를 시작했습니다.';
   }
 
   @override
   String systemStageEnded(String username) {
-    return '$username ended the stage.';
+    return '$username님이 스테이지를 종료했습니다.';
   }
 
   @override
   String systemStageEndedWithTopic(String username, String topic) {
-    return '$username ended the stage $topic.';
+    return '$username님이 $topic 스테이지를 종료했습니다.';
   }
 
   @override
-  String get systemStageEndedAutomatically => 'The stage ended.';
+  String get systemStageEndedAutomatically => '스테이지가 종료되었습니다.';
 
   @override
   String systemStageEndedAutomaticallyWithTopic(String topic) {
-    return 'The stage $topic ended.';
+    return '$topic 스테이지가 종료되었습니다.';
   }
 
   @override
   String systemStageSpeaker(String username) {
-    return '$username is now on stage.';
+    return '$username님이 이제 스테이지에 올라와 있습니다.';
   }
 
   @override
   String systemStageRaiseHand(String username) {
-    return '$username raised a hand.';
+    return '$username님이 손을 들었습니다.';
   }
 
   @override
   String systemStageTopic(String username, String topic) {
-    return '$username changed the stage topic to $topic.';
+    return '$username님이 스테이지 주제를 $topic(으)로 변경했습니다.';
   }
 
   @override
-  String get permissionRequestToSpeak => 'Request to speak';
+  String get permissionRequestToSpeak => '발언 요청';
 
   @override
   String get permissionRequestToSpeakDescription =>
-      'Ask to speak in stage channels. Stage moderators decide who becomes a speaker.';
+      '스테이지 채널에서 발언을 요청할 수 있습니다. 스테이지 관리자가 발언자를 결정합니다.';
 
   @override
   String get permissionRequestToSpeakChannelDescription =>
-      'Ask to speak in this stage. Stage moderators decide who becomes a speaker.';
+      '이 스테이지에서 발언을 요청할 수 있습니다. 스테이지 관리자가 발언자를 결정합니다.';
 
   @override
-  String get permissionModerateStage => 'Moderate stage';
+  String get permissionModerateStage => '스테이지 관리';
 
   @override
   String get permissionModerateStageDescription =>
-      'Lets members invite speakers, move speakers back to the audience, change the topic and start or end the stage in stage channels. Does not let them edit or delete channels.';
+      '멤버가 스테이지 채널에서 발언자를 초대하고, 청중으로 이동시키며, 주제를 변경하고 스테이지를 시작하거나 종료할 수 있습니다. 채널을 편집하거나 삭제할 수는 없습니다.';
 
   @override
   String get permissionModerateStageChannelDescription =>
-      'Lets members invite speakers, move speakers back to the audience, change the topic and start or end this stage. Does not let them edit or delete the channel.';
+      '멤버가 이 스테이지에서 발언자를 초대하고, 청중으로 이동시키며, 주제를 변경하고 스테이지를 시작하거나 종료할 수 있습니다. 채널을 편집하거나 삭제할 수는 없습니다.';
 
   @override
-  String get permissionCategoryStage => 'Stage';
+  String get permissionCategoryStage => '스테이지';
 
   @override
-  String get auditLogActionStageInstanceCreate => 'Stage started';
+  String get auditLogActionStageInstanceCreate => '스테이지 시작됨';
 
   @override
-  String get auditLogActionStageInstanceUpdate => 'Stage updated';
+  String get auditLogActionStageInstanceUpdate => '스테이지 업데이트됨';
 
   @override
-  String get auditLogActionStageInstanceDelete => 'Stage ended';
+  String get auditLogActionStageInstanceDelete => '스테이지 종료됨';
 
   @override
   String auditLogSummaryStageInstanceCreate(String actor, String channel) {
-    return '$actor started the stage in $channel.';
+    return '$actor님이 $channel에서 스테이지를 시작했습니다.';
   }
 
   @override
   String auditLogSummaryStageInstanceUpdate(String actor, String channel) {
-    return '$actor updated the stage in $channel.';
+    return '$actor님이 $channel의 스테이지를 업데이트했습니다.';
   }
 
   @override
   String auditLogSummaryStageInstanceDelete(String actor, String channel) {
-    return '$actor ended the stage in $channel.';
+    return '$actor님이 $channel의 스테이지를 종료했습니다.';
   }
 
   @override
-  String get stageJoinAsSpeaker => 'Join as speaker';
+  String get stageJoinAsSpeaker => '발언자로 참여';
 
   @override
-  String get stageJoinAsAudience => 'Join as audience';
+  String get stageJoinAsAudience => '청중으로 참여';
 
   @override
   String stageAudienceCount(int count) {
@@ -19995,9 +19891,9 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$countString listening',
-      one: '$countString listening',
-      zero: 'Nobody is listening yet',
+      other: '$countString명 청취 중',
+      one: '$countString명 청취 중',
+      zero: '아직 청취 중인 사람이 없습니다',
     );
     return '$_temp0';
   }
@@ -20011,35 +19907,35 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$countString on stage',
-      one: '$countString on stage',
+      other: '$countString명 발언 중',
+      one: '$countString명 발언 중',
     );
     return '$_temp0';
   }
 
   @override
-  String get stageSpeakersHeading => 'On stage';
+  String get stageSpeakersHeading => '발언자';
 
   @override
-  String get stageNobodySpeaking => 'Nobody is on stage.';
+  String get stageNobodySpeaking => '스테이지에 발언자가 없습니다.';
 
   @override
-  String get stageNobodyListening => 'Nobody is listening yet';
+  String get stageNobodyListening => '아직 청취 중인 사람이 없습니다';
 
   @override
-  String get stageWaitingToStart => 'Waiting for the stage to start.';
+  String get stageWaitingToStart => '스테이지가 시작되기를 기다리는 중입니다.';
 
   @override
-  String get stageEndedEmpty => 'This stage has ended.';
+  String get stageEndedEmpty => '이 스테이지는 종료되었습니다.';
 
   @override
   String stageOneSpeaking(String name) {
-    return '$name is speaking';
+    return '$name님이 말하는 중';
   }
 
   @override
   String stageTwoSpeaking(String first, String second) {
-    return '$first and $second are speaking';
+    return '$first님과 $second님이 말하는 중';
   }
 
   @override
@@ -20051,171 +19947,169 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$countString others',
-      one: '$countString other',
+      other: '$countString명',
+      one: '$countString명',
     );
-    return '$first, $second and $_temp0 are speaking';
+    return '$first님, $second님 외 $_temp0이 말하는 중';
   }
 
   @override
-  String get stageSpeakOnStage => 'Go on stage';
+  String get stageSpeakOnStage => '스테이지에 올라가기';
 
   @override
-  String get stageAcceptInvite => 'Go on stage';
+  String get stageAcceptInvite => '스테이지에 올라가기';
 
   @override
-  String get stageDeclineInvite => 'Keep listening';
+  String get stageDeclineInvite => '계속 듣기';
 
   @override
-  String get stageMute => 'Mute stage';
+  String get stageMute => '스테이지 음소거';
 
   @override
-  String get stageUnmute => 'Unmute stage';
+  String get stageUnmute => '스테이지 음소거 해제';
 
   @override
-  String get stageMoreOptions => 'More stage options';
+  String get stageMoreOptions => '추가 스테이지 옵션';
 
   @override
-  String get stageRoleListening => 'Listening';
+  String get stageRoleListening => '청취 중';
 
   @override
-  String get stageRoleHandRaised => 'Hand raised';
+  String get stageRoleHandRaised => '손 들음';
 
   @override
-  String get stageRoleSpeaker => 'Speaker';
+  String get stageRoleSpeaker => '발언자';
 
   @override
-  String get stageRequestsToSpeak => 'Raised hands';
+  String get stageRequestsToSpeak => '손 든 사용자';
 
   @override
-  String get stageNoRequests => 'No requests yet';
+  String get stageNoRequests => '아직 요청이 없습니다';
 
   @override
-  String get stageNoRequestsDescription =>
-      'When a listener raises a hand, they show up here.';
+  String get stageNoRequestsDescription => '청취자가 손을 들면 여기에 표시됩니다.';
 
   @override
-  String get stageAllowRequests => 'Let anyone raise a hand';
+  String get stageAllowRequests => '누구나 손 들기 허용';
 
   @override
-  String get stageShowRequests => 'Show requests';
+  String get stageShowRequests => '요청 표시';
 
   @override
-  String get stageHideRequests => 'Hide requests';
+  String get stageHideRequests => '요청 숨기기';
 
   @override
-  String get stageInviteSent => 'Invite sent';
+  String get stageInviteSent => '초대를 보냈습니다';
 
   @override
-  String get stageRaiseHandDisabled => 'Raising your hand is turned off';
+  String get stageRaiseHandDisabled => '손 들기가 비활성화되어 있습니다';
 
   @override
-  String get stageLeaveTheStage => 'Leave the stage';
+  String get stageLeaveTheStage => '스테이지에서 내려가기';
 
   @override
-  String get stageEndForEveryone => 'End stage for everyone';
+  String get stageEndForEveryone => '모든 사용자에 대해 스테이지 종료';
 
   @override
   String get stageEndConfirmStayBody =>
-      'Everyone on stage goes back to listening and nobody is disconnected.';
+      '발언 중인 모든 사용자가 청취 상태로 돌아가며 아무도 연결이 끊어지지 않습니다.';
 
   @override
-  String get stageEndTooTitle => 'Do you want to also end the stage?';
+  String get stageEndTooTitle => '스테이지도 함께 종료하시겠습니까?';
 
   @override
-  String get stageEndTooBody => 'You\'re the last moderator on stage.';
+  String get stageEndTooBody => '스테이지에 남아 있는 마지막 관리자입니다.';
 
   @override
-  String get stageJustDisconnect => 'No, just disconnect';
+  String get stageJustDisconnect => '아니요, 연결만 끊기';
 
   @override
-  String get stageDisconnectAndEnd => 'Disconnect and end';
+  String get stageDisconnectAndEnd => '연결 끊고 종료';
 
   @override
-  String get stageInvitedNotice => 'A moderator wants you on stage';
+  String get stageInvitedNotice => '관리자가 회원님을 스테이지로 초대했습니다';
 
   @override
   String stageAudienceInvitedLabel(String name) {
-    return '$name, asked to go on stage';
+    return '$name, 발언자로 초대됨';
   }
 
   @override
   String stageAudienceHandLabel(String name) {
-    return '$name, hand raised';
+    return '$name, 손 들음';
   }
 
   @override
-  String get stageModeratorsOnlyLine => 'Only stage moderators can see this.';
+  String get stageModeratorsOnlyLine => '스테이지 관리자만 이 내용을 볼 수 있습니다.';
 
   @override
-  String get stageDismissMessage => 'Dismiss message';
+  String get stageDismissMessage => '메시지 숨기기';
 
   @override
   String stageCollapseSection(String section) {
-    return 'Collapse $section';
+    return '$section 접기';
   }
 
   @override
   String stageExpandSection(String section) {
-    return 'Expand $section';
+    return '$section 펼치기';
   }
 
   @override
   String stageInvitedNotification(String channel, String topic) {
-    return 'A moderator wants you on stage in $channel to talk about $topic.';
+    return '관리자가 $topic 주제에 대해 이야기하도록 $channel의 스테이지로 회원님을 초대했습니다.';
   }
 
   @override
   String stageInvitedNotificationNoTopic(String channel) {
-    return 'A moderator wants you on stage in $channel.';
+    return '관리자가 $channel의 스테이지로 회원님을 초대했습니다.';
   }
 
   @override
-  String get stageMovedToAudienceToast =>
-      'A moderator moved you back to listening.';
+  String get stageMovedToAudienceToast => '관리자가 회원님을 청중으로 이동했습니다.';
 
   @override
-  String get stageStartDescription => 'Everyone can listen once it is live.';
+  String get stageStartDescription => '스테이지가 시작되면 누구나 청취할 수 있습니다.';
 
   @override
-  String get stageJoinWithoutStarting => 'Mic check first';
+  String get stageJoinWithoutStarting => '먼저 마이크 확인';
 
   @override
-  String get stageJoinWithoutStartingDescription => 'Join without going live.';
+  String get stageJoinWithoutStartingDescription => '라이브를 시작하지 않고 참여합니다.';
 
   @override
-  String get stageJoinAndWait => 'You can join now and wait.';
+  String get stageJoinAndWait => '지금 참여하여 대기할 수 있습니다.';
 
   @override
-  String get stageChat => 'Chat';
+  String get stageChat => '채팅';
 
   @override
-  String get stageFullScreen => 'Full screen';
+  String get stageFullScreen => '전체 화면';
 
   @override
-  String get stageExitFullScreen => 'Exit full screen';
+  String get stageExitFullScreen => '전체 화면 종료';
 
   @override
   String stageSpeakerTileLabel(String name) {
-    return '$name, on stage';
+    return '$name, 스테이지 발언자';
   }
 
   @override
   String stageSpeakerTileMutedLabel(String name) {
-    return '$name, on stage, muted';
+    return '$name, 스테이지 발언자, 음소거됨';
   }
 
   @override
-  String get stageModerator => 'Stage moderator';
+  String get stageModerator => '스테이지 관리자';
 
   @override
-  String get stageLiveNow => 'This stage is live';
+  String get stageLiveNow => '스테이지 진행 중';
 
   @override
-  String get stageListenIn => 'Listen in';
+  String get stageListenIn => '들으러 가기';
 
   @override
-  String get stageLiveCardDismiss => 'Hide this stage';
+  String get stageLiveCardDismiss => '이 스테이지 숨기기';
 
   @override
   String stageSpeakerAndOthers(String name, int count) {
@@ -20226,15 +20120,15 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$countString others',
-      one: '$countString other',
+      other: '$countString명',
+      one: '$countString명',
     );
-    return '$name and $_temp0';
+    return '$name님 외 $_temp0';
   }
 
   @override
   String stageCurrentlySpeaking(String name) {
-    return '$name is on stage.';
+    return '$name님이 스테이지에 있습니다.';
   }
 
   @override
@@ -20246,26 +20140,26 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$countString people are on stage.',
-      one: '$countString person is on stage.',
+      other: '$countString명이 스테이지에 있습니다.',
+      one: '$countString명이 스테이지에 있습니다.',
     );
     return '$_temp0';
   }
 
   @override
-  String get stageInvite => 'Invite';
+  String get stageInvite => '초대';
 
   @override
-  String get stageInAStage => 'In a stage';
+  String get stageInAStage => '스테이지 참여 중';
 
   @override
-  String get stageOpen => 'Open stage';
+  String get stageOpen => '스테이지 열기';
 
   @override
-  String get stageCantJoin => 'You can\'t join this stage';
+  String get stageCantJoin => '이 스테이지에 참여할 수 없습니다';
 
   @override
-  String get stageJoinConfirmBody => 'Join this stage as a listener?';
+  String get stageJoinConfirmBody => '청취자로 이 스테이지에 참여하시겠습니까?';
 
   @override
   String stageOtherDevicesPrompt(int count) {
@@ -20276,10 +20170,8 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other:
-          'You\'re already in this stage on $countString other devices. What would you like to do?',
-      one:
-          'You\'re already in this stage on $countString other device. What would you like to do?',
+      other: '이미 다른 기기 $countString대에서 이 스테이지에 참여 중입니다. 어떻게 하시겠습니까?',
+      one: '이미 다른 기기 $countString대에서 이 스테이지에 참여 중입니다. 어떻게 하시겠습니까?',
     );
     return '$_temp0';
   }
@@ -20289,69 +20181,67 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       limit,
       locale: localeName,
-      other:
-          'You\'re already using all $limit allowed connections for this stage. Switch to this device or cancel.',
-      one:
-          'You\'re already in this stage on another device. Switch to this device or cancel.',
+      other: '이 스테이지에서 허용되는 $limit개의 연결을 모두 사용 중입니다. 이 기기로 전환하거나 취소하세요.',
+      one: '이미 다른 기기에서 이 스테이지에 참여 중입니다. 이 기기로 전환하거나 취소하세요.',
     );
     return '$_temp0';
   }
 
   @override
-  String get a11yRecording => 'recording';
+  String get a11yRecording => '녹음 중';
 
   @override
   String a11yMoreOptionsFor(String name) {
-    return 'More options for $name';
+    return '$name의 추가 옵션';
   }
 
   @override
-  String get a11yMoreOptions => 'More options';
+  String get a11yMoreOptions => '추가 옵션';
 
   @override
-  String get a11yOpensMenu => 'Opens a menu';
+  String get a11yOpensMenu => '메뉴를 엽니다';
 
   @override
-  String get channelA11yTextKind => 'text channel';
+  String get channelA11yTextKind => '텍스트 채널';
 
   @override
-  String get channelA11yVoiceKind => 'voice channel';
+  String get channelA11yVoiceKind => '음성 채널';
 
   @override
-  String get channelA11yAnnouncementKind => 'announcement channel';
+  String get channelA11yAnnouncementKind => '공지 채널';
 
   @override
-  String get channelA11yForumKind => 'forum';
+  String get channelA11yForumKind => '포럼';
 
   @override
-  String get channelA11yMediaKind => 'media channel';
+  String get channelA11yMediaKind => '미디어 채널';
 
   @override
-  String get channelA11yLinkKind => 'link';
+  String get channelA11yLinkKind => '링크';
 
   @override
-  String get channelA11yThreadKind => 'thread';
+  String get channelA11yThreadKind => '스레드';
 
   @override
-  String get channelA11yPrivateThreadKind => 'private thread';
+  String get channelA11yPrivateThreadKind => '비공개 스레드';
 
   @override
-  String get channelA11yAgeRestricted => 'age-restricted';
+  String get channelA11yAgeRestricted => '연령 제한';
 
   @override
-  String get channelA11yPrivate => 'private';
+  String get channelA11yPrivate => '비공개';
 
   @override
-  String get channelA11yCannotConnect => 'you can\'t connect';
+  String get channelA11yCannotConnect => '연결할 수 없음';
 
   @override
-  String get channelA11yEncrypted => 'end-to-end encrypted';
+  String get channelA11yEncrypted => '종단간 암호화됨';
 
   @override
-  String get channelA11yTyping => 'someone is typing';
+  String get channelA11yTyping => '누군가 입력 중';
 
   @override
-  String get channelA11yConnected => 'you\'re connected';
+  String get channelA11yConnected => '연결됨';
 
   @override
   String channelA11yVoiceCount(int count) {
@@ -20362,8 +20252,8 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$countString people in voice',
-      one: '1 person in voice',
+      other: '음성 채널에 $countString명 있음',
+      one: '음성 채널에 1명 있음',
     );
     return '$_temp0';
   }
@@ -20377,11 +20267,11 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String limitString = limitNumberFormat.format(limit);
 
-    return '$countString of $limitString people in voice';
+    return '음성 채널에 $limitString명 중 $countString명 있음';
   }
 
   @override
-  String get a11yPopup => 'Popup';
+  String get a11yPopup => '팝업';
 
   @override
   String navA11yStageCount(int count) {
@@ -20392,27 +20282,27 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$countString people in stage',
-      one: '1 person in stage',
+      other: '스테이지에 $countString명 있음',
+      one: '스테이지에 1명 있음',
     );
     return '$_temp0';
   }
 
   @override
-  String get navA11yCameraOn => 'camera on';
+  String get navA11yCameraOn => '카메라 켜짐';
 
   @override
-  String get messageA11yEdited => 'edited';
+  String get messageA11yEdited => '편집됨';
 
   @override
-  String get messageA11yPinned => 'pinned';
+  String get messageA11yPinned => '고정됨';
 
   @override
-  String get messageA11ySilent => 'silent';
+  String get messageA11ySilent => '무음';
 
   @override
   String messageA11yReactions(String list) {
-    return 'reactions: $list';
+    return '반응: $list';
   }
 
   @override
@@ -20426,12 +20316,12 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
 
   @override
   String messageA11yOpenLink(String target) {
-    return 'Open link: $target';
+    return '링크 열기: $target';
   }
 
   @override
   String messageA11yViewProfile(String name) {
-    return 'View $name\'s profile';
+    return '$name님의 프로필 보기';
   }
 
   @override
@@ -20443,19 +20333,19 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$countString more messages loaded',
-      one: '1 more message loaded',
+      other: '메시지 $countString개를 더 불러왔습니다',
+      one: '메시지 1개를 더 불러왔습니다',
     );
     return '$_temp0';
   }
 
   @override
   String messageA11yDateDivider(String date) {
-    return 'Messages from $date';
+    return '$date 메시지';
   }
 
   @override
-  String get settingsA11yColorHue => 'Hue';
+  String get settingsA11yColorHue => '색조';
 
   @override
   String settingsA11yColorHueValue(int degrees) {
@@ -20463,11 +20353,11 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String degreesString = degreesNumberFormat.format(degrees);
 
-    return '$degreesString degrees';
+    return '$degreesString도';
   }
 
   @override
-  String get settingsA11yColorArea => 'Saturation and brightness';
+  String get settingsA11yColorArea => '채도 및 명도';
 
   @override
   String settingsA11yColorAreaValue(int saturation, int brightness) {
@@ -20478,67 +20368,67 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String brightnessString = brightnessNumberFormat.format(brightness);
 
-    return 'Saturation $saturationString%, brightness $brightnessString%';
+    return '채도 $saturationString%, 명도 $brightnessString%';
   }
 
   @override
-  String get settingsA11yColorBrighter => 'Increase brightness';
+  String get settingsA11yColorBrighter => '명도 높이기';
 
   @override
-  String get settingsA11yColorDarker => 'Decrease brightness';
+  String get settingsA11yColorDarker => '명도 낮추기';
 
   @override
-  String get pickerA11ySkinToneDefault => 'Default skin tone';
+  String get pickerA11ySkinToneDefault => '기본 피부색';
 
   @override
-  String get pickerA11ySkinToneLight => 'Light skin tone';
+  String get pickerA11ySkinToneLight => '밝은 피부색';
 
   @override
-  String get pickerA11ySkinToneMediumLight => 'Medium-light skin tone';
+  String get pickerA11ySkinToneMediumLight => '약간 밝은 피부색';
 
   @override
-  String get pickerA11ySkinToneMedium => 'Medium skin tone';
+  String get pickerA11ySkinToneMedium => '중간 피부색';
 
   @override
-  String get pickerA11ySkinToneMediumDark => 'Medium-dark skin tone';
+  String get pickerA11ySkinToneMediumDark => '약간 어두운 피부색';
 
   @override
-  String get pickerA11ySkinToneDark => 'Dark skin tone';
+  String get pickerA11ySkinToneDark => '어두운 피부색';
 
   @override
-  String get pickerA11ySkinTone => 'Skin tone';
+  String get pickerA11ySkinTone => '피부색';
 
   @override
-  String get pickerA11yEmojiPicker => 'Emoji picker';
+  String get pickerA11yEmojiPicker => '이모티콘 선택기';
 
   @override
   String pickerA11yReactWith(String emoji) {
-    return 'React with $emoji';
+    return '$emoji 반응 남기기';
   }
 
   @override
   String pickerA11yRemoveStickerNamed(String name) {
-    return 'Remove sticker $name';
+    return '$name 스티커 제거';
   }
 
   @override
-  String get pickerA11yExpand => 'Expand';
+  String get pickerA11yExpand => '펼치기';
 
   @override
-  String get pickerA11yCollapse => 'Collapse';
+  String get pickerA11yCollapse => '접기';
 
   @override
   String pickerA11yFavoritedItem(String name) {
-    return '$name, favorite';
+    return '$name, 즐겨찾기';
   }
 
   @override
   String pickerA11ySavedMediaItem(String name, String type) {
     String _temp0 = intl.Intl.selectLogic(type, {
-      'image': '$name, image',
+      'image': '$name, 이미지',
       'gif': '$name, GIF',
-      'video': '$name, video',
-      'audio': '$name, audio',
+      'video': '$name, 동영상',
+      'audio': '$name, 오디오',
       'other': '$name',
     });
     return '$_temp0';
@@ -20553,7 +20443,7 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String totalString = totalNumberFormat.format(total);
 
-    return 'Photo, $positionString of $totalString';
+    return '사진, 총 $totalString개 중 $positionString번째';
   }
 
   @override
@@ -20565,7 +20455,7 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String totalString = totalNumberFormat.format(total);
 
-    return 'Video, $positionString of $totalString';
+    return '동영상, 총 $totalString개 중 $positionString번째';
   }
 
   @override
@@ -20581,34 +20471,34 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String totalString = totalNumberFormat.format(total);
 
-    return 'Video, $duration, $positionString of $totalString';
+    return '동영상, $duration, 총 $totalString개 중 $positionString번째';
   }
 
   @override
-  String get navA11yCommunityOptionsHint => 'Opens community options';
+  String get navA11yCommunityOptionsHint => '커뮤니티 옵션을 엽니다';
 
   @override
   String composerA11yUploading(String filename) {
-    return 'Uploading $filename';
+    return '$filename 업로드 중';
   }
 
   @override
   String composerA11yUploadComplete(String filename) {
-    return '$filename uploaded';
+    return '$filename 업로드 완료';
   }
 
   @override
   String composerA11yUploadFailed(String filename) {
-    return 'Upload failed: $filename';
+    return '업로드 실패: $filename';
   }
 
   @override
   String composerA11yReplyingTo(String name) {
-    return 'Replying to $name';
+    return '$name님에게 답장하는 중';
   }
 
   @override
-  String get composerA11yEditingMessage => 'Editing message';
+  String get composerA11yEditingMessage => '메시지 편집 중';
 
   @override
   String composerA11ySuggestionCount(int count) {
@@ -20619,86 +20509,85 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$countString suggestions',
-      one: '1 suggestion',
-      zero: 'No suggestions',
+      other: '추천 항목 $countString개',
+      one: '추천 항목 1개',
+      zero: '추천 항목 없음',
     );
     return '$_temp0';
   }
 
   @override
-  String get composerA11yRecordVoiceMessage => 'Record voice message';
+  String get composerA11yRecordVoiceMessage => '음성 메시지 녹음';
 
   @override
-  String get composerA11yRecordVoiceMessageHint =>
-      'Starts a hands-free recording';
+  String get composerA11yRecordVoiceMessageHint => '핸즈프리 녹음을 시작합니다';
 
   @override
-  String get voiceA11yAnnounceConnecting => 'Connecting to voice';
+  String get voiceA11yAnnounceConnecting => '음성 채널에 연결하는 중';
 
   @override
-  String get voiceA11yAnnouncePoorConnection => 'Poor connection';
+  String get voiceA11yAnnouncePoorConnection => '연결 상태 불안정';
 
   @override
-  String get voiceA11yAnnounceConnectionRecovered => 'Connection improved';
+  String get voiceA11yAnnounceConnectionRecovered => '연결 상태가 개선되었습니다';
 
   @override
   String voiceA11yAnnounceCameraOn(String name) {
-    return '$name turned on their camera';
+    return '$name님이 카메라를 켰습니다';
   }
 
   @override
   String voiceA11yAnnounceCameraOff(String name) {
-    return '$name turned off their camera';
+    return '$name님이 카메라를 껐습니다';
   }
 
   @override
   String voiceA11yAnnounceScreenShareStarted(String name) {
-    return '$name started sharing their screen';
+    return '$name님이 화면 공유를 시작했습니다';
   }
 
   @override
   String voiceA11yAnnounceScreenShareStopped(String name) {
-    return '$name stopped sharing their screen';
+    return '$name님이 화면 공유를 중지했습니다';
   }
 
   @override
-  String get voiceA11yAnnounceDeafened => 'Deafened';
+  String get voiceA11yAnnounceDeafened => '헤드셋 음소거됨';
 
   @override
-  String get voiceA11yAnnounceUndeafened => 'Undeafened';
+  String get voiceA11yAnnounceUndeafened => '헤드셋 음소거 해제됨';
 
   @override
-  String get stageA11yNowSpeaker => 'You\'re now a speaker';
+  String get stageA11yNowSpeaker => '이제 스테이지 발언자입니다';
 
   @override
-  String get stageA11yNowAudience => 'You\'re now in the audience';
+  String get stageA11yNowAudience => '이제 청중 상태입니다';
 
   @override
-  String get stageA11yHandLowered => 'Hand lowered';
+  String get stageA11yHandLowered => '손을 내렸습니다';
 
   @override
-  String get stageA11yRequestDeclined => 'Your request to speak was declined';
+  String get stageA11yRequestDeclined => '발언 요청이 거절되었습니다';
 
   @override
-  String get stageA11yInviteDeclined => 'Invite declined';
+  String get stageA11yInviteDeclined => '초대를 거절했습니다';
 
   @override
-  String get stageA11yInviteWithdrawn => 'Your invite to speak was withdrawn';
+  String get stageA11yInviteWithdrawn => '발언 초대가 취소되었습니다';
 
   @override
   String stageA11yLive(String topic) {
-    return 'The stage is live: $topic';
+    return '스테이지가 진행 중입니다: $topic';
   }
 
   @override
   String stageA11yTopicChanged(String topic) {
-    return 'Stage topic changed to $topic';
+    return '스테이지 주제가 $topic(으)로 변경되었습니다';
   }
 
   @override
   String stageA11yRaisedHand(String name) {
-    return '$name raised their hand';
+    return '$name님이 손을 들었습니다';
   }
 
   @override
@@ -20710,44 +20599,44 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$countString people raised their hand',
-      one: '$countString person raised their hand',
+      other: '$countString명이 손을 들었습니다',
+      one: '$countString명이 손을 들었습니다',
     );
     return '$_temp0';
   }
 
   @override
   String stageA11yInviteSentTo(String name) {
-    return 'Invite sent to $name';
+    return '$name님에게 초대를 보냈습니다';
   }
 
   @override
   String stageA11yMovedToAudienceName(String name) {
-    return '$name moved to the audience';
+    return '$name님이 청중으로 이동했습니다';
   }
 
   @override
   String stageA11yInviteToSpeak(String name) {
-    return 'Invite $name to speak';
+    return '$name님을 발언자로 초대';
   }
 
   @override
   String stageA11yMoveToAudience(String name) {
-    return 'Move $name to audience';
+    return '$name님을 청중으로 이동';
   }
 
   @override
   String stageA11yCancelInvite(String name) {
-    return 'Cancel $name\'s invite';
+    return '$name님의 초대 취소';
   }
 
   @override
   String stageA11yDismissRequest(String name) {
-    return 'Dismiss $name\'s request';
+    return '$name님의 요청 거절';
   }
 
   @override
-  String get stageA11yYou => 'you';
+  String get stageA11yYou => '나';
 
   @override
   String stageA11yHeadingCount(String label, int count) {
@@ -20755,32 +20644,32 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
-    return '$label, $countString';
+    return '$label, $countString명';
   }
 
   @override
   String stageA11yTitleLive(String title) {
-    return '$title, live';
+    return '$title, 라이브';
   }
 
   @override
   String stageA11yLiveStageHeading(String name) {
-    return '$name, live stage';
+    return '$name, 라이브 스테이지';
   }
 
   @override
-  String get stageA11yLoadingListeners => 'Loading listeners';
+  String get stageA11yLoadingListeners => '청취자 불러오는 중';
 
   @override
-  String get stageA11yDismissInvite => 'Dismiss invite';
+  String get stageA11yDismissInvite => '초대 닫기';
 
   @override
   String stageA11yLiveCard(String topic, String channel) {
-    return 'This stage is live, $topic, $channel';
+    return '스테이지 진행 중, $topic, $channel';
   }
 
   @override
-  String get stageA11yNowLive => 'The stage is live';
+  String get stageA11yNowLive => '스테이지가 진행 중입니다';
 
   @override
   String settingsA11yPermissionStateButton(String permission, String state) {
@@ -20788,13 +20677,13 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
   }
 
   @override
-  String get settingsA11yMoveUp => 'Move up';
+  String get settingsA11yMoveUp => '위로 이동';
 
   @override
-  String get settingsA11yMoveDown => 'Move down';
+  String get settingsA11yMoveDown => '아래로 이동';
 
   @override
-  String get messageA11yReadSpoilers => 'Read spoilers';
+  String get messageA11yReadSpoilers => '스포일러 읽기';
 
   @override
   String navA11yPendingFriendRequests(int count) {
@@ -20805,29 +20694,29 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$countString pending friend requests',
-      one: '1 pending friend request',
+      other: '대기 중인 친구 요청 $countString개',
+      one: '대기 중인 친구 요청 1개',
     );
     return '$_temp0';
   }
 
   @override
-  String get navA11yPinned => 'pinned';
+  String get navA11yPinned => '고정됨';
 
   @override
-  String get navA11yBotTag => 'bot';
+  String get navA11yBotTag => '봇';
 
   @override
-  String get navA11yKindUser => 'user';
+  String get navA11yKindUser => '사용자';
 
   @override
-  String get navA11yKindGroupDm => 'group message';
+  String get navA11yKindGroupDm => '그룹 메시지';
 
   @override
-  String get navA11yKindCommunity => 'community';
+  String get navA11yKindCommunity => '커뮤니티';
 
   @override
-  String get navA11yKindAccount => 'account';
+  String get navA11yKindAccount => '계정';
 
   @override
   String navA11yQuickSwitcherResultCount(int count) {
@@ -20838,38 +20727,38 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$countString results',
-      one: '1 result',
+      other: '결과 $countString개',
+      one: '결과 1개',
     );
     return '$_temp0';
   }
 
   @override
-  String get settingsA11yLocked => 'Locked';
+  String get settingsA11yLocked => '잠김';
 
   @override
-  String get settingsA11yShowPresets => 'Show presets';
+  String get settingsA11yShowPresets => '프리셋 표시';
 
   @override
-  String get settingsA11yLevelSilent => 'Silent';
+  String get settingsA11yLevelSilent => '무음';
 
   @override
-  String get settingsA11yLevelLow => 'Low';
+  String get settingsA11yLevelLow => '낮음';
 
   @override
-  String get settingsA11yLevelMedium => 'Medium';
+  String get settingsA11yLevelMedium => '보통';
 
   @override
-  String get settingsA11yLevelHigh => 'High';
+  String get settingsA11yLevelHigh => '높음';
 
   @override
-  String get voiceA11yConnectionGood => 'good';
+  String get voiceA11yConnectionGood => '양호';
 
   @override
-  String get voiceA11yConnectionFair => 'fair';
+  String get voiceA11yConnectionFair => '보통';
 
   @override
-  String get voiceA11yConnectionPoor => 'poor';
+  String get voiceA11yConnectionPoor => '불안정';
 
   @override
   String voiceA11yConnectionQuality(String quality, int latency) {
@@ -20877,7 +20766,7 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String latencyString = latencyNumberFormat.format(latency);
 
-    return 'Connection: $quality, $latencyString ms';
+    return '연결 상태: $quality, ${latencyString}ms';
   }
 
   @override
@@ -20890,62 +20779,59 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
-    return 'Page $pageString of $countString';
+    return '총 $countString페이지 중 $pageString페이지';
   }
 
   @override
-  String get voiceA11yStageMediaBlocked =>
-      'Not available on this stage right now';
+  String get voiceA11yStageMediaBlocked => '지금 이 스테이지에서는 사용할 수 없습니다';
 
   @override
-  String get voiceControlVideoNoPermission =>
-      'You can\'t turn on your camera in this channel';
+  String get voiceControlVideoNoPermission => '이 채널에서는 카메라를 켤 수 없습니다';
 
   @override
-  String get voiceControlScreenShareNoPermission =>
-      'You can\'t share your screen in this channel';
+  String get voiceControlScreenShareNoPermission => '이 채널에서는 화면을 공유할 수 없습니다';
 
   @override
   String settingsA11yKeybindRecordFor(String action) {
-    return 'Record keybind for $action';
+    return '$action 단축키 녹화';
   }
 
   @override
   String settingsA11yKeybindClearFor(String action) {
-    return 'Clear keybind for $action';
+    return '$action 단축키 지우기';
   }
 
   @override
-  String get settingsA11yKeybindEnabled => 'Keybind enabled';
+  String get settingsA11yKeybindEnabled => '단축키 활성화됨';
 
   @override
   String settingsA11yKeybindEnabledFor(String action) {
-    return '$action keybind enabled';
+    return '$action 단축키 활성화됨';
   }
 
   @override
-  String get settingsA11yExpressionName => 'Name';
+  String get settingsA11yExpressionName => '이름';
 
   @override
   String settingsA11yRename(String name) {
-    return 'Rename $name';
+    return '$name 이름 변경';
   }
 
   @override
-  String get voiceA11yPipMoveTopLeft => 'Move to top left';
+  String get voiceA11yPipMoveTopLeft => '왼쪽 상단으로 이동';
 
   @override
-  String get voiceA11yPipMoveTopRight => 'Move to top right';
+  String get voiceA11yPipMoveTopRight => '오른쪽 상단으로 이동';
 
   @override
-  String get voiceA11yPipMoveBottomLeft => 'Move to bottom left';
+  String get voiceA11yPipMoveBottomLeft => '왼쪽 하단으로 이동';
 
   @override
-  String get voiceA11yPipMoveBottomRight => 'Move to bottom right';
+  String get voiceA11yPipMoveBottomRight => '오른쪽 하단으로 이동';
 
   @override
   String voiceA11yScreenOf(String name) {
-    return '$name\'s screen';
+    return '$name님의 화면';
   }
 
   @override
@@ -20959,130 +20845,130 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
 
   @override
   String settingsA11ySoundVolume(String sound) {
-    return '$sound volume';
+    return '$sound 음량';
   }
 
   @override
-  String get voiceA11yYou => 'you';
+  String get voiceA11yYou => '나';
 
   @override
-  String get voiceA11yCameraOn => 'camera on';
+  String get voiceA11yCameraOn => '카메라 켜짐';
 
   @override
-  String get voiceA11ySharingScreen => 'sharing screen';
+  String get voiceA11ySharingScreen => '화면 공유 중';
 
   @override
-  String get voiceA11yFocused => 'focused';
+  String get voiceA11yFocused => '집중 보기 중';
 
   @override
-  String get voiceA11yMuteStream => 'Mute stream';
+  String get voiceA11yMuteStream => '스트림 음소거';
 
   @override
   String voiceA11yMuteStreamOf(String name) {
-    return 'Mute $name\'s stream';
+    return '$name님의 스트림 음소거';
   }
 
   @override
-  String get settingsWallpaperPresetSlate => 'Slate';
+  String get settingsWallpaperPresetSlate => '슬레이트';
 
   @override
-  String get settingsWallpaperPresetNavy => 'Navy';
+  String get settingsWallpaperPresetNavy => '네이비';
 
   @override
-  String get settingsWallpaperPresetForest => 'Forest';
+  String get settingsWallpaperPresetForest => '포레스트';
 
   @override
-  String get settingsWallpaperPresetBurgundy => 'Burgundy';
+  String get settingsWallpaperPresetBurgundy => '버건디';
 
   @override
-  String get settingsWallpaperPresetPlum => 'Plum';
+  String get settingsWallpaperPresetPlum => '플럼';
 
   @override
-  String get settingsWallpaperPresetTeal => 'Teal';
+  String get settingsWallpaperPresetTeal => '틸';
 
   @override
-  String get settingsWallpaperPresetCharcoal => 'Charcoal';
+  String get settingsWallpaperPresetCharcoal => '차콜';
 
   @override
-  String get settingsWallpaperPresetIndigo => 'Indigo';
+  String get settingsWallpaperPresetIndigo => '인디고';
 
   @override
-  String get settingsWallpaperPresetDusk => 'Dusk';
+  String get settingsWallpaperPresetDusk => '더스크';
 
   @override
-  String get settingsWallpaperPresetOcean => 'Ocean';
+  String get settingsWallpaperPresetOcean => '오션';
 
   @override
-  String get settingsWallpaperPresetEmber => 'Ember';
+  String get settingsWallpaperPresetEmber => '엠버';
 
   @override
-  String get settingsWallpaperPresetAurora => 'Aurora';
+  String get settingsWallpaperPresetAurora => '오로라';
 
   @override
-  String get settingsWallpaperPresetMidnight => 'Midnight';
+  String get settingsWallpaperPresetMidnight => '미드나이트';
 
   @override
-  String get settingsWallpaperPresetGrape => 'Grape';
+  String get settingsWallpaperPresetGrape => '그레이프';
 
   @override
-  String get navA11yMoveUp => 'Move up';
+  String get navA11yMoveUp => '위로 이동';
 
   @override
-  String get navA11yMoveDown => 'Move down';
+  String get navA11yMoveDown => '아래로 이동';
 
   @override
-  String get navA11yAddToFolder => 'Add to folder…';
+  String get navA11yAddToFolder => '폴더에 추가…';
 
   @override
-  String get navA11yChooseFolder => 'Choose a folder';
+  String get navA11yChooseFolder => '폴더 선택';
 
   @override
-  String get navA11yRemoveFromFolder => 'Remove from folder';
+  String get navA11yRemoveFromFolder => '폴더에서 제거';
 
   @override
-  String get navA11yFolder => 'folder';
+  String get navA11yFolder => '폴더';
 
   @override
-  String get navA11yFolderContainsCurrent => 'contains the current community';
+  String get navA11yFolderContainsCurrent => '현재 커뮤니티 포함됨';
 
   @override
-  String get navA11yInvitesPaused => 'invites paused';
+  String get navA11yInvitesPaused => '초대 일시 중지됨';
 
   @override
-  String get navA11yGuildVoiceActive => 'people in voice';
+  String get navA11yGuildVoiceActive => '음성 채널에 멤버 있음';
 
   @override
-  String get navA11yGuildStreaming => 'someone is streaming';
+  String get navA11yGuildStreaming => '화면 공유 중';
 
   @override
-  String get navA11yGuildVideoActive => 'video on';
+  String get navA11yGuildVideoActive => '비디오 켜짐';
 
   @override
-  String get navA11yGuildStageLive => 'stage live';
+  String get navA11yGuildStageLive => '스테이지 라이브 진행 중';
 
   @override
-  String get navA11yUnreadMentions => 'mentions';
+  String get navA11yUnreadMentions => '멘션';
 
   @override
-  String get navA11yJumpToUnreadAbove => 'Jumps to the unread item above';
+  String get navA11yJumpToUnreadAbove => '위의 읽지 않은 항목으로 이동';
 
   @override
-  String get navA11yJumpToUnreadBelow => 'Jumps to the unread item below';
+  String get navA11yJumpToUnreadBelow => '아래의 읽지 않은 항목으로 이동';
 
   @override
-  String get navA11yShowChat => 'Show chat';
+  String get navA11yShowChat => '채팅 표시';
 
   @override
-  String get navA11yWindowMinimize => 'Minimize';
+  String get navA11yWindowMinimize => '최소화';
 
   @override
-  String get navA11yWindowMaximize => 'Maximize';
+  String get navA11yWindowMaximize => '최대화';
 
   @override
-  String get navA11yWindowRestore => 'Restore';
+  String get navA11yWindowRestore => '이전 크기로 복원';
 
   @override
-  String get navA11yFilterActive => 'filtered';
+  String get navA11yFilterActive => '필터 적용됨';
 
   @override
   String navA11yPage(int page) {
@@ -21091,26 +20977,26 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     );
     final String pageString = pageNumberFormat.format(page);
 
-    return 'Page $pageString';
+    return '$pageString페이지';
   }
 
   @override
-  String get navA11yMorePages => 'More pages';
+  String get navA11yMorePages => '페이지 더 보기';
 
   @override
-  String get navA11yViewFullProfile => 'Opens full profile';
+  String get navA11yViewFullProfile => '전체 프로필을 엽니다';
 
   @override
-  String get navA11yProfileBanner => 'Profile banner';
+  String get navA11yProfileBanner => '프로필 배너';
 
   @override
-  String get navA11ySignInPage => 'Sign-in page';
+  String get navA11ySignInPage => '로그인 페이지';
 
   @override
-  String get navA11yAllPermissions => 'All permissions';
+  String get navA11yAllPermissions => '모든 권한';
 
   @override
-  String get uiA11yEightCharacterCodeHint => '8-character code';
+  String get uiA11yEightCharacterCodeHint => '8자리 코드';
 
   @override
   String mediaA11yHours(int count) {
@@ -21121,8 +21007,8 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$countString hours',
-      one: '1 hour',
+      other: '$countString시간',
+      one: '1시간',
     );
     return '$_temp0';
   }
@@ -21136,8 +21022,8 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$countString minutes',
-      one: '1 minute',
+      other: '$countString분',
+      one: '1분',
     );
     return '$_temp0';
   }
@@ -21151,23 +21037,23 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$countString seconds',
-      one: '1 second',
+      other: '$countString초',
+      one: '1초',
     );
     return '$_temp0';
   }
 
   @override
   String mediaA11yPositionOfDuration(String position, String duration) {
-    return '$position of $duration';
+    return '$duration 중 $position';
   }
 
   @override
-  String get mediaA11ySeekBar => 'Playback position';
+  String get mediaA11ySeekBar => '재생 위치';
 
   @override
   String mediaA11yPlayVideoNamed(String name) {
-    return 'Play video: $name';
+    return '동영상 재생: $name';
   }
 
   @override
@@ -21179,7 +21065,7 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String totalString = totalNumberFormat.format(total);
 
-    return '$name, image $positionString of $totalString';
+    return '$name, 총 $totalString개 중 $positionString번째 이미지';
   }
 
   @override
@@ -21191,7 +21077,7 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String totalString = totalNumberFormat.format(total);
 
-    return '$name, video $positionString of $totalString';
+    return '$name, 총 $totalString개 중 $positionString번째 동영상';
   }
 
   @override
@@ -21203,39 +21089,39 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$countString reactions',
-      one: '1 reaction',
+      other: '반응 $countString개',
+      one: '반응 1개',
     );
     return '$emoji, $_temp0';
   }
 
   @override
-  String get chatA11yShowWhoReacted => 'Show who reacted';
+  String get chatA11yShowWhoReacted => '반응한 사용자 보기';
 
   @override
-  String get chatA11ySpoilerRevealed => 'Spoiler revealed';
+  String get chatA11ySpoilerRevealed => '스포일러 표시됨';
 
   @override
-  String get chatA11ySpoilerHidden => 'Spoiler, hidden';
+  String get chatA11ySpoilerHidden => '스포일러, 숨겨짐';
 
   @override
-  String get mediaA11yEmbedImage => 'Image';
+  String get mediaA11yEmbedImage => '이미지';
 
   @override
   String mediaA11yEmbedImageNamed(String title) {
-    return 'Image: $title';
+    return '이미지: $title';
   }
 
   @override
-  String get uiA11yShowDetails => 'Show details';
+  String get uiA11yShowDetails => '세부 정보 표시';
 
   @override
   String uiA11yEmojiNamed(String name) {
-    return '$name emoji';
+    return '$name 이모티콘';
   }
 
   @override
-  String get uiA11yRecoveryKeyHint => '32 characters in 8 groups of 4';
+  String get uiA11yRecoveryKeyHint => '4자씩 8개 그룹으로 구성된 32자리 키';
 
   @override
   String forumA11yReactionCount(int count) {
@@ -21246,23 +21132,23 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$countString reactions',
-      one: '1 reaction',
+      other: '반응 $countString개',
+      one: '반응 1개',
     );
     return '$_temp0';
   }
 
   @override
-  String get forumA11yYouReacted => 'You reacted';
+  String get forumA11yYouReacted => '내가 반응함';
 
   @override
-  String get forumA11yRemoveReaction => 'Remove the default reaction';
+  String get forumA11yRemoveReaction => '기본 반응 제거';
 
   @override
-  String get uiColorHexHelper => 'Type a hex color or use the picker.';
+  String get uiColorHexHelper => '16진수 색상 코드를 입력하거나 선택기를 사용하세요.';
 
   @override
-  String get uiColorInvalid => 'Invalid color. Try a hex value like #FF5733.';
+  String get uiColorInvalid => '잘못된 색상입니다. #FF5733 같은 16진수 값을 입력해 보세요.';
 
   @override
   String voiceA11yStreamVolumeMuted(int value) {
@@ -21270,11 +21156,11 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String valueString = valueNumberFormat.format(value);
 
-    return 'Muted, $valueString%';
+    return '음소거됨, $valueString%';
   }
 
   @override
-  String get voiceA11yPages => 'Pages';
+  String get voiceA11yPages => '페이지';
 
   @override
   String voiceA11yPipWidth(int width) {
@@ -21282,140 +21168,137 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String widthString = widthNumberFormat.format(width);
 
-    return '$widthString pixels wide';
+    return '너비 $widthString픽셀';
   }
 
   @override
-  String get navA11yConnectionVerified => 'verified';
+  String get navA11yConnectionVerified => '인증됨';
 
   @override
-  String get navA11yConnectionUnverified => 'unverified';
+  String get navA11yConnectionUnverified => '미인증';
 
   @override
-  String get stageDeclineInviteToSpeak => 'Decline invite to speak';
+  String get stageDeclineInviteToSpeak => '발언 초대 거절';
 
   @override
   String stageJoinChannelLabel(String channel) {
-    return 'Join $channel';
+    return '$channel 참여';
   }
 
   @override
-  String get stageStartTitle => 'Ready to go live?';
+  String get stageStartTitle => '스테이지를 시작할까요?';
 
   @override
-  String get stageStartSubtitle =>
-      'People see the topic in the channel list and on the stage.';
+  String get stageStartSubtitle => '채널 목록과 스테이지 화면에 주제가 표시됩니다.';
 
   @override
   String stageInvitedDialogBody(String channel) {
-    return 'Everyone in $channel will be able to hear you.';
+    return '$channel의 모든 사람이 회원님의 목소리를 들을 수 있습니다.';
   }
 
   @override
-  String get stageMusicTurnOff => 'Turn off music';
+  String get stageMusicTurnOff => '음악 끄기';
 
   @override
-  String get stageMusicTurnOn => 'Turn on music';
+  String get stageMusicTurnOn => '음악 켜기';
 
   @override
-  String get stageMusicLive => 'Music is off while the stage is live';
+  String get stageMusicLive => '스테이지가 진행 중일 때는 음악이 꺼집니다';
 
   @override
-  String get stageMusicDeafened => 'Music is off while you are deafened';
+  String get stageMusicDeafened => '헤드셋이 음소거된 동안에는 음악이 꺼집니다';
 
   @override
-  String get stageMusicMicOn => 'Music is off while your mic is on';
+  String get stageMusicMicOn => '마이크가 켜져 있는 동안에는 음악이 꺼집니다';
 
   @override
-  String get stageMusicStreamer => 'Music is off in streamer mode';
+  String get stageMusicStreamer => '스트리머 모드에서는 음악이 꺼집니다';
 
   @override
-  String get stageMusicMenu => 'Background music';
+  String get stageMusicMenu => '배경 음악';
 
   @override
-  String get stageShowMyOwnCamera => 'Show my own camera';
+  String get stageShowMyOwnCamera => '내 카메라 표시';
 
   @override
-  String get stageNobodyOnStageLine => 'Nobody is on stage';
+  String get stageNobodyOnStageLine => '스테이지에 발언자가 없습니다';
 
   @override
   String stageTwoSpeakers(String first, String second) {
-    return '$first and $second';
+    return '$first님과 $second님';
   }
 
   @override
-  String get stageLiveCardOpenStage => 'Open stage';
+  String get stageLiveCardOpenStage => '스테이지 열기';
 
   @override
-  String get stageLiveCardViewing => 'Viewing this stage';
+  String get stageLiveCardViewing => '이 스테이지 보는 중';
 
   @override
-  String get stageLiveCardListening => 'You are listening';
+  String get stageLiveCardListening => '청취 중';
 
   @override
-  String get stageLiveCardOnStage => 'You are on stage';
+  String get stageLiveCardOnStage => '스테이지 발언 중';
 
   @override
-  String get stageLiveCardShowAgain => 'Show again';
+  String get stageLiveCardShowAgain => '다시 표시';
 
   @override
   String stageLiveCardEndedAt(String time) {
-    return 'Ended at $time';
+    return '$time에 종료됨';
   }
 
   @override
-  String get stageLiveCardHidden => 'Hidden from the list';
+  String get stageLiveCardHidden => '목록에서 숨겨짐';
 
   @override
-  String get stageLiveCardNoTopic => 'No topic yet';
+  String get stageLiveCardNoTopic => '아직 주제 없음';
 
   @override
-  String get stageLiveCardJoining => 'Joining…';
+  String get stageLiveCardJoining => '참여 중…';
 
   @override
-  String get stageWelcomeTitle => 'You joined as a listener';
+  String get stageWelcomeTitle => '청취자로 참여했습니다';
 
   @override
   String get stageWelcomeBody =>
-      'You are here to listen for now. Raise your hand if you want to say something, and a moderator can bring you up.';
+      '지금은 청취 상태로 참여해 있습니다. 발언하고 싶으면 손을 들어 주세요. 관리자가 스테이지로 초대할 수 있습니다.';
 
   @override
-  String get stageWelcomeConfirm => 'Start listening';
+  String get stageWelcomeConfirm => '청취 시작';
 
   @override
-  String get stageInStageStatus => 'In stage';
+  String get stageInStageStatus => '스테이지 참여 중';
 
   @override
-  String get stagePanelVideo => 'Video';
+  String get stagePanelVideo => '비디오';
 
   @override
-  String get stagePanelScreen => 'Screen';
+  String get stagePanelScreen => '화면';
 
   @override
-  String get stageCameraSpeakersOnly =>
-      'Only people on stage can turn on the camera';
+  String get stageCameraSpeakersOnly => '스테이지 발언자만 카메라를 켤 수 있습니다';
 
   @override
-  String get stageScreenSpeakersOnly =>
-      'Only people on stage can share their screen';
+  String get stageScreenSpeakersOnly => '스테이지 발언자만 화면을 공유할 수 있습니다';
 
   @override
-  String get stageWaitingTitle => 'Waiting for the stage to start';
+  String get stageWaitingTitle => '스테이지 시작 대기 중';
 
   @override
-  String get stageWaitingModerator => 'Go live when you are ready.';
+  String get stageWaitingModerator => '준비가 되면 라이브를 시작하세요.';
 
   @override
-  String get stageWaitingListener => 'A moderator will start it soon.';
+  String get stageWaitingListener => '관리자가 곧 스테이지를 시작합니다.';
 
   @override
   String stageWaitingOne(String name) {
-    return '$name is waiting';
+    return '$name님이 대기 중';
   }
 
   @override
   String stageWaitingTwo(String first, String second) {
-    return '$first and $second are waiting';
+    return '$first님과 $second님이 대기 중';
   }
 
   @override
@@ -21427,42 +21310,42 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$countString others',
-      one: '$countString other',
+      other: '$countString명',
+      one: '$countString명',
     );
-    return '$name and $_temp0 are waiting';
+    return '$name님 외 $_temp0이 대기 중';
   }
 
   @override
-  String get settingsAlwaysShowCallControlsLabel => 'Always show call controls';
+  String get settingsAlwaysShowCallControlsLabel => '통화 컨트롤 항상 표시';
 
   @override
   String get settingsAlwaysShowCallControlsDescription =>
-      'Keep the call controls and tile buttons on screen during calls instead of hiding them when idle.';
+      '통화 중 유휴 상태가 되어도 통화 컨트롤과 타일 버튼을 숨기지 않고 화면에 계속 표시합니다.';
 
   @override
-  String get navA11yTyping => 'typing';
+  String get navA11yTyping => '입력 중';
 
   @override
-  String get composerPlusCreatePoll => 'Create poll';
+  String get composerPlusCreatePoll => '투표 만들기';
 
   @override
-  String get pollCreateTitle => 'Create a poll';
+  String get pollCreateTitle => '투표 만들기';
 
   @override
-  String get pollCreatePost => 'Post';
+  String get pollCreatePost => '게시';
 
   @override
-  String get pollCreateQuestionLabel => 'Question';
+  String get pollCreateQuestionLabel => '질문';
 
   @override
-  String get pollCreateQuestionHint => 'What do you want to ask?';
+  String get pollCreateQuestionHint => '무엇을 물어보고 싶나요?';
 
   @override
-  String get pollCreateQuestionRequired => 'Enter a question.';
+  String get pollCreateQuestionRequired => '질문을 입력하세요.';
 
   @override
-  String get pollCreateAnswersLabel => 'Answers';
+  String get pollCreateAnswersLabel => '선택지';
 
   @override
   String pollCreateAnswerHint(int number) {
@@ -21470,14 +21353,14 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String numberString = numberNumberFormat.format(number);
 
-    return 'Answer $numberString';
+    return '선택지 $numberString';
   }
 
   @override
-  String get pollCreateAnswerRequired => 'Add at least one answer.';
+  String get pollCreateAnswerRequired => '선택지를 하나 이상 추가하세요.';
 
   @override
-  String get pollCreateAddAnswer => 'Add answer';
+  String get pollCreateAddAnswer => '선택지 추가';
 
   @override
   String pollCreateRemoveAnswer(int number) {
@@ -21485,82 +21368,76 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String numberString = numberNumberFormat.format(number);
 
-    return 'Remove answer $numberString';
+    return '선택지 $numberString 삭제';
   }
 
   @override
-  String get pollCreateAddEmoji => 'Add emoji';
+  String get pollCreateAddEmoji => '이모티콘 추가';
 
   @override
-  String get pollCreateAddEmojiToQuestion => 'Add emoji to question';
+  String get pollCreateAddEmojiToQuestion => '질문에 이모티콘 추가';
 
   @override
-  String get pollCreateChangeEmoji => 'Change emoji';
+  String get pollCreateChangeEmoji => '이모티콘 변경';
 
   @override
-  String get pollCreateRemoveEmoji => 'Remove emoji';
+  String get pollCreateRemoveEmoji => '이모티콘 제거';
 
   @override
-  String get pollCreateDurationLabel => 'Duration';
+  String get pollCreateDurationLabel => '기간';
 
   @override
-  String get pollCreateAllowMultiple => 'Allow multiple answers';
+  String get pollCreateAllowMultiple => '복수 선택 허용';
 
   @override
-  String get pollCreateVotesLabel => 'Votes';
+  String get pollCreateVotesLabel => '투표 공개 여부';
 
   @override
-  String get pollCreateVotesPublic => 'Public';
+  String get pollCreateVotesPublic => '공개';
 
   @override
-  String get pollCreateVotesAnonymous => 'Anonymous';
+  String get pollCreateVotesAnonymous => '익명';
 
   @override
-  String get pollCreateMoreOptions => 'More options';
+  String get pollCreateMoreOptions => '옵션 더 보기';
 
   @override
-  String get pollCreateShowResultsLabel => 'Show results';
+  String get pollCreateShowResultsLabel => '결과 표시 시점';
 
   @override
-  String get pollCreateResultsAlways => 'Always';
+  String get pollCreateResultsAlways => '항상';
 
   @override
-  String get pollCreateResultsAlwaysHint =>
-      'Everyone can see the counts while the poll is open.';
+  String get pollCreateResultsAlwaysHint => '투표가 진행되는 동안 누구나 득표수를 볼 수 있습니다.';
 
   @override
-  String get pollCreateResultsAfterVoting => 'After voting';
+  String get pollCreateResultsAfterVoting => '투표 후';
 
   @override
-  String get pollCreateResultsAfterVotingHint =>
-      'People see the counts once they vote.';
+  String get pollCreateResultsAfterVotingHint => '투표를 완료하면 득표수를 볼 수 있습니다.';
 
   @override
-  String get pollCreateResultsAfterEnd => 'When the poll ends';
+  String get pollCreateResultsAfterEnd => '투표 종료 후';
 
   @override
-  String get pollCreateResultsAfterEndHint =>
-      'Counts stay hidden until the poll ends.';
+  String get pollCreateResultsAfterEndHint => '투표가 끝날 때까지 득표수가 숨겨집니다.';
 
   @override
-  String get pollCreateResultsSummaryAlways => 'Results always shown';
+  String get pollCreateResultsSummaryAlways => '결과 항상 표시';
 
   @override
-  String get pollCreateResultsSummaryAfterVoting =>
-      'Results shown after voting';
+  String get pollCreateResultsSummaryAfterVoting => '투표 후 결과 표시';
 
   @override
-  String get pollCreateResultsSummaryAfterEnd =>
-      'Results shown when the poll ends';
+  String get pollCreateResultsSummaryAfterEnd => '투표 종료 후 결과 표시';
 
   @override
   String pollCreateSummaryWithMultiple(String results) {
-    return '$results, multiple answers allowed';
+    return '$results, 복수 선택 허용';
   }
 
   @override
-  String get pollCreateSettingsFixed =>
-      'You can\'t change these after posting.';
+  String get pollCreateSettingsFixed => '게시한 후에는 이 설정을 변경할 수 없습니다.';
 
   @override
   String pollDurationHours(int count) {
@@ -21571,8 +21448,8 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$countString hours',
-      one: '$countString hour',
+      other: '$countString시간',
+      one: '$countString시간',
     );
     return '$_temp0';
   }
@@ -21586,8 +21463,8 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$countString days',
-      one: '$countString day',
+      other: '$countString일',
+      one: '$countString일',
     );
     return '$_temp0';
   }
@@ -21601,72 +21478,72 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$countString weeks',
-      one: '$countString week',
+      other: '$countString주',
+      one: '$countString주',
     );
     return '$_temp0';
   }
 
   @override
-  String get pollSelectOneAnswer => 'Select one answer';
+  String get pollSelectOneAnswer => '선택지 1개를 고르세요';
 
   @override
-  String get pollSelectMultipleAnswers => 'Select one or more answers';
+  String get pollSelectMultipleAnswers => '선택지를 1개 이상 고르세요';
 
   @override
   String get pollPrivacyPublic =>
-      'Public poll. Everyone in this channel can see how you vote.';
+      '공개 투표입니다. 이 채널의 모든 사람이 회원님의 투표 내역을 볼 수 있습니다.';
 
   @override
   String get pollPrivacyModerators =>
-      'Anonymous poll. Moderators can see how you vote, other members can\'t.';
+      '익명 투표입니다. 관리자는 회원님의 투표 내역을 볼 수 있지만 다른 멤버는 볼 수 없습니다.';
 
   @override
   String get pollPrivacyAnonymous =>
-      'Anonymous poll. Other members and moderators can\'t see how you vote.';
+      '익명 투표입니다. 다른 멤버와 관리자 모두 회원님의 투표 내역을 볼 수 없습니다.';
 
   @override
   String get pollPrivacyAnonymousGroup =>
-      'Anonymous poll. Other people in this group can\'t see how you vote.';
+      '익명 투표입니다. 이 그룹의 다른 사람들은 회원님의 투표 내역을 볼 수 없습니다.';
 
   @override
   String get pollPrivacySmallGroup =>
-      'In a small group, the count changing can give your vote away.';
+      '소규모 그룹에서는 득표수 변화만으로 누구에게 투표했는지 드러날 수 있습니다.';
 
   @override
-  String get pollResultsAfterVoting => 'Results show after you vote.';
+  String get pollResultsAfterVoting => '투표한 후에 결과가 표시됩니다.';
 
   @override
-  String get pollResultsAfterEnd => 'Results show when the poll ends.';
+  String get pollResultsAfterEnd => '투표가 종료된 후에 결과가 표시됩니다.';
 
   @override
-  String get pollClosed => 'Poll closed';
+  String get pollClosed => '투표 종료됨';
 
   @override
-  String get pollVote => 'Vote';
+  String get pollVote => '투표하기';
 
   @override
-  String get pollRemoveVote => 'Remove vote';
+  String get pollRemoveVote => '투표 취소';
 
   @override
-  String get pollShowResults => 'Show results';
+  String get pollShowResults => '결과 보기';
 
   @override
-  String get pollGoBack => 'Go back';
+  String get pollGoBack => '돌아가기';
 
   @override
   String pollShowVoters(String answer) {
-    return 'Show voters for $answer';
+    return '$answer 투표자 보기';
   }
 
   @override
-  String get pollYourVote => 'Your vote';
+  String get pollYourVote => '내 투표';
 
   @override
-  String get pollWinningAnswer => 'Winning answer';
+  String get pollWinningAnswer => '최다 득표';
 
   @override
-  String get pollTiedForMostVotes => 'Tied for most votes';
+  String get pollTiedForMostVotes => '공동 최다 득표';
 
   @override
   String pollVoteCount(int count) {
@@ -21677,14 +21554,14 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$countString votes',
-      one: '$countString vote',
+      other: '$countString표',
+      one: '$countString표',
     );
     return '$_temp0';
   }
 
   @override
-  String get pollNoVotesYet => 'No votes yet';
+  String get pollNoVotesYet => '아직 투표 없음';
 
   @override
   String pollAnswerVotes(String answer, String votes) {
@@ -21692,7 +21569,7 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
   }
 
   @override
-  String get pollLessThanAMinuteLeft => 'Less than a minute left';
+  String get pollLessThanAMinuteLeft => '1분 미만 남음';
 
   @override
   String pollMinutesLeft(int count) {
@@ -21703,8 +21580,8 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$countString minutes left',
-      one: '$countString minute left',
+      other: '$countString분 남음',
+      one: '$countString분 남음',
     );
     return '$_temp0';
   }
@@ -21718,8 +21595,8 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$countString hours left',
-      one: '$countString hour left',
+      other: '$countString시간 남음',
+      one: '$countString시간 남음',
     );
     return '$_temp0';
   }
@@ -21733,457 +21610,439 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$countString days left',
-      one: '$countString day left',
+      other: '$countString일 남음',
+      one: '$countString일 남음',
     );
     return '$_temp0';
   }
 
   @override
-  String get pollEnd => 'End poll now';
+  String get pollEnd => '지금 투표 종료';
 
   @override
-  String get pollEndTitle => 'End poll now?';
+  String get pollEndTitle => '지금 투표를 종료하시겠습니까?';
 
   @override
-  String get pollEndBody =>
-      'Voting stops right away and everyone sees the final results.';
+  String get pollEndBody => '투표가 즉시 중단되며 모든 사람에게 최종 결과가 표시됩니다.';
 
   @override
-  String get pollEndConfirm => 'End poll';
+  String get pollEndConfirm => '투표 종료';
 
   @override
-  String get pollEndFailed => 'The poll couldn\'t be ended. Try again.';
+  String get pollEndFailed => '투표를 종료하지 못했습니다. 다시 시도해 주세요.';
 
   @override
-  String get pollVoteTimedOut =>
-      'You can\'t vote in polls while you\'re timed out.';
+  String get pollVoteTimedOut => '타임아웃 상태에서는 투표할 수 없습니다.';
 
   @override
-  String get pollVoteEnded => 'This poll has ended.';
+  String get pollVoteEnded => '이미 종료된 투표입니다.';
 
   @override
-  String get pollVoteUnknownAnswer => 'That answer isn\'t part of this poll.';
+  String get pollVoteUnknownAnswer => '이 투표에 없는 선택지입니다.';
 
   @override
-  String get pollVoteSingleAnswer => 'This poll only allows one answer.';
+  String get pollVoteSingleAnswer => '이 투표에서는 하나만 선택할 수 있습니다.';
 
   @override
-  String get pollVoteLimitReached =>
-      'That answer already has the most votes it can get.';
+  String get pollVoteLimitReached => '해당 선택지는 이미 최대 득표수에 도달했습니다.';
 
   @override
-  String get pollVoteFailed => 'Your vote didn\'t go through. Try again.';
+  String get pollVoteFailed => '투표를 처리하지 못했습니다. 다시 시도해 주세요.';
 
   @override
-  String get pollVoteAddEmail => 'Add an email to vote in polls.';
+  String get pollVoteAddEmail => '투표에 참여하려면 이메일을 추가하세요.';
 
   @override
-  String get pollVoteConfirmEmail => 'Confirm your email to vote in polls.';
+  String get pollVoteConfirmEmail => '투표에 참여하려면 이메일을 인증하세요.';
 
   @override
-  String get pollsUnavailable => 'Polls aren\'t available for your account.';
+  String get pollsUnavailable => '계정에서 투표 기능을 사용할 수 없습니다.';
 
   @override
-  String get pollResultTied => 'The results were tied';
+  String get pollResultTied => '동점으로 마감되었습니다';
 
   @override
-  String get pollResultTiedAnswers => 'Tied answers';
+  String get pollResultTiedAnswers => '동점 선택지';
 
   @override
   String pollResultTiedPercent(String percent) {
-    return '$percent each';
+    return '각 $percent';
   }
 
   @override
-  String get pollResultNoVotes => 'There were no votes';
+  String get pollResultNoVotes => '투표한 사람이 없습니다';
 
   @override
-  String get pollResultViewPoll => 'View poll';
+  String get pollResultViewPoll => '투표 보기';
 
   @override
   String systemPollClosed(String username, String question) {
-    return '$username\'s poll $question has closed.';
+    return '$username님의 $question 투표가 종료되었습니다.';
   }
 
   @override
   String notificationPollPreview(String question) {
-    return 'Poll: $question';
+    return '투표: $question';
   }
 
   @override
   String notificationPollClosedPreview(String question) {
-    return 'Poll closed: $question';
+    return '투표 종료됨: $question';
   }
 
   @override
-  String get permissionCreatePolls => 'Create polls';
+  String get permissionCreatePolls => '투표 만들기';
 
   @override
-  String get permissionCreatePollsDescription =>
-      'Post polls that members can vote on.';
+  String get permissionCreatePollsDescription => '멤버가 투표할 수 있는 투표를 게시합니다.';
 
   @override
-  String get permissionCreatePollsChannelDescription =>
-      'Post polls in this channel.';
+  String get permissionCreatePollsChannelDescription => '이 채널에 투표를 게시합니다.';
 
   @override
-  String get permissionSeeVotesOnAnonymousPolls =>
-      'See votes on anonymous polls';
+  String get permissionSeeVotesOnAnonymousPolls => '익명 투표 내역 보기';
 
   @override
   String get permissionSeeVotesOnAnonymousPollsDescription =>
-      'See who voted for each answer on anonymous polls, in channels where \"Moderators can see anonymous votes\" is on.';
+      '\"관리자가 익명 투표를 볼 수 있음\" 설정이 켜진 채널의 익명 투표에서 각 항목에 누가 투표했는지 볼 수 있습니다.';
 
   @override
   String get permissionSeeVotesOnAnonymousPollsChannelDescription =>
-      'See who voted for each answer on anonymous polls in this channel, if \"Moderators can see anonymous votes\" is on.';
+      '\"관리자가 익명 투표를 볼 수 있음\" 설정이 켜져 있는 경우 이 채널의 익명 투표에서 각 항목에 누가 투표했는지 볼 수 있습니다.';
 
   @override
-  String get selfAssignableRolesPageTitle => 'Roles';
+  String get selfAssignableRolesPageTitle => '역할';
 
   @override
-  String get selfAssignableRolesNotAvailableTitle =>
-      'There\'s nothing to pick here';
+  String get selfAssignableRolesNotAvailableTitle => '선택할 수 있는 역할이 없습니다';
 
   @override
   String get selfAssignableRolesNotAvailableBody =>
-      'This community doesn\'t have any roles you can pick.';
+      '이 커뮤니티에는 직접 선택할 수 있는 역할이 없습니다.';
 
   @override
-  String get selfAssignableRolesIntro =>
-      'Pick roles for yourself. You can change them at any time.';
+  String get selfAssignableRolesIntro => '원하는 역할을 직접 선택하세요. 언제든지 변경할 수 있습니다.';
 
   @override
   String get selfAssignableRolesEmptySectionHint =>
-      'Members can\'t see this section until it has a role.';
+      '역할이 추가되기 전까지는 멤버에게 이 섹션이 보이지 않습니다.';
 
   @override
-  String get selfAssignableRolesPickOne => 'Pick one';
+  String get selfAssignableRolesPickOne => '1개 선택';
 
   @override
   String selfAssignableRolesPickUpTo(int count) {
-    return 'Pick up to $count';
+    return '최대 $count개 선택';
   }
 
   @override
   String get selfAssignableRolesLockedSectionHint =>
-      'Only members with a required role can see this section.';
+      '필수 역할을 보유한 멤버만 이 섹션을 볼 수 있습니다.';
 
   @override
   String get selfAssignableRolesNoSectionsForEditors =>
-      'Add a section with some text and roles, and members can pick those roles here.';
+      '설명과 역할을 포함한 섹션을 추가하면 멤버들이 여기에서 해당 역할을 직접 선택할 수 있습니다.';
 
   @override
-  String get selfAssignableRolesNoRolesToPick =>
-      'There are no roles to pick right now.';
+  String get selfAssignableRolesNoRolesToPick => '지금 선택할 수 있는 역할이 없습니다.';
 
   @override
-  String get selfAssignableRolesAddSection => 'Add section';
+  String get selfAssignableRolesAddSection => '섹션 추가';
 
   @override
-  String get selfAssignableRolesEditSections => 'Edit sections';
+  String get selfAssignableRolesEditSections => '섹션 편집';
 
   @override
-  String get selfAssignableRolesCantPickYetTitle => 'You can\'t pick roles yet';
+  String get selfAssignableRolesCantPickYetTitle => '아직 역할을 선택할 수 없습니다';
 
   @override
   String get selfAssignableRolesAccountTooNew =>
-      'Your account is too new to pick roles in this community.';
+      '계정을 만든 지 얼마 되지 않아 이 커뮤니티에서 역할을 선택할 수 없습니다.';
 
   @override
   String get selfAssignableRolesNotMemberLongEnough =>
-      'You haven\'t been a member of this community long enough to pick roles.';
+      '이 커뮤니티에 참여한 지 얼마 되지 않아 역할을 선택할 수 없습니다.';
 
   @override
-  String get selfAssignableRolesTimedOut =>
-      'You can\'t pick roles while you\'re timed out.';
+  String get selfAssignableRolesTimedOut => '타임아웃 상태에서는 역할을 선택할 수 없습니다.';
 
   @override
   String get selfAssignableRolesFinishAccount =>
-      'Finish setting up your account to pick roles in this community.';
+      '이 커뮤니티에서 역할을 선택하려면 계정 설정을 완료하세요.';
 
   @override
   String get selfAssignableRolesRoleElevated =>
-      'Roles with moderation or admin permissions can\'t be self-assignable.';
+      '관리 권한이나 관리자 권한이 있는 역할은 셀프 부여 역할로 설정할 수 없습니다.';
 
   @override
   String get selfAssignableRolesRoleAboveModerators =>
-      'Self-assignable roles must be below every role with moderation permissions.';
+      '셀프 부여 역할은 관리 권한이 있는 모든 역할보다 아래에 있어야 합니다.';
 
   @override
   String selfAssignableRolesSectionNumber(int sectionNumber) {
-    return 'Section $sectionNumber';
+    return '섹션 $sectionNumber';
   }
 
   @override
   String selfAssignableRolesMoveSectionUp(int sectionNumber) {
-    return 'Move section $sectionNumber up';
+    return '섹션 $sectionNumber 위로 이동';
   }
 
   @override
   String selfAssignableRolesMoveSectionDown(int sectionNumber) {
-    return 'Move section $sectionNumber down';
+    return '섹션 $sectionNumber 아래로 이동';
   }
 
   @override
   String selfAssignableRolesDeleteSection(int sectionNumber) {
-    return 'Delete section $sectionNumber';
+    return '섹션 $sectionNumber 삭제';
   }
 
   @override
   String selfAssignableRolesAddRoleToSection(int sectionNumber) {
-    return 'Add role to section $sectionNumber';
+    return '섹션 $sectionNumber에 역할 추가';
   }
 
   @override
   String selfAssignableRolesAddRequiredRoleToSection(int sectionNumber) {
-    return 'Add role to the required roles of section $sectionNumber';
+    return '섹션 $sectionNumber의 필수 역할에 역할 추가';
   }
 
   @override
   String get selfAssignableRolesCantOpenSection =>
-      'Some roles in this section are above your highest role. You can\'t open it to more members.';
+      '이 섹션의 일부 역할이 회원님의 최고 역할보다 위에 있습니다. 더 많은 멤버에게 공개할 수 없습니다.';
 
   @override
   String get selfAssignableRolesSectionTextPlaceholder =>
-      'Tell members what these roles are for';
+      '이 역할들이 어떤 용도인지 멤버들에게 알려주세요';
 
   @override
   String selfAssignableRolesRemoveRoleFromSection(String roleName) {
-    return 'Remove $roleName from this section';
+    return '이 섹션에서 $roleName 제거';
   }
 
   @override
   String selfAssignableRolesMoveRole(String roleName) {
-    return 'Move $roleName';
+    return '$roleName 이동';
   }
 
   @override
   String selfAssignableRolesRoleDescriptionLabel(String roleName) {
-    return 'Description for $roleName';
+    return '$roleName 설명';
   }
 
   @override
-  String get selfAssignableRolesRoleDescriptionPlaceholder =>
-      'Description (optional)';
+  String get selfAssignableRolesRoleDescriptionPlaceholder => '설명 (선택 사항)';
 
   @override
-  String get selfAssignableRolesAddAtLeastOneRole => 'Add at least one role.';
+  String get selfAssignableRolesAddAtLeastOneRole => '역할을 하나 이상 추가하세요.';
 
   @override
-  String get selfAssignableRolesRoleLimitLabel => 'Members can pick';
+  String get selfAssignableRolesRoleLimitLabel => '멤버가 선택 가능한 수';
 
   @override
-  String get selfAssignableRolesRoleLimitAny => 'Any number of roles';
+  String get selfAssignableRolesRoleLimitAny => '제한 없음';
 
   @override
-  String get selfAssignableRolesRoleLimitOne => 'Only one role';
+  String get selfAssignableRolesRoleLimitOne => '역할 1개만';
 
   @override
   String selfAssignableRolesRoleLimitUpTo(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count roles',
-      one: '$count role',
+      other: '최대 $count개 역할',
+      one: '최대 $count개 역할',
     );
-    return 'Up to $_temp0';
+    return '$_temp0';
   }
 
   @override
-  String get selfAssignableRolesRequiredRolesLabel =>
-      'Only show to members with';
+  String get selfAssignableRolesRequiredRolesLabel => '다음 역할을 가진 멤버에게만 표시';
 
   @override
-  String get selfAssignableRolesEveryoneCanSee =>
-      'Everyone can see this section.';
+  String get selfAssignableRolesEveryoneCanSee => '모든 멤버가 이 섹션을 볼 수 있습니다.';
 
   @override
   String selfAssignableRolesStopRequiringRole(String roleName) {
-    return 'Stop requiring $roleName';
+    return '$roleName 필수 조건 제거';
   }
 
   @override
   String get selfAssignableRolesNoSectionsYet =>
-      'No sections yet. Add one to let members pick roles for themselves.';
+      '아직 섹션이 없습니다. 멤버가 직접 역할을 선택할 수 있도록 섹션을 추가해 보세요.';
 
   @override
-  String get selfAssignableRolesNoRolesToAdd => 'No roles to add';
+  String get selfAssignableRolesNoRolesToAdd => '추가할 역할이 없습니다';
 
   @override
-  String get selfAssignableRolesSwitchLabel => 'Self-assignable roles';
+  String get selfAssignableRolesSwitchLabel => '셀프 부여 역할';
 
   @override
   String get selfAssignableRolesSwitchDescription =>
-      'Members can pick roles for themselves on the Roles page.';
+      '멤버가 역할 페이지에서 직접 역할을 선택할 수 있습니다.';
 
   @override
   String get selfAssignableRolesRoleIsSelfAssignable =>
-      'Members can pick this role on the Roles page.';
+      '멤버가 역할 페이지에서 이 역할을 선택할 수 있습니다.';
 
   @override
   String get selfAssignableRolesRoleBlockedElevated =>
-      'This role is on the Roles page, but members can\'t pick it while it has moderation permissions.';
+      '이 역할은 역할 페이지에 등록되어 있지만 관리 권한이 있는 동안에는 멤버가 선택할 수 없습니다.';
 
   @override
   String get selfAssignableRolesRoleBlockedAboveModerators =>
-      'This role is on the Roles page, but members can\'t pick it until it\'s below every role with moderation permissions.';
+      '이 역할은 역할 페이지에 등록되어 있지만 관리 권한이 있는 모든 역할보다 아래로 이동하기 전까지는 멤버가 선택할 수 없습니다.';
 
   @override
-  String get selfAssignableRolesPageLinkHint => 'Opens the Roles page';
+  String get selfAssignableRolesPageLinkHint => '역할 페이지를 엽니다';
 
   @override
-  String get auditLogGuildSelfAssignableRolesTurnedOn =>
-      'Turned on self-assignable roles';
+  String get auditLogGuildSelfAssignableRolesTurnedOn => '셀프 부여 역할을 켰습니다';
 
   @override
-  String get auditLogGuildSelfAssignableRolesTurnedOff =>
-      'Turned off self-assignable roles';
+  String get auditLogGuildSelfAssignableRolesTurnedOff => '셀프 부여 역할을 껐습니다';
 
   @override
   String get auditLogGuildSelfAssignableRoleSectionsChanged =>
-      'Changed the self-assignable role sections';
+      '셀프 부여 역할 섹션을 변경했습니다';
 
   @override
-  String get selfAssignableRolesSectionDescriptionLabel => 'Description';
+  String get selfAssignableRolesSectionDescriptionLabel => '설명';
 
   @override
-  String get selfAssignableRolesAddRole => 'Add role';
+  String get selfAssignableRolesAddRole => '역할 추가';
 
   @override
-  String get selfAssignableRolesRolesLabel => 'Roles';
+  String get selfAssignableRolesRolesLabel => '역할';
 
   @override
   String auditLogSummaryMemberOwnRolesUpdate(String actor) {
-    return '$actor updated their roles.';
+    return '$actor님이 자신의 역할을 업데이트했습니다.';
   }
 
   @override
   String auditLogSummaryMemberSelfAssignedRolesUpdate(String actor) {
-    return '$actor updated their self-assigned roles.';
+    return '$actor님이 자신의 셀프 부여 역할을 업데이트했습니다.';
   }
 
   @override
   String selfAssignableRolesSectionOptions(int sectionNumber) {
-    return 'Options for section $sectionNumber';
+    return '섹션 $sectionNumber 옵션';
   }
 
   @override
-  String get selfAssignableRolesEditRoleHint => 'Edit description or remove';
+  String get selfAssignableRolesEditRoleHint => '설명 편집 또는 제거';
 
   @override
   String favoriteItemsAutoNameImageFrom(String name) {
-    return 'Image from $name';
+    return '$name님의 이미지';
   }
 
   @override
   String favoriteItemsAutoNameGifFrom(String name) {
-    return 'GIF from $name';
+    return '$name님의 GIF';
   }
 
   @override
   String favoriteItemsAutoNameVideoFrom(String name) {
-    return 'Video from $name';
+    return '$name님의 동영상';
   }
 
   @override
   String favoriteItemsAutoNameAudioFrom(String name) {
-    return 'Audio from $name';
+    return '$name님의 오디오';
   }
 
   @override
   String favoriteItemsAutoNameStickerFrom(String name) {
-    return 'Sticker from $name';
+    return '$name님의 스티커';
   }
 
   @override
   String favoriteItemsAutoNameLinkFrom(String name) {
-    return 'Link from $name';
+    return '$name님의 링크';
   }
 
   @override
-  String get favoriteItemsKindImage => 'Image';
+  String get favoriteItemsKindImage => '이미지';
 
   @override
   String get favoriteItemsKindGif => 'GIF';
 
   @override
-  String get favoriteItemsKindVideo => 'Video';
+  String get favoriteItemsKindVideo => '동영상';
 
   @override
-  String get favoriteItemsKindAudio => 'Audio';
+  String get favoriteItemsKindAudio => '오디오';
 
   @override
-  String get favoriteItemsKindSticker => 'Sticker';
+  String get favoriteItemsKindSticker => '스티커';
 
   @override
-  String get favoriteItemsKindLink => 'Link';
+  String get favoriteItemsKindLink => '링크';
 
   @override
-  String get favoriteItemsAddedToast => 'Added to Favorites';
+  String get favoriteItemsAddedToast => '즐겨찾기에 추가됨';
 
   @override
-  String get favoriteItemsOpenAction => 'Open';
+  String get favoriteItemsOpenAction => '열기';
 
   @override
-  String get favoriteItemsRemovedToast => 'Removed from Favorites';
+  String get favoriteItemsRemovedToast => '즐겨찾기에서 제거됨';
 
   @override
   String favoriteItemsRemovedManyToast(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Removed $count favorites',
-      one: 'Removed $count favorite',
+      other: '즐겨찾기 $count개 제거됨',
+      one: '즐겨찾기 $count개 제거됨',
     );
     return '$_temp0';
   }
 
   @override
-  String get favoriteItemsUndo => 'Undo';
+  String get favoriteItemsUndo => '실행 취소';
 
   @override
-  String get favoriteItemsCouldNotAdd =>
-      'Couldn\'t add that to Favorites. Try again.';
+  String get favoriteItemsCouldNotAdd => '즐겨찾기에 추가하지 못했습니다. 다시 시도해 주세요.';
 
   @override
-  String get favoriteItemsCouldNotRemove =>
-      'Couldn\'t remove that from Favorites. Try again.';
+  String get favoriteItemsCouldNotRemove => '즐겨찾기에서 제거하지 못했습니다. 다시 시도해 주세요.';
 
   @override
   String favoriteItemsCouldNotRemoveMany(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Couldn\'t remove $count favorites. Try again.',
-      one: 'Couldn\'t remove $count favorite. Try again.',
+      other: '즐겨찾기 $count개를 제거하지 못했습니다. 다시 시도해 주세요.',
+      one: '즐겨찾기 $count개를 제거하지 못했습니다. 다시 시도해 주세요.',
     );
     return '$_temp0';
   }
 
   @override
-  String get favoriteItemsCouldNotSave =>
-      'Couldn\'t save your changes. Try again.';
+  String get favoriteItemsCouldNotSave => '변경 사항을 저장하지 못했습니다. 다시 시도해 주세요.';
 
   @override
   String favoriteItemsRestoredToast(String name) {
-    return 'Restored $name';
+    return '$name 복원됨';
   }
 
   @override
   String favoriteItemsRestoreMismatch(String name) {
-    return 'Couldn\'t restore $name. The copy on this computer is a different file.';
+    return '$name을(를) 복원할 수 없습니다. 이 컴퓨터의 사본이 다른 파일입니다.';
   }
 
   @override
   String favoriteItemsRestoreTooLarge(String name, String limit) {
-    return '$name is too large to restore. The limit is $limit.';
+    return '$name은(는) 용량이 너무 커서 복원할 수 없습니다. 제한은 $limit입니다.';
   }
 
   @override
   String favoriteItemsRestoreFailed(String name) {
-    return 'Couldn\'t restore $name. Try again.';
+    return '$name을(를) 복원하지 못했습니다. 다시 시도해 주세요.';
   }
 
   @override
@@ -22202,100 +22061,96 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
   String get favoriteItemsSizeUnitTerabyte => 'TB';
 
   @override
-  String get favoriteItemsAddToFavorites => 'Add to Favorites';
+  String get favoriteItemsAddToFavorites => '즐겨찾기에 추가';
 
   @override
-  String get favoriteItemsRemoveFromFavorites => 'Remove from Favorites';
+  String get favoriteItemsRemoveFromFavorites => '즐겨찾기에서 제거';
 
   @override
-  String get favoritesChannelsTitle => 'Favorite channels';
+  String get favoritesChannelsTitle => '즐겨찾기 채널';
 
   @override
-  String get favoritesAddToFavoriteChannels => 'Add to Favorite channels';
+  String get favoritesAddToFavoriteChannels => '즐겨찾기 채널에 추가';
 
   @override
-  String get favoritesRemoveFromFavoriteChannels =>
-      'Remove from Favorite channels';
+  String get favoritesRemoveFromFavoriteChannels => '즐겨찾기 채널에서 제거';
 
   @override
-  String get emojiMenuPinToTop => 'Pin to top';
+  String get emojiMenuPinToTop => '상단에 고정';
 
   @override
-  String get emojiMenuUnpinFromTop => 'Unpin from top';
+  String get emojiMenuUnpinFromTop => '상단 고정 해제';
 
   @override
-  String get stickerMenuPinToTop => 'Pin to top';
+  String get stickerMenuPinToTop => '상단에 고정';
 
   @override
-  String get stickerMenuUnpinFromTop => 'Unpin from top';
+  String get stickerMenuUnpinFromTop => '상단 고정 해제';
 
   @override
-  String get bookmarksSearchPlaceholder => 'Search bookmarks';
+  String get bookmarksSearchPlaceholder => '북마크 검색';
 
   @override
-  String get bookmarksOnlyWithFiles => 'Only with files';
+  String get bookmarksOnlyWithFiles => '파일이 있는 항목만';
 
   @override
-  String get bookmarksNoLongerAvailable => 'No longer available';
+  String get bookmarksNoLongerAvailable => '더 이상 사용할 수 없음';
 
   @override
-  String get bookmarksEditedAfterSave => 'Edited after you saved it';
+  String get bookmarksEditedAfterSave => '저장 후 편집됨';
 
   @override
   String bookmarksSavedOn(String date) {
-    return 'Saved $date';
+    return '$date에 저장됨';
   }
 
   @override
   String bookmarksCopyTakenOn(String date) {
-    return 'Copy taken $date';
+    return '$date에 사본 저장됨';
   }
 
   @override
-  String get bookmarksPoll => 'Poll';
+  String get bookmarksPoll => '투표';
 
   @override
-  String get bookmarksFromAdultChannel => 'From an 18+ channel';
+  String get bookmarksFromAdultChannel => '18+ 채널의 메시지';
 
   @override
-  String get bookmarksEditLabel => 'Edit label';
+  String get bookmarksEditLabel => '라벨 편집';
 
   @override
-  String get bookmarksAddALabel => 'Add a label';
+  String get bookmarksAddALabel => '라벨 추가';
 
   @override
-  String get bookmarksPartialSearch =>
-      'Only your newest bookmarks were searched.';
+  String get bookmarksPartialSearch => '가장 최근 북마크만 검색되었습니다.';
 
   @override
-  String get bookmarksLoadFailed => 'Couldn\'t load bookmarks';
+  String get bookmarksLoadFailed => '북마크를 불러오지 못했습니다';
 
   @override
-  String get bookmarksCouldNotChange =>
-      'Couldn\'t change the bookmark. Try again.';
+  String get bookmarksCouldNotChange => '북마크를 변경하지 못했습니다. 다시 시도해 주세요.';
 
   @override
-  String get bookmarksEmptyTitle => 'No bookmarks yet';
+  String get bookmarksEmptyTitle => '아직 북마크가 없습니다';
 
   @override
-  String get bookmarksEndTitle => 'You\'re at the end';
+  String get bookmarksEndTitle => '목록의 끝입니다';
 
   @override
-  String get bookmarksEndText => 'That\'s all of them.';
+  String get bookmarksEndText => '모든 항목을 확인했습니다.';
 
   @override
-  String get bookmarksCopyText => 'Copy text';
+  String get bookmarksCopyText => '텍스트 복사';
 
   @override
-  String get bookmarksLostAccess =>
-      'You lost access to this saved message. Remove?';
+  String get bookmarksLostAccess => '이 저장된 메시지에 대한 접근 권한을 잃었습니다. 제거하시겠습니까?';
 
   @override
-  String get bookmarksRemove => 'Remove';
+  String get bookmarksRemove => '제거';
 
   @override
   String bookmarksJumpTo(String name) {
-    return 'Jump to $name';
+    return '$name(으)로 이동';
   }
 
   @override
@@ -22303,66 +22158,65 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count members',
-      one: '$count member',
+      other: '멤버 $count명',
+      one: '멤버 $count명',
     );
     return '$_temp0';
   }
 
   @override
-  String get bookmarksDirectMessage => 'Direct message';
+  String get bookmarksDirectMessage => 'DM';
 
   @override
   String bookmarksLabel(String label) {
-    return 'Label: $label';
+    return '라벨: $label';
   }
 
   @override
-  String get favoriteItemsTab => 'Favorites';
+  String get favoriteItemsTab => '즐겨찾기';
 
   @override
-  String get favoriteItemsSearchPlaceholder => 'Search favorites';
+  String get favoriteItemsSearchPlaceholder => '즐겨찾기 검색';
 
   @override
-  String get favoriteItemsOptions => 'Favorites options';
+  String get favoriteItemsOptions => '즐겨찾기 옵션';
 
   @override
-  String get favoriteItemsSend => 'Send';
+  String get favoriteItemsSend => '보내기';
 
   @override
-  String get favoriteItemsRename => 'Rename';
+  String get favoriteItemsRename => '이름 변경';
 
   @override
-  String get favoriteItemsEditTags => 'Edit tags';
+  String get favoriteItemsEditTags => '태그 편집';
 
   @override
-  String get favoriteItemsCopyLink => 'Copy link';
+  String get favoriteItemsCopyLink => '링크 복사';
 
   @override
-  String get favoriteItemsJumpToMessage => 'Jump to message';
+  String get favoriteItemsJumpToMessage => '메시지로 이동';
 
   @override
-  String get favoriteItemsShowInFolder => 'Show in folder';
+  String get favoriteItemsShowInFolder => '폴더에서 보기';
 
   @override
-  String get favoriteItemsDownload => 'Download';
+  String get favoriteItemsDownload => '다운로드';
 
   @override
-  String get favoriteItemsDownloadFailed =>
-      'Couldn\'t download that. Try again.';
+  String get favoriteItemsDownloadFailed => '다운로드하지 못했습니다. 다시 시도해 주세요.';
 
   @override
-  String get favoriteItemsRestore => 'Restore';
+  String get favoriteItemsRestore => '복원';
 
   @override
-  String get favoriteItemsUploadAgain => 'Upload again';
+  String get favoriteItemsUploadAgain => '다시 업로드';
 
   @override
-  String get favoriteItemsFileMissing => 'File missing';
+  String get favoriteItemsFileMissing => '파일 없음';
 
   @override
   String favoriteItemsNamedFileMissing(String name) {
-    return '$name, file missing';
+    return '$name, 파일 없음';
   }
 
   @override
@@ -22372,118 +22226,114 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
 
   @override
   String favoriteItemsAddedOn(String date) {
-    return 'Added $date';
+    return '$date에 추가됨';
   }
 
   @override
   String favoriteItemsRestoreItem(String name) {
-    return 'Restore $name';
+    return '$name 복원';
   }
 
   @override
   String favoriteItemsSendItem(String name) {
-    return 'Send $name';
+    return '$name 보내기';
   }
 
   @override
-  String get favoriteItemsName => 'Name';
+  String get favoriteItemsName => '이름';
 
   @override
-  String get favoriteItemsTags => 'Tags';
+  String get favoriteItemsTags => '태그';
 
   @override
-  String get favoriteItemsAltText => 'Alt text';
+  String get favoriteItemsAltText => '대체 텍스트';
 
   @override
-  String get favoriteItemsAltTextPlaceholder =>
-      'Describe it for people using screen readers';
+  String get favoriteItemsAltTextPlaceholder => '스크린 리더 사용자를 위해 설명을 입력하세요';
 
   @override
-  String get favoriteItemsTagsPlaceholder => 'Separate tags with commas';
+  String get favoriteItemsTagsPlaceholder => '쉼표로 태그 구분';
 
   @override
-  String get favoriteItemsSortBy => 'Sort by';
+  String get favoriteItemsSortBy => '정렬 기준';
 
   @override
-  String get favoriteItemsType => 'Type';
+  String get favoriteItemsType => '유형';
 
   @override
-  String get favoriteItemsExport => 'Export favorites';
+  String get favoriteItemsExport => '즐겨찾기 내보내기';
 
   @override
-  String get favoriteItemsImport => 'Import favorites';
+  String get favoriteItemsImport => '즐겨찾기 가져오기';
 
   @override
-  String get favoriteItemsSettings => 'Favorites settings';
+  String get favoriteItemsSettings => '즐겨찾기 설정';
 
   @override
-  String get favoriteItemsOpenFavorites => 'Open Favorites';
+  String get favoriteItemsOpenFavorites => '즐겨찾기 열기';
 
   @override
-  String get favoriteItemsEmptyTitle => 'No favorites yet';
+  String get favoriteItemsEmptyTitle => '아직 즐겨찾기가 없습니다';
 
   @override
   String get favoriteItemsEmptyHintDesktop =>
-      'Hover any media and select the star, or right-click it';
+      '미디어 위에 마우스를 올리고 별표를 선택하거나 마우스 오른쪽 버튼을 클릭하세요';
 
   @override
-  String get favoriteItemsEmptyHintTouch =>
-      'Press and hold any media, then tap Add to Favorites';
+  String get favoriteItemsEmptyHintTouch => '미디어를 길게 누른 다음 즐겨찾기에 추가를 탭하세요';
 
   @override
-  String get favoriteItemsNoResults => 'No results';
+  String get favoriteItemsNoResults => '결과 없음';
 
   @override
-  String get favoriteItemsTryAnotherSearch =>
-      'Try another word or show all types.';
+  String get favoriteItemsTryAnotherSearch => '다른 검색어를 입력하거나 모든 유형을 표시해 보세요.';
 
   @override
-  String get favoriteItemsTryAnotherWord => 'Try another word.';
+  String get favoriteItemsTryAnotherWord => '다른 검색어를 입력해 보세요.';
 
   @override
-  String get favoriteItemsCheckConnection =>
-      'Check your connection and try again.';
+  String get favoriteItemsCheckConnection => '연결 상태를 확인하고 다시 시도해 주세요.';
 
   @override
-  String get favoriteItemsLoadFailed => 'Couldn\'t load favorites';
+  String get favoriteItemsLoadFailed => '즐겨찾기를 불러오지 못했습니다';
 
   @override
   String get favoriteItemsLoadStale =>
-      'Couldn\'t refresh favorites. What you see may be out of date.';
+      '즐겨찾기를 새로고침하지 못했습니다. 표시된 목록이 최신 상태가 아닐 수 있습니다.';
 
   @override
-  String get favoriteItemsTryAgain => 'Try again';
+  String get favoriteItemsTryAgain => '다시 시도';
 
   @override
-  String get favoriteItemsDone => 'Done';
+  String get favoriteItemsDone => '완료';
 
   @override
   String favoriteItemsResultsFor(int count, String query) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count results for \"$query\" in names and tags',
-      one: '$count result for \"$query\" in names and tags',
+      other: '$count개',
+      one: '$count개',
     );
-    return '$_temp0';
+    return '이름 및 태그에서 \"$query\"에 대한 결과 $_temp0';
   }
 
   @override
-  String get favoriteItemsFirstTitle => 'Your first favorite is here';
+  String get favoriteItemsFirstTitle => '첫 번째 즐겨찾기가 추가되었습니다';
 
   @override
   String get favoriteItemsFirstText =>
-      'Everything you add shows up in this tab. Select one to send it, or rename and tag it from its menu.';
+      '추가한 모든 항목이 이 탭에 표시됩니다. 항목을 선택해 보내거나 메뉴에서 이름과 태그를 편집할 수 있습니다.';
 
   @override
   String get favoriteItemsFirstTextTouch =>
-      'Everything you add shows up in this tab. Tap one to send it, or press and hold it to rename or tag it.';
+      '추가한 모든 항목이 이 탭에 표시됩니다. 탭하여 보내거나 길게 눌러 이름과 태그를 편집할 수 있습니다.';
 
   @override
-  String get favoriteItemsUploadFile => 'Upload file';
+  String get favoriteItemsUploadFile => '파일 업로드';
 
   @override
-  String get favoriteItemsDropToAdd => 'Drop files to add them to Favorites';
+  String get favoriteItemsDropToAdd => '파일을 여기에 놓아 즐겨찾기에 추가하세요';
 
   @override
   String favoriteItemsUploadingOne(String name, double percent) {
@@ -22491,7 +22341,7 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
         intl.NumberFormat.percentPattern(localeName);
     final String percentString = percentNumberFormat.format(percent);
 
-    return 'Uploading $name ($percentString)';
+    return '$name 업로드 중 ($percentString)';
   }
 
   @override
@@ -22500,19 +22350,19 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
         intl.NumberFormat.percentPattern(localeName);
     final String percentString = percentNumberFormat.format(percent);
 
-    return 'Uploading $done of $total ($percentString)';
+    return '$total개 중 $done개 업로드 중 ($percentString)';
   }
 
   @override
-  String get favoriteItemsUploadingSpoken => 'Uploading files to Favorites';
+  String get favoriteItemsUploadingSpoken => '즐겨찾기에 파일 업로드 중';
 
   @override
   String favoriteItemsUploaded(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Added $count files to Favorites',
-      one: 'Added $count file to Favorites',
+      other: '즐겨찾기에 파일 $count개를 추가했습니다',
+      one: '즐겨찾기에 파일 $count개를 추가했습니다',
     );
     return '$_temp0';
   }
@@ -22522,50 +22372,49 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count files were already in your Favorites',
-      one: '$count file was already in your Favorites',
+      other: '파일 $count개는 이미 즐겨찾기에 있습니다',
+      one: '파일 $count개는 이미 즐겨찾기에 있습니다',
     );
     return '$_temp0';
   }
 
   @override
   String favoriteItemsUploadTooLarge(String name, String limit) {
-    return '$name is too large to add to Favorites. The limit is $limit.';
+    return '$name은(는) 용량이 너무 커서 즐겨찾기에 추가할 수 없습니다. 제한은 $limit입니다.';
   }
 
   @override
   String favoriteItemsUploadUnsupported(String name) {
-    return '$name can\'t be added to Favorites. Choose an image, GIF, video or audio file.';
+    return '$name은(는) 즐겨찾기에 추가할 수 없습니다. 이미지, GIF, 동영상 또는 오디오 파일을 선택하세요.';
   }
 
   @override
   String favoriteItemsUploadFailed(String name) {
-    return 'Couldn\'t add $name to Favorites. Try again.';
+    return '$name을(를) 즐겨찾기에 추가하지 못했습니다. 다시 시도해 주세요.';
   }
 
   @override
-  String get favoriteItemsUploadCancelled => 'Upload cancelled';
+  String get favoriteItemsUploadCancelled => '업로드가 취소되었습니다';
 
   @override
-  String get favoriteItemsAddFromLink => 'Add from link';
+  String get favoriteItemsAddFromLink => '링크로 추가';
 
   @override
-  String get favoriteItemsLinkLabel => 'Link';
+  String get favoriteItemsLinkLabel => '링크';
 
   @override
-  String get favoriteItemsLinkAdd => 'Add';
+  String get favoriteItemsLinkAdd => '추가';
 
   @override
-  String get favoriteItemsLinkInvalid =>
-      'Enter a link that starts with http:// or https://.';
+  String get favoriteItemsLinkInvalid => 'http:// 또는 https://로 시작하는 링크를 입력하세요.';
 
   @override
   String favoriteItemsOpenPreview(String title) {
-    return 'Open $title';
+    return '$title 열기';
   }
 
   @override
-  String get favoriteItemsGotIt => 'Got it';
+  String get favoriteItemsGotIt => '확인';
 
   @override
   String favoriteItemsShowingNewest(int count) {
@@ -22573,60 +22422,59 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
-    return 'Showing results from your newest $countString favorites';
+    return '최근 즐겨찾기 $countString개에서 검색한 결과 표시 중';
   }
 
   @override
-  String get favoriteItemsFilterAll => 'All favorites';
+  String get favoriteItemsFilterAll => '모든 즐겨찾기';
 
   @override
-  String get favoriteItemsFilterImages => 'Images';
+  String get favoriteItemsFilterImages => '이미지';
 
   @override
-  String get favoriteItemsFilterGifs => 'GIFs';
+  String get favoriteItemsFilterGifs => 'GIF';
 
   @override
-  String get favoriteItemsFilterVideos => 'Videos';
+  String get favoriteItemsFilterVideos => '동영상';
 
   @override
-  String get favoriteItemsFilterStickers => 'Stickers';
+  String get favoriteItemsFilterStickers => '스티커';
 
   @override
-  String get favoriteItemsFilterLinks => 'Links';
+  String get favoriteItemsFilterLinks => '링크';
 
   @override
-  String get favoriteItemsFilterAudio => 'Audio';
+  String get favoriteItemsFilterAudio => '오디오';
 
   @override
-  String get favoriteItemsRecentlyUsed => 'Recently used';
+  String get favoriteItemsRecentlyUsed => '최근 사용순';
 
   @override
-  String get favoriteItemsSortAdded => 'Recently added';
+  String get favoriteItemsSortAdded => '최근 추가순';
 
   @override
-  String get favoriteItemsSortName => 'Name';
+  String get favoriteItemsSortName => '이름순';
 
   @override
-  String get favoriteItemsSortSize => 'Size';
+  String get favoriteItemsSortSize => '크기순';
 
   @override
-  String get favoriteItemsToggleShortcut => 'Toggle Favorites';
+  String get favoriteItemsToggleShortcut => '즐겨찾기 전환';
 
   @override
-  String get favoriteItemsShowButton => 'Show Favorites button';
+  String get favoriteItemsShowButton => '즐겨찾기 버튼 표시';
 
   @override
-  String get favoriteItemsPinned => 'Pinned';
+  String get favoriteItemsPinned => '고정됨';
 
   @override
-  String get favoriteItemsCopiesOnThisComputer => 'Copies on this computer';
+  String get favoriteItemsCopiesOnThisComputer => '이 컴퓨터에 사본 보관';
 
   @override
-  String get favoriteItemsCopiesOffTitle => 'Copies on this computer are off';
+  String get favoriteItemsCopiesOffTitle => '이 컴퓨터에 사본 보관 꺼짐';
 
   @override
-  String get favoriteItemsCopiesOffDetail =>
-      'Keep a copy of each favorite in a folder you choose.';
+  String get favoriteItemsCopiesOffDetail => '선택한 폴더에 각 즐겨찾기의 사본을 보관합니다.';
 
   @override
   String favoriteItemsCopiesCopying(int done, int total) {
@@ -22638,114 +22486,109 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
         intl.NumberFormat.decimalPattern(localeName);
     final String totalString = totalNumberFormat.format(total);
 
-    return 'Copying $doneString of $totalString';
+    return '$totalString개 중 $doneString개 복사 중';
   }
 
   @override
-  String get favoriteItemsCopiesUpToDateTitle =>
-      'Copies on this computer are up to date';
+  String get favoriteItemsCopiesUpToDateTitle => '이 컴퓨터의 사본이 최신 상태입니다';
 
   @override
-  String get favoriteItemsCopiesUpToDate => 'Up to date';
+  String get favoriteItemsCopiesUpToDate => '최신 상태';
 
   @override
   String favoriteItemsCopiesCountAndSize(int count, String size) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count files, $size',
-      one: '$count file, $size',
+      other: '파일 $count개, $size',
+      one: '파일 $count개, $size',
     );
     return '$_temp0';
   }
 
   @override
   String favoriteItemsCopiesUpToDateCopied(String when) {
-    return 'Up to date, last copied $when';
+    return '최신 상태, 마지막 복사: $when';
   }
 
   @override
-  String get favoriteItemsCopiesPausedTitle => 'Copies paused';
+  String get favoriteItemsCopiesPausedTitle => '사본 복사 일시 중지됨';
 
   @override
-  String get favoriteItemsCopiesPausedDetail =>
-      'Resume from Favorites settings';
+  String get favoriteItemsCopiesPausedDetail => '즐겨찾기 설정에서 재개할 수 있습니다';
 
   @override
-  String get favoriteItemsCopiesOfflineTitle => 'Waiting for a connection';
+  String get favoriteItemsCopiesOfflineTitle => '연결 대기 중';
 
   @override
-  String get favoriteItemsCopiesOfflineDetail =>
-      'Copying resumes when you\'re back online';
+  String get favoriteItemsCopiesOfflineDetail => '다시 온라인 상태가 되면 복사가 재개됩니다';
 
   @override
   String get favoriteItemsCopiesDiskFull =>
-      'Your disk is full. Free up some space and try again.';
+      '디스크 공간이 부족합니다. 공간을 확보한 후 다시 시도해 주세요.';
 
   @override
   String get favoriteItemsCopiesMissingFolder =>
-      'OpenPak can\'t find the folder. Reconnect the drive or choose another folder.';
+      'OpenPak에서 폴더를 찾을 수 없습니다. 드라이브를 다시 연결하거나 다른 폴더를 선택하세요.';
 
   @override
   String get favoriteItemsCopiesNoPermission =>
-      'OpenPak isn\'t allowed to write to this folder. Choose another folder or change its permissions.';
+      'OpenPak에 이 폴더에 쓸 권한이 없습니다. 다른 폴더를 선택하거나 폴더 권한을 변경하세요.';
 
   @override
   String get favoriteItemsCopiesOtherAccount =>
-      'This folder has another account\'s favorites. Choose another folder.';
+      '이 폴더에는 다른 계정의 즐겨찾기가 들어 있습니다. 다른 폴더를 선택하세요.';
 
   @override
-  String get favoriteItemsOpenFolder => 'Open folder';
+  String get favoriteItemsOpenFolder => '폴더 열기';
 
   @override
-  String get favoriteItemsChooseFolder => 'Choose folder';
+  String get favoriteItemsChooseFolder => '폴더 선택';
 
   @override
-  String get favoriteItemsCopiesPause => 'Pause';
+  String get favoriteItemsCopiesPause => '일시 중지';
 
   @override
-  String get favoriteItemsCopiesResume => 'Resume';
+  String get favoriteItemsCopiesResume => '재개';
 
   @override
-  String get favoriteItemsCopiesOnThisPhone => 'Copies on this phone';
+  String get favoriteItemsCopiesOnThisPhone => '이 휴대전화에 사본 보관';
 
   @override
-  String get favoriteItemsCopiesOffTitlePhone => 'Copies on this phone are off';
+  String get favoriteItemsCopiesOffTitlePhone => '이 휴대전화에 사본 보관 꺼짐';
 
   @override
-  String get favoriteItemsCopiesOffDetailPhone =>
-      'Keep a copy of each favorite on this phone.';
+  String get favoriteItemsCopiesOffDetailPhone => '이 휴대전화에 각 즐겨찾기의 사본을 보관합니다.';
 
   @override
-  String get favoriteItemsCopiesUpToDateTitlePhone =>
-      'Copies on this phone are up to date';
+  String get favoriteItemsCopiesUpToDateTitlePhone => '이 휴대전화의 사본이 최신 상태입니다';
 
   @override
-  String get favoriteItemsKeepCopiesPhone => 'Keep copies on this phone';
+  String get favoriteItemsKeepCopiesPhone => '이 휴대전화에 사본 보관';
 
   @override
   String get favoriteItemsKeepCopiesTextPhone =>
-      'OpenPak saves every favorite as a file on this phone and updates the copies when you add or remove favorites. If the original file of a favorite is no longer available, you can restore it from this copy.';
+      'OpenPak이 모든 즐겨찾기를 이 휴대전화에 파일로 저장하고, 즐겨찾기를 추가하거나 제거할 때 사본을 업데이트합니다. 즐겨찾기의 원본 파일을 더 이상 사용할 수 없는 경우 이 사본에서 복원할 수 있습니다.';
 
   @override
   String get favoriteItemsCopiesTurnedOffPhone =>
-      'Copying is off. The copies already on this phone are still there.';
+      '복사가 꺼져 있습니다. 이 휴대전화에 이미 저장된 사본은 그대로 유지됩니다.';
 
   @override
   String get favoriteItemsCopiesRemovedNotePhone =>
-      'When you remove a favorite, its copy on this phone is kept for 30 days and then deleted.';
+      '즐겨찾기를 제거하면 이 휴대전화의 사본은 30일 동안 보관된 후 삭제됩니다.';
 
   @override
   String get favoriteItemsCopiesDiskFullPhone =>
-      'This phone is out of storage. Free up some space and try again.';
+      '이 휴대전화의 저장 공간이 부족합니다. 공간을 확보한 후 다시 시도해 주세요.';
 
   @override
   String get favoriteItemsCopiesSaveFailedPhone =>
-      'OpenPak couldn\'t save copies on this phone. Try again.';
+      '이 휴대전화에 사본을 저장하지 못했습니다. 다시 시도해 주세요.';
 
   @override
   String favoriteItemsRestoreMismatchPhone(String name) {
-    return 'Couldn\'t restore $name. The copy on this phone is a different file.';
+    return '$name을(를) 복원할 수 없습니다. 이 휴대전화의 사본이 다른 파일입니다.';
   }
 
   @override
@@ -22753,69 +22596,65 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other:
-          'The original files of $count favorites are no longer available. You can restore them from the copies on this phone.',
-      one:
-          'The original file of $count favorite is no longer available. You can restore it from the copy on this phone.',
+      other: '즐겨찾기 $count개의 원본 파일을 더 이상 사용할 수 없습니다. 이 휴대전화의 사본에서 복원할 수 있습니다.',
+      one: '즐겨찾기 $count개의 원본 파일을 더 이상 사용할 수 없습니다. 이 휴대전화의 사본에서 복원할 수 있습니다.',
     );
     return '$_temp0';
   }
 
   @override
-  String get favoriteItemsCopiesStorageUsed => 'Storage used';
+  String get favoriteItemsCopiesStorageUsed => '사용된 저장 공간';
 
   @override
-  String get favoriteItemsKeepCopies => 'Keep copies on this computer';
+  String get favoriteItemsKeepCopies => '이 컴퓨터에 사본 보관';
 
   @override
   String get favoriteItemsKeepCopiesText =>
-      'OpenPak saves every favorite as a file in a folder you choose and updates the folder when you add or remove favorites. If the original file of a favorite is no longer available, you can restore it from this copy.';
+      'OpenPak이 모든 즐겨찾기를 선택한 폴더에 파일로 저장하고, 즐겨찾기를 추가하거나 제거할 때 폴더를 업데이트합니다. 즐겨찾기의 원본 파일을 더 이상 사용할 수 없는 경우 이 사본에서 복원할 수 있습니다.';
 
   @override
   String get favoriteItemsCopiesTurnedOff =>
-      'Copying is off. Your folder and the files in it are still there.';
+      '복사가 꺼져 있습니다. 폴더와 그 안의 파일은 그대로 유지됩니다.';
 
   @override
   String get favoriteItemsCopiesRemovedNote =>
-      'When you remove a favorite, its copy moves to the Removed folder in this folder and is deleted after 30 days.';
+      '즐겨찾기를 제거하면 사본이 이 폴더 안의 Removed 폴더로 이동되며 30일 후 삭제됩니다.';
 
   @override
-  String get favoriteItemsCopiesStatus => 'Status';
+  String get favoriteItemsCopiesStatus => '상태';
 
   @override
-  String get favoriteItemsCopiesFiles => 'Files';
+  String get favoriteItemsCopiesFiles => '파일';
 
   @override
-  String get favoriteItemsCopiesOnDisk => 'On disk';
+  String get favoriteItemsCopiesOnDisk => '디스크 사용량';
 
   @override
-  String get favoriteItemsCopiesLastCopied => 'Last copied';
+  String get favoriteItemsCopiesLastCopied => '마지막 복사';
 
   @override
-  String get favoriteItemsCopiesNever => 'Not yet';
+  String get favoriteItemsCopiesNever => '아직 없음';
 
   @override
-  String get favoriteItemsRestoreBannerTitle => 'Missing files';
+  String get favoriteItemsRestoreBannerTitle => '누락된 파일';
 
   @override
   String favoriteItemsRestoreBanner(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other:
-          'The original files of $count favorites are no longer available. You can restore them from the copies on this computer.',
-      one:
-          'The original file of $count favorite is no longer available. You can restore it from the copy on this computer.',
+      other: '즐겨찾기 $count개의 원본 파일을 더 이상 사용할 수 없습니다. 이 컴퓨터의 사본에서 복원할 수 있습니다.',
+      one: '즐겨찾기 $count개의 원본 파일을 더 이상 사용할 수 없습니다. 이 컴퓨터의 사본에서 복원할 수 있습니다.',
     );
     return '$_temp0';
   }
 
   @override
-  String get favoriteItemsRestoreAll => 'Restore all';
+  String get favoriteItemsRestoreAll => '모두 복원';
 
   @override
   String favoriteItemsRestoring(int done, int total) {
-    return 'Restoring $done of $total';
+    return '$total개 중 $done개 복원 중';
   }
 
   @override
@@ -22823,8 +22662,8 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Restored $count files',
-      one: 'Restored $count file',
+      other: '파일 $count개 복원됨',
+      one: '파일 $count개 복원됨',
     );
     return '$_temp0';
   }
@@ -22834,103 +22673,103 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Restored $count files.',
-      one: 'Restored $count file.',
+      other: '파일 $count개를 복원했습니다.',
+      one: '파일 $count개를 복원했습니다.',
     );
     return '$_temp0';
   }
 
   @override
-  String get favoriteItemsTransferTitle => 'Export and import';
+  String get favoriteItemsTransferTitle => '내보내기 및 가져오기';
 
   @override
   String get favoriteItemsTransferText =>
-      'An export is a single .zip with every file and a list of names, tags and where each one came from. Importing it doesn\'t need the original messages or links and skips anything you already have.';
+      '내보내기를 하면 모든 파일과 이름, 태그 및 출처 목록이 하나의 .zip 파일로 저장됩니다. 가져올 때는 원본 메시지나 링크가 필요하지 않으며 이미 보유한 항목은 건너뜁니다.';
 
   @override
-  String get favoriteItemsShowInSuggestions => 'Show favorites in suggestions';
+  String get favoriteItemsShowInSuggestions => '자동 완성 추천에 즐겨찾기 표시';
 
   @override
   String get favoriteItemsShowInSuggestionsText =>
-      'When you type a colon and a word in the message box, matching favorites show up next to emojis.';
+      '메시지 입력창에 콜론(:)과 단어를 입력하면 일치하는 즐겨찾기가 이모티콘 옆에 표시됩니다.';
 
   @override
   String get favoriteItemsShowButtonText =>
-      'Shows a star button next to the message box. Select it to open Favorites.';
+      '메시지 입력창 옆에 별표 버튼을 표시합니다. 선택하면 즐겨찾기가 열립니다.';
 
   @override
-  String get favoriteItemsHowItWorks => 'How Favorites works';
+  String get favoriteItemsHowItWorks => '즐겨찾기 사용 방법';
 
   @override
-  String get favoriteItemsLearnMore => 'Learn more';
+  String get favoriteItemsLearnMore => '자세히 알아보기';
 
   @override
-  String get favoriteItemsYourFavorites => 'Your favorites';
+  String get favoriteItemsYourFavorites => '내 즐겨찾기';
 
   @override
-  String get favoriteItemsExportPreparing => 'Getting your favorites ready';
+  String get favoriteItemsExportPreparing => '즐겨찾기 준비 중';
 
   @override
-  String get favoriteItemsImportPreparing => 'Reading the file';
+  String get favoriteItemsImportPreparing => '파일 읽는 중';
 
   @override
-  String get favoriteItemsExportRunning => 'Exporting favorites';
+  String get favoriteItemsExportRunning => '즐겨찾기 내보내는 중';
 
   @override
-  String get favoriteItemsImportRunning => 'Importing favorites';
+  String get favoriteItemsImportRunning => '즐겨찾기 가져오는 중';
 
   @override
   String favoriteItemsExportProgress(int done, int total) {
-    return 'Exporting $done of $total';
+    return '$total개 중 $done개 내보내는 중';
   }
 
   @override
   String favoriteItemsImportProgress(int done, int total) {
-    return 'Importing $done of $total';
+    return '$total개 중 $done개 가져오는 중';
   }
 
   @override
-  String get favoriteItemsAllTypes => 'All types';
+  String get favoriteItemsAllTypes => '모든 유형';
 
   @override
-  String get favoriteItemsSelect => 'Select';
+  String get favoriteItemsSelect => '선택';
 
   @override
-  String get favoriteItemsListView => 'List';
+  String get favoriteItemsListView => '목록';
 
   @override
-  String get favoriteItemsGridView => 'Grid';
+  String get favoriteItemsGridView => '격자';
 
   @override
-  String get favoriteItemsLayout => 'Layout';
+  String get favoriteItemsLayout => '레이아웃';
 
   @override
   String favoriteItemsSelectedCount(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count selected',
-      one: '$count selected',
+      other: '$count개 선택됨',
+      one: '$count개 선택됨',
     );
     return '$_temp0';
   }
 
   @override
-  String get favoriteItemsExportSelected => 'Export';
+  String get favoriteItemsExportSelected => '내보내기';
 
   @override
-  String get favoriteItemsMore => 'More';
+  String get favoriteItemsMore => '더 보기';
 
   @override
-  String get favoriteItemsSelectAll => 'Select all';
+  String get favoriteItemsSelectAll => '모두 선택';
 
   @override
   String favoriteItemsExported(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Exported $count favorites',
-      one: 'Exported $count favorite',
+      other: '즐겨찾기 $count개 내보냄',
+      one: '즐겨찾기 $count개 내보냄',
     );
     return '$_temp0';
   }
@@ -22940,8 +22779,8 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Exported $count favorites.',
-      one: 'Exported $count favorite.',
+      other: '즐겨찾기 $count개를 내보냈습니다.',
+      one: '즐겨찾기 $count개를 내보냈습니다.',
     );
     return '$_temp0';
   }
@@ -22951,27 +22790,25 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count files were no longer available.',
-      one: '$count file was no longer available.',
+      other: '파일 $count개를 더 이상 사용할 수 없었습니다.',
+      one: '파일 $count개를 더 이상 사용할 수 없었습니다.',
     );
     return '$_temp0';
   }
 
   @override
-  String get favoriteItemsExportFailed =>
-      'Couldn\'t export your favorites. Try again.';
+  String get favoriteItemsExportFailed => '즐겨찾기를 내보내지 못했습니다. 다시 시도해 주세요.';
 
   @override
-  String get favoriteItemsNothingToExport =>
-      'There are no favorites to export yet';
+  String get favoriteItemsNothingToExport => '아직 내보낼 즐겨찾기가 없습니다';
 
   @override
   String favoriteItemsImported(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Imported $count favorites',
-      one: 'Imported $count favorite',
+      other: '즐겨찾기 $count개 가져옴',
+      one: '즐겨찾기 $count개 가져옴',
     );
     return '$_temp0';
   }
@@ -22981,8 +22818,8 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Imported $count favorites.',
-      one: 'Imported $count favorite.',
+      other: '즐겨찾기 $count개를 가져왔습니다.',
+      one: '즐겨찾기 $count개를 가져왔습니다.',
     );
     return '$_temp0';
   }
@@ -22992,8 +22829,8 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count were already in your favorites.',
-      one: '$count was already in your favorites.',
+      other: '$count개는 이미 즐겨찾기에 있었습니다.',
+      one: '$count개는 이미 즐겨찾기에 있었습니다.',
     );
     return '$_temp0';
   }
@@ -23003,8 +22840,8 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Nothing new to import. All $count are already in your favorites.',
-      one: 'Nothing new to import. It is already in your favorites.',
+      other: '새로 가져올 항목이 없습니다. $count개 모두 이미 즐겨찾기에 있습니다.',
+      one: '새로 가져올 항목이 없습니다. 이미 즐겨찾기에 있습니다.',
     );
     return '$_temp0';
   }
@@ -23014,28 +22851,28 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count items couldn\'t be added',
-      one: '$count item couldn\'t be added',
+      other: '항목 $count개를 추가하지 못했습니다',
+      one: '항목 $count개를 추가하지 못했습니다',
     );
     return '$_temp0';
   }
 
   @override
   String get favoriteItemsImportUnreadable =>
-      'That file can\'t be read. Choose a OpenPak favorites archive (.zip) or a list of links (.txt).';
+      '이 파일을 읽을 수 없습니다. OpenPak 즐겨찾기 아카이브(.zip) 또는 링크 목록(.txt)을 선택하세요.';
 
   @override
   String get favoriteItemsImportNewer =>
-      'This archive was made by a newer version of OpenPak. Update the app and try again.';
+      '이 아카이브는 더 최신 버전의 OpenPak에서 만들어졌습니다. 앱을 업데이트한 후 다시 시도해 주세요.';
 
   @override
-  String get favoriteItemsExportCancelled => 'Export cancelled';
+  String get favoriteItemsExportCancelled => '내보내기가 취소되었습니다';
 
   @override
-  String get favoriteItemsImportCancelled => 'Import cancelled';
+  String get favoriteItemsImportCancelled => '가져오기가 취소되었습니다';
 
   @override
-  String get favoriteItemsImportCancelledSentence => 'Import cancelled.';
+  String get favoriteItemsImportCancelledSentence => '가져오기가 취소되었습니다.';
 
   @override
   String favoriteItemsSentenceJoin(String first, String second) {
@@ -23044,17 +22881,332 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
 
   @override
   String get favoriteItemsTransferBusy =>
-      'An export or import is still running. Try again when it finishes.';
+      '내보내기 또는 가져오기가 아직 진행 중입니다. 완료된 후 다시 시도해 주세요.';
 
   @override
-  String get favoriteItemsKeywordExport => 'Export';
+  String get favoriteItemsKeywordExport => '내보내기';
 
   @override
-  String get favoriteItemsKeywordImport => 'Import';
+  String get favoriteItemsKeywordImport => '가져오기';
 
   @override
-  String get favoriteItemsKeywordFolder => 'Folder';
+  String get favoriteItemsKeywordFolder => '폴더';
 
   @override
-  String get favoriteItemsKeywordRestore => 'Restore';
+  String get favoriteItemsKeywordRestore => '복원';
+
+  @override
+  String get openPakAddToCalendar => '캘린더에 추가';
+
+  @override
+  String get openPakAllConsoles => '모든 콘솔';
+
+  @override
+  String get openPakAllGames => '모든 게임';
+
+  @override
+  String get openPakBackToDay => '일간 보기로 돌아가기';
+
+  @override
+  String get openPakBackToMonth => '월간 보기로 돌아가기';
+
+  @override
+  String get openPakBrowseOpenMaker => 'OpenMaker 둘러보기';
+
+  @override
+  String get openPakCalendar => '캘린더';
+
+  @override
+  String get openPakCancel => '취소';
+
+  @override
+  String get openPakChooseAReminderBeforeSavingSaved =>
+      '저장하기 전에 알림을 선택하세요. 저장된 일정은 스케줄이 변경되어도 자동으로 업데이트되지 않습니다.';
+
+  @override
+  String get openPakClearSearch => '검색어 지우기';
+
+  @override
+  String get openPakClose => '닫기';
+
+  @override
+  String get openPakCopyLink => '링크 복사';
+
+  @override
+  String get openPakCouldNotCopyTheCode => '코드를 복사하지 못했습니다.';
+
+  @override
+  String get openPakCouldNotLoadGamesTryRefresh =>
+      '게임을 불러오지 못했습니다. 새로고침을 시도해 보세요.';
+
+  @override
+  String get openPakCouldNotOpenACalendarApp => '캘린더 앱을 열지 못했습니다.';
+
+  @override
+  String get openPakCouldNotOpenTheEventPage => '이벤트 페이지를 열지 못했습니다.';
+
+  @override
+  String get openPakCouldNotOpenVideoCheckYour =>
+      '동영상을 열지 못했습니다. 연결 상태를 확인해 주세요.';
+
+  @override
+  String get openPakCourseHistoryBrowseOnly => '코스 기록 (조회 전용)';
+
+  @override
+  String get openPakCourseMakerTagOrID => '코스, 제작자, 태그 또는 ID';
+
+  @override
+  String get openPakCupResults => '컵 결과';
+
+  @override
+  String get openPakDiscussions => '토론';
+
+  @override
+  String get openPakEnds => '종료';
+
+  @override
+  String get openPakEventDetails => '이벤트 세부 정보';
+
+  @override
+  String get openPakEventEnded => '이벤트 종료됨';
+
+  @override
+  String get openPakFindAGameOrConsole => '게임 또는 콘솔 찾기';
+
+  @override
+  String get openPakGames => '게임';
+
+  @override
+  String get openPakHelpVideosPakka => '도움말 동영상 · Pakka';
+
+  @override
+  String get openPakHideDetails => '세부 정보 숨기기';
+
+  @override
+  String get openPakLinkCopied => '링크 복사됨';
+
+  @override
+  String get openPakLocalTime => '현지 시간';
+
+  @override
+  String get openPakNextEvent => '다음 이벤트';
+
+  @override
+  String get openPakNextMonth => '다음 달';
+
+  @override
+  String get openPakNoEventsOnThisDay => '이 날에는 예정된 이벤트가 없습니다.';
+
+  @override
+  String get openPakNoFeatureListYet => '아직 기능 목록이 없습니다';
+
+  @override
+  String get openPakNoMatchingGames => '일치하는 게임이 없습니다.';
+
+  @override
+  String get openPakNoMatchingGuides => '일치하는 가이드가 없습니다.';
+
+  @override
+  String get openPakOpenComposer => '작성창 열기';
+
+  @override
+  String get openPakOpenDiscussion => '토론 열기';
+
+  @override
+  String get openPakOpenPakCommunitySignInIsUnavailable =>
+      'OpenPak 커뮤니티 로그인을 사용할 수 없습니다.';
+
+  @override
+  String get openPakPasteThisLinkIntoSubscribeBy =>
+      '캘린더 앱의 URL로 구독 메뉴에 이 링크를 붙여넣으세요. 앱이 새로고침되면 변경 사항이 반영됩니다.';
+
+  @override
+  String get openPakPlayerCountsUnavailable => '플레이어 수를 불러올 수 없습니다.';
+
+  @override
+  String get openPakPlayingNow => '지금 플레이 중';
+
+  @override
+  String get openPakPreviousMonth => '이전 달';
+
+  @override
+  String get openPakRefresh => '새로고침';
+
+  @override
+  String get openPakScheduleUnavailableOrOutOfDate =>
+      '일정을 불러올 수 없거나 오래되었습니다. 다시 시도';
+
+  @override
+  String get openPakSearchOpenMaker => 'OpenMaker 검색';
+
+  @override
+  String get openPakSearchGuides => '가이드 검색';
+
+  @override
+  String get openPakSelectTheLinkAndCopyIt => '링크를 선택하여 직접 복사하세요.';
+
+  @override
+  String get openPakShareToOpenVerse => 'OpenVerse에 공유';
+
+  @override
+  String get openPakShowDiscussions => '토론 표시';
+
+  @override
+  String get openPakStageRotation => '스테이지 로테이션';
+
+  @override
+  String get openPakStarts => '시작';
+
+  @override
+  String get openPakSubscribe => '구독';
+
+  @override
+  String get openPakToday => '오늘';
+
+  @override
+  String get openPakUseYourOpenPakAccountToFind =>
+      'OpenPak 계정으로 친구를 찾고 대화에 참여하세요.';
+
+  @override
+  String openPakPlaying(String count) {
+    return '$count명 플레이 중';
+  }
+
+  @override
+  String openPakLocalEvents(int count) {
+    return '현지 시간 · 이벤트 $count개';
+  }
+
+  @override
+  String openPakDayEvents(String date, int count) {
+    return '$date, 이벤트 $count개';
+  }
+
+  @override
+  String openPakCupResultsUrl(String url) {
+    return '컵 결과를 보려면 $url 페이지를 여세요.';
+  }
+
+  @override
+  String openPakCopyCode(String console) {
+    return '$console 코드 복사';
+  }
+
+  @override
+  String openPakSubscribeTo(String game) {
+    return '$game 구독';
+  }
+
+  @override
+  String openPakViewCup(String edition) {
+    return 'OpenKart에서 $edition 컵 보기';
+  }
+
+  @override
+  String openPakFeatureCount(String count, String total) {
+    return '지원되는 기능 · $total개 중 $count개';
+  }
+
+  @override
+  String openPakBrowserLink(String url) {
+    return '브라우저에서 열기: $url';
+  }
+
+  @override
+  String get openPakShowCalendar => '캘린더 표시';
+
+  @override
+  String get openPakShowGames => '게임 표시';
+
+  @override
+  String get openPakReminders => '15분 전 알림';
+
+  @override
+  String get openPakViewSchedule => 'OpenSplat 일정 보기';
+
+  @override
+  String get openPakStatusLive => '라이브';
+
+  @override
+  String get openPakStatusBeta => '베타';
+
+  @override
+  String get openPakDiscussionLabel => '토론';
+
+  @override
+  String get openPakLobbyRetrying => '세션을 불러올 수 없습니다. 잠시 후 다시 시도합니다…';
+
+  @override
+  String get openPakLobbyConnected => '접속 중인 플레이어';
+
+  @override
+  String get openPakLobbySessions => '게임 세션';
+
+  @override
+  String get openPakLobbySeats => '참여 중인 자리';
+
+  @override
+  String get openPakLobbyServers => '응답 중인 서버';
+
+  @override
+  String get openPakLobbyTitle => '게임 로비';
+
+  @override
+  String openPakLobbyChecked(String time) {
+    return '$time에 확인됨';
+  }
+
+  @override
+  String get openPakLobbyPending =>
+      '일부 서버에서 아직 응답하지 않았습니다. 더 많은 세션이 있을 수 있습니다.';
+
+  @override
+  String get openPakLobbySearch => '게임 찾기';
+
+  @override
+  String get openPakLobbyAvailable => '빈 자리만 보기';
+
+  @override
+  String get openPakLobbyFriends => '친구와 함께';
+
+  @override
+  String get openPakLobbyPublic => '공개만 보기';
+
+  @override
+  String get openPakLobbyClear => '필터 초기화';
+
+  @override
+  String get openPakLobbyUnavailable => '세션을 불러올 수 없음';
+
+  @override
+  String get openPakLobbyNone => '보고된 세션 없음';
+
+  @override
+  String get openPakLobbyNoMatch => '일치하는 세션 없음';
+
+  @override
+  String get openPakLobbyFull => '가득 참';
+
+  @override
+  String get openPakLobbyOne => '빈 자리 1개';
+
+  @override
+  String openPakLobbyMany(String count) {
+    return '빈 자리 $count개';
+  }
+
+  @override
+  String openPakLobbyPrivateCount(String count, String total) {
+    return '비공개 · 플레이어 $total명 중 $count명';
+  }
+
+  @override
+  String openPakLobbyPublicCount(String count, String total) {
+    return '공개 · 플레이어 $total명 중 $count명';
+  }
+
+  @override
+  String openPakLobbyPlaying(String count) {
+    return '플레이 중인 친구 ($count)';
+  }
 }

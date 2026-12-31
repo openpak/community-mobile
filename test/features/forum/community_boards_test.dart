@@ -1,3 +1,4 @@
+import 'package:fluxer_app/l10n/generated/fluxer_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:fluxer_app/features/forum/presentation/community_boards.dart';
@@ -33,6 +34,7 @@ void main() {
       ], null);
       await tester.pumpWidget(
         MaterialApp(
+          localizationsDelegates: FluxerLocalizations.localizationsDelegates,
           home: Scaffold(
             body: GameLibrary(
               games: games,
@@ -70,7 +72,10 @@ void main() {
     await tester.binding.setSurfaceSize(const Size(320, 740));
     addTearDown(() => tester.binding.setSurfaceSize(null));
     await tester.pumpWidget(
-      const MaterialApp(home: Scaffold(body: GuideVideos())),
+      const MaterialApp(
+        localizationsDelegates: FluxerLocalizations.localizationsDelegates,
+        home: Scaffold(body: GuideVideos()),
+      ),
     );
     final field = find.byType(TextField);
     await tester.enterText(field, '  FIRST-time  ');
@@ -98,7 +103,10 @@ void main() {
 
   testWidgets('language switches video titles', (tester) async {
     await tester.pumpWidget(
-      const MaterialApp(home: Scaffold(body: GuideVideos())),
+      const MaterialApp(
+        localizationsDelegates: FluxerLocalizations.localizationsDelegates,
+        home: Scaffold(body: GuideVideos()),
+      ),
     );
     await tester.tap(find.text('English'));
     await tester.pumpAndSettle();
@@ -165,6 +173,7 @@ void main() {
       );
       await tester.pumpWidget(
         MaterialApp(
+          localizationsDelegates: FluxerLocalizations.localizationsDelegates,
           home: Scaffold(
             body: CommunityCalendar(
               events: [event(1, 8), event(2, 8), event(2, 10), event(2, 12)],
@@ -213,6 +222,7 @@ void main() {
 
     await tester.pumpWidget(
       MaterialApp(
+        localizationsDelegates: FluxerLocalizations.localizationsDelegates,
         home: Scaffold(
           body: CommunityCalendar(
             events: [
@@ -326,6 +336,7 @@ void main() {
       );
       await tester.pumpWidget(
         MaterialApp(
+          localizationsDelegates: FluxerLocalizations.localizationsDelegates,
           home: Scaffold(
             body: GameLibrary(
               games: games,
@@ -337,9 +348,11 @@ void main() {
           ),
         ),
       );
+      expect(find.text('2 games'), findsOneWidget);
       expect(find.text('0 playing'), findsOneWidget);
       await tester.tap(find.text('Playing now'));
       await tester.pumpAndSettle();
+      expect(find.text('1 game'), findsOneWidget);
       expect(find.text('Kart'), findsNothing);
       expect(find.text('3 playing'), findsOneWidget);
       await tester.tap(find.text('Race'));
@@ -370,6 +383,7 @@ void main() {
     );
     await tester.pumpWidget(
       MaterialApp(
+        localizationsDelegates: FluxerLocalizations.localizationsDelegates,
         home: Scaffold(
           body: CommunityCalendar(
             events: [event('Kart', 0), event('Race', 2)],

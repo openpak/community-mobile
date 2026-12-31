@@ -1,0 +1,1 @@
+De kalender, spellen en lobby’s ondersteunen nu 11 talen. De pijlen voor de maand blijven op kleine schermen op dezelfde regel staan.

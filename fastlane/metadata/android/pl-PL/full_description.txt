@@ -1,0 +1,1 @@
+Zaloguj się przez OpenPak, aby wysyłać prywatne wiadomości, dołączać do kanałów społeczności, przeglądać gry i sprawdzać kalendarz wydarzeń. Powiadomienia na Androidzie korzystają z dystrybutora UnifiedPush, takiego jak ntfy. Pomoc znajdziesz na stronie https://openpak.org/help.

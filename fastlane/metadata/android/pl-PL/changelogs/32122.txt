@@ -1,0 +1,1 @@
+OpenPak Community dla systemu Android z powiadomieniami UnifiedPush i linkami do pomocy OpenPak.

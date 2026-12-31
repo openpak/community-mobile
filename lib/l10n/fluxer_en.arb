@@ -29112,5 +29112,233 @@
   "favoriteItemsKeywordRestore": "Restore",
   "@favoriteItemsKeywordRestore": {
     "description": "Settings search synonym. Used to match this term when the user types it in the settings search bar."
+  },
+  "openPakAddToCalendar": "Add to calendar",
+  "openPakAllConsoles": "All consoles",
+  "openPakGameCount": "{count, plural, =0{0 games} one{{count} game} other{{count} games}}",
+  "@openPakGameCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "openPakLiveNow": "Live now",
+  "openPakCodeCopied": "{console} code copied",
+  "@openPakCodeCopied": {
+    "placeholders": {
+      "console": {
+        "type": "String"
+      }
+    }
+  },
+  "openPakShareReview": "Public · {game}\n\nReview the event link and write a new post. Chat and room details stay here.",
+  "@openPakShareReview": {
+    "placeholders": {
+      "game": {
+        "type": "String"
+      }
+    }
+  },
+  "openPakAllGames": "All games",
+  "openPakBackToDay": "Back to day",
+  "openPakBackToMonth": "Back to month",
+  "openPakBrowseOpenMaker": "Browse OpenMaker",
+  "openPakCalendar": "Calendar",
+  "openPakCancel": "Cancel",
+  "openPakChooseAReminderBeforeSavingSaved": "Choose a reminder before saving. Saved events won’t update if the schedule changes.",
+  "openPakClearSearch": "Clear search",
+  "openPakClose": "Close",
+  "openPakCopyLink": "Copy link",
+  "openPakCouldNotCopyTheCode": "Could not copy the code.",
+  "openPakCouldNotLoadGamesTryRefresh": "Could not load games. Try Refresh.",
+  "openPakCouldNotOpenACalendarApp": "Could not open a calendar app.",
+  "openPakCouldNotOpenTheEventPage": "Could not open the event page.",
+  "openPakCouldNotOpenVideoCheckYour": "Could not open video. Check your connection.",
+  "openPakCourseHistoryBrowseOnly": "Course history (browse only)",
+  "openPakCourseMakerTagOrID": "Course, maker, tag or ID",
+  "openPakCupResults": "Cup results",
+  "openPakDiscussions": "Discussions",
+  "openPakEnds": "Ends",
+  "openPakEventDetails": "Event details",
+  "openPakEventEnded": "Event ended",
+  "openPakFindAGameOrConsole": "Find a game or console",
+  "openPakGames": "Games",
+  "openPakHelpVideosPakka": "Help videos · Pakka",
+  "openPakHideDetails": "Hide details",
+  "openPakLinkCopied": "Link copied",
+  "openPakLocalTime": "Local time",
+  "openPakNextEvent": "Next event",
+  "openPakNextMonth": "Next month",
+  "openPakNoEventsOnThisDay": "No events on this day.",
+  "openPakNoFeatureListYet": "No feature list yet",
+  "openPakNoMatchingGames": "No matching games.",
+  "openPakNoMatchingGuides": "No matching guides.",
+  "openPakOpenComposer": "Open composer",
+  "openPakOpenDiscussion": "Open discussion",
+  "openPakOpenPakCommunitySignInIsUnavailable": "OpenPak Community sign-in is unavailable.",
+  "openPakPasteThisLinkIntoSubscribeBy": "Paste this link into Subscribe by URL in your calendar app. Changes appear when your app refreshes.",
+  "openPakPlayerCountsUnavailable": "Player counts unavailable.",
+  "openPakPlayingNow": "Playing now",
+  "openPakPreviousMonth": "Previous month",
+  "openPakRefresh": "Refresh",
+  "openPakScheduleUnavailableOrOutOfDate": "Schedule unavailable or out of date. Retry",
+  "openPakSearchOpenMaker": "Search OpenMaker",
+  "openPakSearchGuides": "Search guides",
+  "openPakSelectTheLinkAndCopyIt": "Select the link and copy it manually.",
+  "openPakShareToOpenVerse": "Share to OpenVerse",
+  "openPakShowDiscussions": "Show discussions",
+  "openPakStageRotation": "Stage rotation",
+  "openPakStarts": "Starts",
+  "openPakSubscribe": "Subscribe",
+  "openPakToday": "Today",
+  "openPakUseYourOpenPakAccountToFind": "Use your OpenPak account to find friends and join the conversation.",
+  "openPakPlaying": "{count} playing",
+  "@openPakPlaying": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "openPakLocalEvents": "Local time · {count, plural, =0{0 events} one{{count} event} other{{count} events}}",
+  "@openPakLocalEvents": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "openPakDayEvents": "{date}, {count, plural, =0{0 events} one{{count} event} other{{count} events}}",
+  "@openPakDayEvents": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "openPakCupResultsUrl": "Open {url} for cup results.",
+  "@openPakCupResultsUrl": {
+    "placeholders": {
+      "url": {
+        "type": "String"
+      }
+    }
+  },
+  "openPakCopyCode": "Copy {console} code",
+  "@openPakCopyCode": {
+    "placeholders": {
+      "console": {
+        "type": "String"
+      }
+    }
+  },
+  "openPakSubscribeTo": "Subscribe to {game}",
+  "@openPakSubscribeTo": {
+    "placeholders": {
+      "game": {
+        "type": "String"
+      }
+    }
+  },
+  "openPakViewCup": "View {edition} cup on OpenKart",
+  "@openPakViewCup": {
+    "placeholders": {
+      "edition": {
+        "type": "String"
+      }
+    }
+  },
+  "openPakFeatureCount": "Supported features · {count} of {total}",
+  "@openPakFeatureCount": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "openPakBrowserLink": "Open in a browser: {url}",
+  "@openPakBrowserLink": {
+    "placeholders": {
+      "url": {
+        "type": "String"
+      }
+    }
+  },
+  "openPakShowCalendar": "Show calendar",
+  "openPakShowGames": "Show games",
+  "openPakReminders": "15-minute reminders",
+  "openPakViewSchedule": "View OpenSplat schedule",
+  "openPakStatusLive": "Live",
+  "openPakStatusBeta": "Beta",
+  "openPakDiscussionLabel": "Discussion",
+  "openPakLobbyRetrying": "Sessions unavailable. Retrying shortly…",
+  "openPakLobbyConnected": "Connected players",
+  "openPakLobbySessions": "Game sessions",
+  "openPakLobbySeats": "Seats taken",
+  "openPakLobbyServers": "Servers responding",
+  "openPakLobbyTitle": "Game lobbies",
+  "openPakLobbyChecked": "Checked {time}",
+  "@openPakLobbyChecked": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "openPakLobbyPending": "Some servers haven’t reported yet. More sessions may be available.",
+  "openPakLobbySearch": "Find a game",
+  "openPakLobbyAvailable": "Open seats only",
+  "openPakLobbyFriends": "With friends",
+  "openPakLobbyPublic": "Public only",
+  "openPakLobbyClear": "Clear filters",
+  "openPakLobbyUnavailable": "Sessions unavailable",
+  "openPakLobbyNone": "No sessions reported",
+  "openPakLobbyNoMatch": "No matching sessions",
+  "openPakLobbyFull": "Full",
+  "openPakLobbyOne": "1 open seat",
+  "openPakLobbyMany": "{count} open seats",
+  "@openPakLobbyMany": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "openPakLobbyPrivateCount": "Private · {count} of {total} players",
+  "@openPakLobbyPrivateCount": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "openPakLobbyPublicCount": "Public · {count} of {total} players",
+  "@openPakLobbyPublicCount": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "openPakLobbyPlaying": "Friends playing ({count})",
+  "@openPakLobbyPlaying": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
   }
 }

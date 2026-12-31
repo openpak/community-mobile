@@ -74,9 +74,11 @@ class _LibraryState extends State<GameLibrary> {
                     children: [
                       Expanded(
                         child: TextField(
-                          decoration: const InputDecoration(
+                          decoration: InputDecoration(
                             prefixIcon: Icon(Icons.search),
-                            hintText: 'Find a game or console',
+                            hintText: FluxerLocalizations.of(
+                              context,
+                            ).openPakFindAGameOrConsole,
                             border: OutlineInputBorder(),
                             isDense: true,
                           ),
@@ -85,7 +87,7 @@ class _LibraryState extends State<GameLibrary> {
                         ),
                       ),
                       IconButton(
-                        tooltip: 'Refresh',
+                        tooltip: FluxerLocalizations.of(context).openPakRefresh,
                         onPressed: widget.busy ? null : widget.refresh,
                         icon: const Icon(Icons.refresh),
                       ),
@@ -97,7 +99,9 @@ class _LibraryState extends State<GameLibrary> {
                     child: Row(
                       children: [
                         FilterChip(
-                          label: const Text('Playing now'),
+                          label: Text(
+                            FluxerLocalizations.of(context).openPakPlayingNow,
+                          ),
                           selected: active,
                           onSelected: (v) => change(() => active = v),
                         ),
@@ -106,7 +110,12 @@ class _LibraryState extends State<GameLibrary> {
                             padding: const EdgeInsets.only(left: 8),
                             child: ChoiceChip(
                               showCheckmark: false,
-                              label: Text(item ?? 'All consoles'),
+                              label: Text(
+                                item ??
+                                    FluxerLocalizations.of(
+                                      context,
+                                    ).openPakAllConsoles,
+                              ),
                               selected: selected == item,
                               onSelected: (_) => change(() => console = item),
                             ),
@@ -116,13 +125,17 @@ class _LibraryState extends State<GameLibrary> {
                   ),
                   const SizedBox(height: 12),
                   Text(
-                    '${visible.length} games',
+                    FluxerLocalizations.of(
+                      context,
+                    ).openPakGameCount(visible.length),
                     style: theme.textTheme.titleMedium,
                   ),
                   if (widget.busy) const LinearProgressIndicator(),
                   if (widget.error != null) Text(widget.error!),
                   if (!widget.busy && visible.isEmpty && widget.error == null)
-                    const Text('No matching games.'),
+                    Text(
+                      FluxerLocalizations.of(context).openPakNoMatchingGames,
+                    ),
                 ],
               ),
             ),
@@ -178,7 +191,13 @@ class _LibraryState extends State<GameLibrary> {
                                         ),
                                       ),
                                       Text(
-                                        game.status,
+                                        game.status == 'Live'
+                                            ? FluxerLocalizations.of(
+                                                context,
+                                              ).openPakStatusLive
+                                            : FluxerLocalizations.of(
+                                                context,
+                                              ).openPakStatusBeta,
                                         style: theme.textTheme.labelMedium
                                             ?.copyWith(
                                               color: game.status == 'Live'
@@ -241,16 +260,18 @@ class _Playing extends StatelessWidget {
         const SizedBox(width: 5),
         Expanded(
           child: Text(
-            '$n playing',
+            FluxerLocalizations.of(context).openPakPlaying(n.toString()),
             maxLines: 1,
             overflow: TextOverflow.ellipsis,
             style: TextStyle(fontSize: 12, color: colors.onSurfaceVariant),
           ),
         ),
         if (discussion)
-          const Icon(
+          Icon(
             Icons.forum_outlined,
-            semanticLabel: 'Discussion',
+            semanticLabel: FluxerLocalizations.of(
+              context,
+            ).openPakDiscussionLabel,
             size: 16,
           ),
       ],
@@ -374,8 +395,10 @@ class _CoursesState extends State<_Courses> {
         const SizedBox(height: 16),
         TextField(
           maxLength: 100,
-          decoration: const InputDecoration(
-            labelText: 'Course, maker, tag or ID',
+          decoration: InputDecoration(
+            labelText: FluxerLocalizations.of(
+              context,
+            ).openPakCourseMakerTagOrID,
             counterText: '',
           ),
           textInputAction: TextInputAction.search,
@@ -388,15 +411,24 @@ class _CoursesState extends State<_Courses> {
         TextButton(
           onPressed: () => open(url),
           child: Text(
-            query.trim().isEmpty ? 'Browse OpenMaker' : 'Search OpenMaker',
+            query.trim().isEmpty
+                ? FluxerLocalizations.of(context).openPakBrowseOpenMaker
+                : FluxerLocalizations.of(context).openPakSearchOpenMaker,
           ),
         ),
         if (widget.game.console == 'Wii U')
           TextButton(
             onPressed: () => open(Uri.https('maker.openpak.org', '/history')),
-            child: const Text('Course history (browse only)'),
+            child: Text(
+              FluxerLocalizations.of(context).openPakCourseHistoryBrowseOnly,
+            ),
           ),
-        if (fallback != null) SelectableText('Open in a browser: $fallback'),
+        if (fallback != null)
+          SelectableText(
+            FluxerLocalizations.of(
+              context,
+            ).openPakBrowserLink(fallback.toString()),
+          ),
       ],
     );
   }
@@ -434,7 +466,7 @@ class _GameDetails extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-                    '${game.console}  ·  ${game.status}',
+                    '${game.console}  ·  ${game.status == 'Live' ? FluxerLocalizations.of(context).openPakStatusLive : FluxerLocalizations.of(context).openPakStatusBeta}',
                     style: theme.textTheme.labelLarge,
                   ),
                   Text(game.name, style: theme.textTheme.headlineSmall),
@@ -447,14 +479,21 @@ class _GameDetails extends StatelessWidget {
                       child: FilledButton.icon(
                         onPressed: discuss,
                         icon: const Icon(Icons.forum_outlined),
-                        label: const Text('Open discussion'),
+                        label: Text(
+                          FluxerLocalizations.of(context).openPakOpenDiscussion,
+                        ),
                       ),
                     ),
                   const SizedBox(height: 18),
                   Text(
                     game.total == 0
-                        ? 'No feature list yet'
-                        : 'Supported features · ${game.features.length} of ${game.total}',
+                        ? FluxerLocalizations.of(
+                            context,
+                          ).openPakNoFeatureListYet
+                        : FluxerLocalizations.of(context).openPakFeatureCount(
+                            game.features.length.toString(),
+                            game.total.toString(),
+                          ),
                     style: theme.textTheme.titleMedium,
                   ),
                   for (final feature in game.features)

@@ -42,6 +42,18 @@ Run `flutter test test/features/settings/openpak_links_test.dart` for the
 settings links. The open Android build uses UnifiedPush. A distributor must
 be installed for background alerts.
 
+## Community language checks
+
+After generating localizations, run the board tests with a single worker.
+
+```sh
+flutter test -j1 test/features/forum/community_boards_test.dart test/features/forum/community_event_details_test.dart test/features/forum/openpak_language_test.dart test/features/chat/lobby_dashboard_test.dart
+```
+
+Check one and multiple games after filtering. Keep both month arrows on the
+same row when the localized month wraps. Check live event labels, the public
+sharing preview and the copy confirmation without publishing a post.
+
 ## Attribution
 
 Based on Fluxer Flutter stable 788a0da91f6743b3cb5c0efe364731b84b8faace,

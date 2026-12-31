@@ -1,0 +1,1 @@
+Calendario, giochi e lobby ora supportano 11 lingue. Le frecce del mese restano sulla stessa riga anche sugli schermi piccoli.
