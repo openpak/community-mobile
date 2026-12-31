@@ -24261,6 +24261,32 @@ class FluxerLocalizationsRu extends FluxerLocalizations {
   String get openPakAllConsoles => 'Все консоли';
 
   @override
+  String openPakGameCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count игр',
+      few: '$count игры',
+      one: '$count игра',
+      zero: '0 игр',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get openPakLiveNow => 'Сейчас в эфире';
+
+  @override
+  String openPakCodeCopied(String console) {
+    return 'Код для $console скопирован';
+  }
+
+  @override
+  String openPakShareReview(String game) {
+    return 'Публично · $game\n\nПроверьте ссылку на событие и напишите новую публикацию. Данные чата и комнаты останутся здесь.';
+  }
+
+  @override
   String get openPakAllGames => 'Все игры';
 
   @override
@@ -24574,4 +24600,15 @@ class FluxerLocalizationsRu extends FluxerLocalizations {
   String openPakLobbyPlaying(String count) {
     return 'Друзья играют ($count)';
   }
+
+  @override
+  String get openPakMessagePreviews => 'Предпросмотр сообщений';
+
+  @override
+  String get openPakMessagePreviewsHint =>
+      'Показывать имена, текст и изображения в уведомлениях Android для всех аккаунтов на этом устройстве. При отключении текущие уведомления удаляются, а быстрые ответы скрываются.';
+
+  @override
+  String get openPakMessagePreviewsError =>
+      'Не удалось завершить обновление уведомлений. Проверьте эту настройку и смахните старые уведомления.';
 }

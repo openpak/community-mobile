@@ -22902,6 +22902,24 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
   String get openPakAllConsoles => '모든 콘솔';
 
   @override
+  String openPakGameCount(int count) {
+    return '게임 $count개';
+  }
+
+  @override
+  String get openPakLiveNow => '진행 중';
+
+  @override
+  String openPakCodeCopied(String console) {
+    return '$console 코드를 복사했습니다';
+  }
+
+  @override
+  String openPakShareReview(String game) {
+    return '공개 · $game\n\n이벤트 링크를 확인하고 새 게시물을 작성하세요. 채팅 및 방 정보는 공유되지 않습니다.';
+  }
+
+  @override
   String get openPakAllGames => '모든 게임';
 
   @override
@@ -23209,4 +23227,15 @@ class FluxerLocalizationsKo extends FluxerLocalizations {
   String openPakLobbyPlaying(String count) {
     return '플레이 중인 친구 ($count)';
   }
+
+  @override
+  String get openPakMessagePreviews => '메시지 미리보기';
+
+  @override
+  String get openPakMessagePreviewsHint =>
+      '이 기기의 모든 계정에 대한 Android 알림에 이름, 텍스트, 이미지를 표시합니다. 이 설정을 끄면 현재 알림이 삭제되고 빠른 답장이 숨겨집니다.';
+
+  @override
+  String get openPakMessagePreviewsError =>
+      '알림 업데이트를 완료하지 못했습니다. 이 설정을 확인하고 이전 알림을 지워 주세요.';
 }

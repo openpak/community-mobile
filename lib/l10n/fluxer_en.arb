@@ -29340,5 +29340,17 @@
         "type": "String"
       }
     }
+  },
+  "openPakMessagePreviews": "Message previews",
+  "openPakMessagePreviewsHint": "Show names, text and images in Android notifications for all accounts on this device. Turning this off clears current alerts and hides quick replies.",
+  "openPakMessagePreviewsError": "Could not finish updating notifications. Check this setting and dismiss any old alerts.",
+  "@openPakMessagePreviews": {
+    "description": "Android message preview switch label"
+  },
+  "@openPakMessagePreviewsHint": {
+    "description": "Explain device-wide visibility and what happens when previews are disabled"
+  },
+  "@openPakMessagePreviewsError": {
+    "description": "Recovery steps after a failed notification settings change"
   }
 }

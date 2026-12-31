@@ -54,6 +54,18 @@ Check one and multiple games after filtering. Keep both month arrows on the
 same row when the localized month wraps. Check live event labels, the public
 sharing preview and the copy confirmation without publishing a post.
 
+Check the Android message preview switch, its device-wide privacy notice
+and its error text in the same eleven languages. Run the notification tests
+with a single worker after generating the translations.
+
+```sh
+flutter test -j1 test/core/push/openpak_preview_test.dart test/core/push/notification_tap_account_test.dart test/core/push/unified_push_account_index_test.dart
+```
+
+With a test account, check that a private alert opens the intended message
+without including its text in the tap payload. Repeat with previews enabled.
+After signing out, a delayed alert for that account should stay silent.
+
 ## Attribution
 
 Based on Fluxer Flutter stable 788a0da91f6743b3cb5c0efe364731b84b8faace,

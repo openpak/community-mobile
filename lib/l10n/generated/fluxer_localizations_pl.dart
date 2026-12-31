@@ -24233,6 +24233,32 @@ class FluxerLocalizationsPl extends FluxerLocalizations {
   String get openPakAllConsoles => 'Wszystkie konsole';
 
   @override
+  String openPakGameCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count gier',
+      few: '$count gry',
+      one: '$count gra',
+      zero: '0 gier',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get openPakLiveNow => 'Na żywo';
+
+  @override
+  String openPakCodeCopied(String console) {
+    return 'Skopiowano kod dla $console';
+  }
+
+  @override
+  String openPakShareReview(String game) {
+    return 'Publiczne · $game\n\nSprawdź link do wydarzenia i napisz nowy post. Szczegóły czatu i pokoju pozostaną tutaj.';
+  }
+
+  @override
   String get openPakAllGames => 'Wszystkie gry';
 
   @override
@@ -24562,4 +24588,15 @@ class FluxerLocalizationsPl extends FluxerLocalizations {
   String openPakLobbyPlaying(String count) {
     return 'Znajomi w grze ($count)';
   }
+
+  @override
+  String get openPakMessagePreviews => 'Podgląd wiadomości';
+
+  @override
+  String get openPakMessagePreviewsHint =>
+      'Pokazuj nazwy, tekst i obrazy w powiadomieniach Androida dla wszystkich kont na tym urządzeniu. Wyłączenie tej opcji usuwa bieżące powiadomienia i ukrywa szybkie odpowiedzi.';
+
+  @override
+  String get openPakMessagePreviewsError =>
+      'Nie udało się dokończyć aktualizacji powiadomień. Sprawdź to ustawienie i usuń stare powiadomienia.';
 }

@@ -24137,6 +24137,31 @@ class FluxerLocalizationsDe extends FluxerLocalizations {
   String get openPakAllConsoles => 'Alle Konsolen';
 
   @override
+  String openPakGameCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count Spiele',
+      one: '$count Spiel',
+      zero: '0 Spiele',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get openPakLiveNow => 'Jetzt live';
+
+  @override
+  String openPakCodeCopied(String console) {
+    return 'Code für $console kopiert';
+  }
+
+  @override
+  String openPakShareReview(String game) {
+    return 'Öffentlich · $game\n\nPrüfe den Link zur Veranstaltung und schreibe einen neuen Beitrag. Chat- und Raumdetails bleiben hier.';
+  }
+
+  @override
   String get openPakAllGames => 'Alle Spiele';
 
   @override
@@ -24462,4 +24487,15 @@ class FluxerLocalizationsDe extends FluxerLocalizations {
   String openPakLobbyPlaying(String count) {
     return 'Freunde spielen ($count)';
   }
+
+  @override
+  String get openPakMessagePreviews => 'Nachrichtenvorschau';
+
+  @override
+  String get openPakMessagePreviewsHint =>
+      'Namen, Text und Bilder in Android-Benachrichtigungen für alle Konten auf diesem Gerät anzeigen. Beim Ausschalten werden aktuelle Benachrichtigungen gelöscht und Schnellantworten ausgeblendet.';
+
+  @override
+  String get openPakMessagePreviewsError =>
+      'Die Benachrichtigungen konnten nicht vollständig aktualisiert werden. Prüfe diese Einstellung und entferne alte Benachrichtigungen.';
 }

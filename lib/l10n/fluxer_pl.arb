@@ -21566,5 +21566,8 @@
   "openPakLobbyMany": "Wolne miejsca: {count}",
   "openPakLobbyPrivateCount": "Prywatne · {count} z {total} graczy",
   "openPakLobbyPublicCount": "Publiczne · {count} z {total} graczy",
-  "openPakLobbyPlaying": "Znajomi w grze ({count})"
+  "openPakLobbyPlaying": "Znajomi w grze ({count})",
+  "openPakMessagePreviews": "Podgląd wiadomości",
+  "openPakMessagePreviewsHint": "Pokazuj nazwy, tekst i obrazy w powiadomieniach Androida dla wszystkich kont na tym urządzeniu. Wyłączenie tej opcji usuwa bieżące powiadomienia i ukrywa szybkie odpowiedzi.",
+  "openPakMessagePreviewsError": "Nie udało się dokończyć aktualizacji powiadomień. Sprawdź to ustawienie i usuń stare powiadomienia."
 }

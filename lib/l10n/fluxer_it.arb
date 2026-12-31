@@ -21566,5 +21566,8 @@
   "openPakLobbyMany": "{count} posti liberi",
   "openPakLobbyPrivateCount": "Privata · {count} di {total} giocatori",
   "openPakLobbyPublicCount": "Pubblica · {count} di {total} giocatori",
-  "openPakLobbyPlaying": "Amici in gioco ({count})"
+  "openPakLobbyPlaying": "Amici in gioco ({count})",
+  "openPakMessagePreviews": "Anteprime dei messaggi",
+  "openPakMessagePreviewsHint": "Mostra nomi, testo e immagini nelle notifiche Android di tutti gli account su questo dispositivo. Se disattivi questa opzione, le notifiche attuali vengono cancellate e le risposte rapide nascoste.",
+  "openPakMessagePreviewsError": "Impossibile completare l’aggiornamento delle notifiche. Controlla questa impostazione e rimuovi le vecchie notifiche."
 }

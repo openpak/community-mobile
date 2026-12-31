@@ -21566,5 +21566,8 @@
   "openPakLobbyMany": "空き枠 {count}",
   "openPakLobbyPrivateCount": "プライベート · {count} / {total} 人",
   "openPakLobbyPublicCount": "公開 · {count} / {total} 人",
-  "openPakLobbyPlaying": "プレイ中のフレンド ({count})"
+  "openPakLobbyPlaying": "プレイ中のフレンド ({count})",
+  "openPakMessagePreviews": "メッセージのプレビュー",
+  "openPakMessagePreviewsHint": "この端末のすべてのアカウントの Android 通知に名前、テキスト、画像を表示します。オフにすると、現在の通知が消去され、クイック返信が非表示になります。",
+  "openPakMessagePreviewsError": "通知の更新を完了できませんでした。この設定を確認し、古い通知を消去してください。"
 }

@@ -22916,6 +22916,24 @@ class FluxerLocalizationsJa extends FluxerLocalizations {
   String get openPakAllConsoles => 'すべてのゲーム機';
 
   @override
+  String openPakGameCount(int count) {
+    return 'ゲーム $count 件';
+  }
+
+  @override
+  String get openPakLiveNow => '開催中';
+
+  @override
+  String openPakCodeCopied(String console) {
+    return '$console のコードをコピーしました';
+  }
+
+  @override
+  String openPakShareReview(String game) {
+    return '公開 · $game\n\nイベントのリンクを確認して、新しい投稿を書いてください。チャットやルームの詳細は共有されません。';
+  }
+
+  @override
   String get openPakAllGames => 'すべてのゲーム';
 
   @override
@@ -23220,4 +23238,15 @@ class FluxerLocalizationsJa extends FluxerLocalizations {
   String openPakLobbyPlaying(String count) {
     return 'プレイ中のフレンド ($count)';
   }
+
+  @override
+  String get openPakMessagePreviews => 'メッセージのプレビュー';
+
+  @override
+  String get openPakMessagePreviewsHint =>
+      'この端末のすべてのアカウントの Android 通知に名前、テキスト、画像を表示します。オフにすると、現在の通知が消去され、クイック返信が非表示になります。';
+
+  @override
+  String get openPakMessagePreviewsError =>
+      '通知の更新を完了できませんでした。この設定を確認し、古い通知を消去してください。';
 }

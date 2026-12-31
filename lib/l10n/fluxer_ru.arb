@@ -21566,5 +21566,8 @@
   "openPakLobbyMany": "Свободных мест: {count}",
   "openPakLobbyPrivateCount": "Приватная · {count} из {total} игроков",
   "openPakLobbyPublicCount": "Публичная · {count} из {total} игроков",
-  "openPakLobbyPlaying": "Друзья играют ({count})"
+  "openPakLobbyPlaying": "Друзья играют ({count})",
+  "openPakMessagePreviews": "Предпросмотр сообщений",
+  "openPakMessagePreviewsHint": "Показывать имена, текст и изображения в уведомлениях Android для всех аккаунтов на этом устройстве. При отключении текущие уведомления удаляются, а быстрые ответы скрываются.",
+  "openPakMessagePreviewsError": "Не удалось завершить обновление уведомлений. Проверьте эту настройку и смахните старые уведомления."
 }

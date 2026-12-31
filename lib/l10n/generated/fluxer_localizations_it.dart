@@ -24057,6 +24057,31 @@ class FluxerLocalizationsIt extends FluxerLocalizations {
   String get openPakAllConsoles => 'Tutte le console';
 
   @override
+  String openPakGameCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count giochi',
+      one: '$count gioco',
+      zero: '0 giochi',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get openPakLiveNow => 'In diretta';
+
+  @override
+  String openPakCodeCopied(String console) {
+    return 'Codice per $console copiato';
+  }
+
+  @override
+  String openPakShareReview(String game) {
+    return 'Pubblico · $game\n\nControlla il link dell’evento e scrivi un nuovo post. I dettagli della chat e della stanza rimangono qui.';
+  }
+
+  @override
   String get openPakAllGames => 'Tutti i giochi';
 
   @override
@@ -24384,4 +24409,15 @@ class FluxerLocalizationsIt extends FluxerLocalizations {
   String openPakLobbyPlaying(String count) {
     return 'Amici in gioco ($count)';
   }
+
+  @override
+  String get openPakMessagePreviews => 'Anteprime dei messaggi';
+
+  @override
+  String get openPakMessagePreviewsHint =>
+      'Mostra nomi, testo e immagini nelle notifiche Android di tutti gli account su questo dispositivo. Se disattivi questa opzione, le notifiche attuali vengono cancellate e le risposte rapide nascoste.';
+
+  @override
+  String get openPakMessagePreviewsError =>
+      'Impossibile completare l’aggiornamento delle notifiche. Controlla questa impostazione e rimuovi le vecchie notifiche.';
 }

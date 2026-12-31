@@ -24131,6 +24131,31 @@ class FluxerLocalizationsEs extends FluxerLocalizations {
   String get openPakAllConsoles => 'Todas las consolas';
 
   @override
+  String openPakGameCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count juegos',
+      one: '$count juego',
+      zero: '0 juegos',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get openPakLiveNow => 'En directo';
+
+  @override
+  String openPakCodeCopied(String console) {
+    return 'Código de $console copiado';
+  }
+
+  @override
+  String openPakShareReview(String game) {
+    return 'Público · $game\n\nRevisa el enlace del evento y escribe una nueva publicación. Los detalles del chat y de la sala se quedan aquí.';
+  }
+
+  @override
   String get openPakAllGames => 'Todos los juegos';
 
   @override
@@ -24458,6 +24483,17 @@ class FluxerLocalizationsEs extends FluxerLocalizations {
   String openPakLobbyPlaying(String count) {
     return 'Amigos jugando ($count)';
   }
+
+  @override
+  String get openPakMessagePreviews => 'Vista previa de mensajes';
+
+  @override
+  String get openPakMessagePreviewsHint =>
+      'Muestra nombres, texto e imágenes en las notificaciones de Android de todas las cuentas de este dispositivo. Al desactivar esta opción, se borran los avisos actuales y se ocultan las respuestas rápidas.';
+
+  @override
+  String get openPakMessagePreviewsError =>
+      'No se pudieron actualizar todas las notificaciones. Comprueba este ajuste y descarta los avisos anteriores.';
 }
 
 /// The translations for Spanish Castilian, as used in Latin America and the Caribbean (`es_419`).

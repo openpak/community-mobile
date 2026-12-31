@@ -24047,6 +24047,31 @@ class FluxerLocalizationsPt extends FluxerLocalizations {
   String get openPakAllConsoles => 'Todas as consolas';
 
   @override
+  String openPakGameCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count jogos',
+      one: '$count jogo',
+      zero: '0 jogos',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get openPakLiveNow => 'Em direto';
+
+  @override
+  String openPakCodeCopied(String console) {
+    return 'Código de $console copiado';
+  }
+
+  @override
+  String openPakShareReview(String game) {
+    return 'Público · $game\n\nConfirma a ligação do evento e escreve uma nova publicação. Os detalhes da conversa e da sala ficam aqui.';
+  }
+
+  @override
   String get openPakAllGames => 'Todos os jogos';
 
   @override
@@ -24374,6 +24399,17 @@ class FluxerLocalizationsPt extends FluxerLocalizations {
   String openPakLobbyPlaying(String count) {
     return 'Amigos a jogar ($count)';
   }
+
+  @override
+  String get openPakMessagePreviews => 'Pré-visualização de mensagens';
+
+  @override
+  String get openPakMessagePreviewsHint =>
+      'Mostra nomes, texto e imagens nas notificações do Android de todas as contas neste dispositivo. Ao desativar esta opção, as notificações atuais são apagadas e as respostas rápidas ficam ocultas.';
+
+  @override
+  String get openPakMessagePreviewsError =>
+      'Não foi possível concluir a atualização das notificações. Verifica esta definição e dispensa as notificações antigas.';
 }
 
 /// The translations for Portuguese, as used in Brazil (`pt_BR`).

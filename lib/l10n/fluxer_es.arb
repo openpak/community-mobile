@@ -21565,5 +21565,8 @@
   "openPakLobbyMany": "{count} plazas libres",
   "openPakLobbyPrivateCount": "Privada · {count} de {total} jugadores",
   "openPakLobbyPublicCount": "Pública · {count} de {total} jugadores",
-  "openPakLobbyPlaying": "Amigos jugando ({count})"
+  "openPakLobbyPlaying": "Amigos jugando ({count})",
+  "openPakMessagePreviews": "Vista previa de mensajes",
+  "openPakMessagePreviewsHint": "Muestra nombres, texto e imágenes en las notificaciones de Android de todas las cuentas de este dispositivo. Al desactivar esta opción, se borran los avisos actuales y se ocultan las respuestas rápidas.",
+  "openPakMessagePreviewsError": "No se pudieron actualizar todas las notificaciones. Comprueba este ajuste y descarta los avisos anteriores."
 }

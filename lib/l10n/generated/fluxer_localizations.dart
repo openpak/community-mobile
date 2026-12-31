@@ -37810,6 +37810,30 @@ abstract class FluxerLocalizations {
   /// **'All consoles'**
   String get openPakAllConsoles;
 
+  /// No description provided for @openPakGameCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =0{0 games} one{{count} game} other{{count} games}}'**
+  String openPakGameCount(int count);
+
+  /// No description provided for @openPakLiveNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Live now'**
+  String get openPakLiveNow;
+
+  /// No description provided for @openPakCodeCopied.
+  ///
+  /// In en, this message translates to:
+  /// **'{console} code copied'**
+  String openPakCodeCopied(String console);
+
+  /// No description provided for @openPakShareReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Public · {game}\n\nReview the event link and write a new post. Chat and room details stay here.'**
+  String openPakShareReview(String game);
+
   /// No description provided for @openPakAllGames.
   ///
   /// In en, this message translates to:
@@ -38355,6 +38379,24 @@ abstract class FluxerLocalizations {
   /// In en, this message translates to:
   /// **'Friends playing ({count})'**
   String openPakLobbyPlaying(String count);
+
+  /// Android message preview switch label
+  ///
+  /// In en, this message translates to:
+  /// **'Message previews'**
+  String get openPakMessagePreviews;
+
+  /// Explain device-wide visibility and what happens when previews are disabled
+  ///
+  /// In en, this message translates to:
+  /// **'Show names, text and images in Android notifications for all accounts on this device. Turning this off clears current alerts and hides quick replies.'**
+  String get openPakMessagePreviewsHint;
+
+  /// Recovery steps after a failed notification settings change
+  ///
+  /// In en, this message translates to:
+  /// **'Could not finish updating notifications. Check this setting and dismiss any old alerts.'**
+  String get openPakMessagePreviewsError;
 }
 
 class _FluxerLocalizationsDelegate

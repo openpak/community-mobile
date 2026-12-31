@@ -21583,5 +21583,8 @@
   "openPakLobbyMany": "{count} vrije plekken",
   "openPakLobbyPrivateCount": "Privé · {count} van {total} spelers",
   "openPakLobbyPublicCount": "Openbaar · {count} van {total} spelers",
-  "openPakLobbyPlaying": "Vrienden aan het spelen ({count})"
+  "openPakLobbyPlaying": "Vrienden aan het spelen ({count})",
+  "openPakMessagePreviews": "Berichtvoorbeelden",
+  "openPakMessagePreviewsHint": "Toon namen, tekst en afbeeldingen in Android-meldingen voor alle accounts op dit apparaat. Als je dit uitschakelt, worden huidige meldingen gewist en snelle antwoorden verborgen.",
+  "openPakMessagePreviewsError": "Het bijwerken van meldingen is niet voltooid. Controleer deze instelling en verwijder oude meldingen."
 }

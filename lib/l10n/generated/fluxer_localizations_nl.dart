@@ -24016,6 +24016,31 @@ class FluxerLocalizationsNl extends FluxerLocalizations {
   String get openPakAllConsoles => 'Alle consoles';
 
   @override
+  String openPakGameCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count spellen',
+      one: '$count spel',
+      zero: '0 spellen',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get openPakLiveNow => 'Nu live';
+
+  @override
+  String openPakCodeCopied(String console) {
+    return 'Code voor $console gekopieerd';
+  }
+
+  @override
+  String openPakShareReview(String game) {
+    return 'Openbaar · $game\n\nControleer de link naar het evenement en schrijf een nieuw bericht. Chat- en kamergegevens blijven hier.';
+  }
+
+  @override
   String get openPakAllGames => 'Alle games';
 
   @override
@@ -24187,7 +24212,7 @@ class FluxerLocalizationsNl extends FluxerLocalizations {
 
   @override
   String openPakPlaying(String count) {
-    return '$count aan het spelen';
+    return '$count actief';
   }
 
   @override
@@ -24342,4 +24367,15 @@ class FluxerLocalizationsNl extends FluxerLocalizations {
   String openPakLobbyPlaying(String count) {
     return 'Vrienden aan het spelen ($count)';
   }
+
+  @override
+  String get openPakMessagePreviews => 'Berichtvoorbeelden';
+
+  @override
+  String get openPakMessagePreviewsHint =>
+      'Toon namen, tekst en afbeeldingen in Android-meldingen voor alle accounts op dit apparaat. Als je dit uitschakelt, worden huidige meldingen gewist en snelle antwoorden verborgen.';
+
+  @override
+  String get openPakMessagePreviewsError =>
+      'Het bijwerken van meldingen is niet voltooid. Controleer deze instelling en verwijder oude meldingen.';
 }

@@ -419,10 +419,10 @@ class _MessagePreviewsState extends State<_MessagePreviews> {
 
   @override
   Widget build(BuildContext context) => FluxerSettingsSwitchItem(
-    label: 'Message previews',
+    label: FluxerLocalizations.of(context).openPakMessagePreviews,
     description: _failed
-        ? 'Could not finish updating notifications. Check this setting and dismiss any old alerts.'
-        : 'Show names, text and images in Android notifications for all accounts on this device. Turning this off clears current alerts and hides quick replies.',
+        ? FluxerLocalizations.of(context).openPakMessagePreviewsError
+        : FluxerLocalizations.of(context).openPakMessagePreviewsHint,
     enabled: _enabled != null,
     value: _enabled ?? false,
     onChanged: (value) => unawaited(_save(value)),

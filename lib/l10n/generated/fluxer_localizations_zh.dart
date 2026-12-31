@@ -22720,6 +22720,31 @@ class FluxerLocalizationsZh extends FluxerLocalizations {
   String get openPakAllConsoles => 'All consoles';
 
   @override
+  String openPakGameCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count games',
+      one: '$count game',
+      zero: '0 games',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get openPakLiveNow => 'Live now';
+
+  @override
+  String openPakCodeCopied(String console) {
+    return '$console code copied';
+  }
+
+  @override
+  String openPakShareReview(String game) {
+    return 'Public · $game\n\nReview the event link and write a new post. Chat and room details stay here.';
+  }
+
+  @override
   String get openPakAllGames => 'All games';
 
   @override
@@ -23044,6 +23069,17 @@ class FluxerLocalizationsZh extends FluxerLocalizations {
   String openPakLobbyPlaying(String count) {
     return 'Friends playing ($count)';
   }
+
+  @override
+  String get openPakMessagePreviews => 'Message previews';
+
+  @override
+  String get openPakMessagePreviewsHint =>
+      'Show names, text and images in Android notifications for all accounts on this device. Turning this off clears current alerts and hides quick replies.';
+
+  @override
+  String get openPakMessagePreviewsError =>
+      'Could not finish updating notifications. Check this setting and dismiss any old alerts.';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hant`).

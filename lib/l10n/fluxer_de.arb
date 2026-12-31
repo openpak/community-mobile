@@ -21566,5 +21566,8 @@
   "openPakLobbyMany": "{count} freie Plätze",
   "openPakLobbyPrivateCount": "Privat · {count} von {total} Spielern",
   "openPakLobbyPublicCount": "Öffentlich · {count} von {total} Spielern",
-  "openPakLobbyPlaying": "Freunde spielen ({count})"
+  "openPakLobbyPlaying": "Freunde spielen ({count})",
+  "openPakMessagePreviews": "Nachrichtenvorschau",
+  "openPakMessagePreviewsHint": "Namen, Text und Bilder in Android-Benachrichtigungen für alle Konten auf diesem Gerät anzeigen. Beim Ausschalten werden aktuelle Benachrichtigungen gelöscht und Schnellantworten ausgeblendet.",
+  "openPakMessagePreviewsError": "Die Benachrichtigungen konnten nicht vollständig aktualisiert werden. Prüfe diese Einstellung und entferne alte Benachrichtigungen."
 }
