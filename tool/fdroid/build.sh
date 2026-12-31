@@ -44,6 +44,7 @@ flutter pub get
 bash tool/fdroid/livekit-source.sh
 python3 tool/fdroid/livekit-override.py
 python3 tool/fdroid/media-override.py
+cp tool/fdroid/android-libmpv.txt assets/licenses/android-libmpv.txt
 bash tool/fdroid/media-helper.sh
 flutter pub get --offline
 dart run build_runner build
@@ -69,5 +70,6 @@ fi
 
 "${BUILD_ARGS[@]}"
 python3 tool/fdroid/check-media.py build/app/outputs/flutter-apk/app-stableunifiedpush-release.apk
+python3 tool/check_support.py --apk build/app/outputs/flutter-apk/app-stableunifiedpush-release.apk
 
 echo "APK: build/app/outputs/flutter-apk/app-stableunifiedpush-release.apk"

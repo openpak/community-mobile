@@ -9,7 +9,7 @@ const List<String> kOAuth2Scopes = <String>[
 const int kMaxApplicationRedirectUris = 10;
 
 const String kApplicationDocsUrl = 'https://docs.openpak.org';
-const String kApplicationDocsDomain = 'fluxer.dev';
+final String kApplicationDocsDomain = Uri.parse(kApplicationDocsUrl).host;
 const String kExampleCallbackUrl = 'https://example.com/callback';
 
 String resolveOAuthAuthorizeOrigin({

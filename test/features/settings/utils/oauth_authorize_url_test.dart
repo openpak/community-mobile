@@ -3,6 +3,11 @@ import 'package:fluxer_app/features/settings/utils/oauth_authorize_url.dart';
 import 'package:fluxer_dart/constants.dart';
 
 void main() {
+  test('the application documentation label matches the OpenPak link', () {
+    expect(kApplicationDocsDomain, 'docs.openpak.org');
+    expect(Uri.parse(kApplicationDocsUrl).host, kApplicationDocsDomain);
+  });
+
   group('resolveOAuthAuthorizeOrigin', () {
     test('uses the web app URL', () {
       expect(

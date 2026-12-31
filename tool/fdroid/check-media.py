@@ -16,8 +16,18 @@ def check_media(apk: Path) -> None:
                 name = f"lib/{abi}/lib{library}.so"
                 if name not in files or not archive.getinfo(name).file_size:
                     raise ValueError(f"Missing playback library {name}")
-        if "assets/MediaKitAndroidHelper.LICENSE" not in files:
-            raise ValueError("Missing MediaKit Android helper license")
+        for name in (
+            "assets/MediaKitAndroidHelper.LICENSE",
+            "assets/licenses/mpv-android/LICENSE",
+            "assets/licenses/mpv-android/NOTICE",
+            "assets/licenses/mpv/LICENSE.GPL",
+            "assets/licenses/ffmpeg/COPYING.GPLv3",
+        ):
+            if name not in files or not archive.getinfo(name).file_size:
+                raise ValueError(f"Missing Android playback notice {name}")
+        notice = Path(__file__).with_name("android-libmpv.txt").read_bytes()
+        if archive.read("assets/flutter_assets/assets/licenses/android-libmpv.txt") != notice:
+            raise ValueError("Unexpected F-Droid playback notice")
         print("Verified MediaKit libraries for", ", ".join(sorted(abis)))
 
 

@@ -1,0 +1,16 @@
+Android playback in OpenPak Community for F-Droid
+
+This build uses dev.edde746:mpv-android:0.1.0 from Maven Central. The Android library is distributed under the GNU General Public License version 3. It includes mpv 0.41.0 and FFmpeg 8.0.1 built with GPL components enabled.
+
+Android library source and build scripts
+https://github.com/edde746/mpv-build/tree/bff757ecbb6087246e61ea3db41981d5d2420d4b
+
+Component versions and source references
+https://github.com/edde746/mpv-build/blob/bff757ecbb6087246e61ea3db41981d5d2420d4b/versions.json
+
+The APK contains the library's original notices and license texts in assets/licenses/, including mpv-android/NOTICE, mpv-android/LICENSE, mpv/LICENSE.GPL and ffmpeg/COPYING.GPLv3. Each component retains its own copyright and license terms.
+
+The MediaKit Android helper is built separately from source under the MIT License. Its license is included in assets/MediaKitAndroidHelper.LICENSE.
+https://github.com/media-kit/media-kit-android-helper/tree/42054e5d479f39ccbb0ae604862e2bcaf59b74c2
+
+For support or questions about this build, contact OpenPak at https://openpak.org/help.

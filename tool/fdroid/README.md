@@ -55,6 +55,14 @@ and APK scans separately. Review media playback dependencies before tagging. A c
 
 ### Android playback checks
 
+The catalogue build copies `tool/fdroid/android-libmpv.txt` into the
+Android license screen in the disposable checkout. Check the component
+versions against the AAR and the packaged libraries when updating mpv.
+Keep its original notices in the APK. Run
+`python3 tool/check_support.py --apk <apk>` to check compiled documentation
+labels and support links for every architecture.
+
+
 The Maven mpv package does not provide MediaKit's JNI bridge. The
 `media-helper.sh` step compiles that bridge from the pinned
 [MediaKit Android helper source](https://github.com/media-kit/media-kit-android-helper/tree/42054e5d479f39ccbb0ae604862e2bcaf59b74c2)
