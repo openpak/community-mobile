@@ -15,7 +15,7 @@ Repo: https://github.com/openpak/community-mobile.git
 Builds:
   - versionName: 2026.12.201
     versionCode: 3212
-    commit: 1191c7a9091feebf5f3058ebc32e133c1f8a62c6
+    commit: fdroid-community-v2026.12.201
     submodules: true
     sudo:
       - apt-get update
@@ -53,7 +53,7 @@ Builds:
     ndk: r28c
 
 AutoUpdateMode: Version
-UpdateCheckMode: Tags ^v\d+\.\d+\.\d+$
+UpdateCheckMode: Tags ^fdroid-community-v\d+\.\d+\.\d+$
 UpdateCheckData: tool/release/android_release_version.properties|versionCode=(\d+)|.|versionName=(.+)
 CurrentVersion: 2026.12.201
 CurrentVersionCode: 3212

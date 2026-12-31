@@ -67,3 +67,12 @@ The recipe runs `python3 tool/fdroid/check-media.py <apk>` to check the
 libraries for every packaged Flutter architecture. Test a real attachment
 through the Flutter player as well. If the bridge is missing, mpv can still
 decode on its own while MediaKit fails to resolve its Android files directory.
+
+## Catalogue updates
+
+Use a source-only tag such as `fdroid-community-v2026.12.201` after verifying the
+Android version name and code against the finished APK. Keep the listing,
+screenshots and versioned release notes under `fastlane/metadata/android/en-US`.
+Submit only `metadata/org.openpak.community.yml` to fdroiddata.
+Run `fdroid checkupdates --auto org.openpak.community` in a clean catalogue
+checkout and inspect the resulting recipe before requesting inclusion.
