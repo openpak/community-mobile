@@ -41,6 +41,14 @@ Builds:
       - ./rustup-init -y --profile minimal --default-toolchain 1.100.1
       - rm rustup-init
       - export PATH="$$flutter$$/bin:$HOME/.cargo/bin:$PATH"
+      - helper=$$flutter$$/packages/flutter_tools/gradle/src/main/kotlin/tasks/BaseFlutterTaskHelper.kt
+      - sed -i 's/args("assemble")/args("assemble", "--resource-pool-size=1")/' "$helper"
+      - grep -F 'args("assemble", "--resource-pool-size=1")' "$helper"
+      - sed -i 's/-Xmx8G/-Xmx2900m -XX:ActiveProcessorCount=2/;s/MaxMetaspaceSize=4G/MaxMetaspaceSize=1G/'
+        android/gradle.properties
+      - printf '%s\n' org.gradle.workers.max=1 kotlin.compiler.execution.strategy=in-process
+        org.gradle.parallel=false >> android/gradle.properties
+      - export CARGO_BUILD_JOBS=2
       - bash tool/fdroid/build.sh
     ndk: r28c
 

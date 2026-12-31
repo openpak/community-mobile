@@ -16,6 +16,19 @@ F-Droid requires every `rm` pattern to match. The checkout already
 excludes Windows binary libraries. The gateway directory comes from
 the submodule and must exist before source preparation.
 
+### Memory on build workers
+
+The catalogue recipe runs Flutter assembly with `--resource-pool-size=1`
+in the disposable Flutter 3.50.2 checkout. This serializes the Android
+architecture compilers. It also sets a single Gradle worker, compiles
+Kotlin in process and limits Cargo to two jobs. A universal APK built
+with a 9 GiB container limit. A single Gradle worker alone still allowed
+three concurrent `gen_snapshot` processes and exhausted that limit.
+The recipe checks the patched invocation. Review the Gradle helper
+when upgrading Flutter. Running `build.sh` alone skips these settings.
+
+### Native dependencies
+
 The SQLite hook compiles SQLite 3.54.0 for each target with the Android NDK.
 The source archive is pinned by SHA-256. For an offline build, cache the same
 archive at `.dart_tool/fdroid-sqlite/sqlite-amalgamation-3540000.zip` before
