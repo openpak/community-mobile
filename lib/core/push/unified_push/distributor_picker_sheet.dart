@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:fluxer_app/core/push/delivery/display.dart';
 import 'package:fluxer_app/core/push/services/unified_push_service.dart';
 import 'package:fluxer_app/core/push/unified_push/unified_push_functions.dart';
+import 'package:fluxer_app/core/push/unified_push/unified_push_mobile_device_registration.dart';
 import 'package:fluxer_app/core/theme/fluxer_theme_extension.dart';
 import 'package:fluxer_app/features/settings/providers/commerce/push_delivery_details_provider.dart';
 import 'package:fluxer_app/features/ui/bottom_sheet/fluxer_bottom_sheet.dart';
@@ -36,43 +37,81 @@ Future<void> showUnifiedPushDistributorPickerSheet(
       ? currentDistributor
       : null;
 
+  var busy = false;
+  var failed = false;
   await FluxerBottomSheet.show<void>(
     context,
     useRootNavigator: true,
     title: l10n.notificationsPushDeliveryDistributorSheetTitle,
     builder: (sheetContext, close) {
-      return FluxerRadioGroup<String>(
-        value: selected,
-        onChanged: (String value) async {
-          if (value == currentDistributor) {
-            close();
-            return;
+      return StatefulBuilder(
+        builder: (sheet, update) {
+          Future<void> connect(String value) async {
+            if (busy || !context.mounted) return;
+            update(() {
+              busy = true;
+              failed = false;
+            });
+            try {
+              if (value == selected) {
+                final refreshed = await ref
+                    .read(unifiedPushMobileDeviceRegistrationProvider.notifier)
+                    .retryDistributor(value);
+                if (!refreshed) throw StateError('Distributor unavailable');
+              } else {
+                await functions.saveDistributor(value);
+                for (final instance
+                    in UnifiedPushService.instance.distributorInstances) {
+                  await functions.registerApp(instance);
+                }
+              }
+              if (context.mounted) ref.invalidate(pushDeliveryDetailsProvider);
+              if (sheet.mounted) close();
+            } on Object {
+              if (sheet.mounted) {
+                update(() {
+                  busy = false;
+                  failed = true;
+                });
+              }
+            }
           }
-          await functions.saveDistributor(value);
-          for (final String instance
-              in UnifiedPushService.instance.distributorInstances) {
-            await functions.registerApp(instance);
-          }
-          if (context.mounted) {
-            ref.invalidate(pushDeliveryDetailsProvider);
-          }
-          if (sheetContext.mounted) {
-            close();
-          }
-        },
-        items: distributors
-            .map(
-              (String id) => FluxerRadioItem<String>(
-                value: id,
-                label: formatUnifiedPushDistributor(id),
-                leading: PhosphorIcon(
-                  PhosphorIconsFill.plugs,
-                  size: 20,
-                  color: sheetContext.colors.textSecondary,
-                ),
+
+          return Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              FluxerRadioGroup<String>(
+                value: selected,
+                onChanged: (value) {
+                  if (value != selected) connect(value);
+                },
+                items: distributors
+                    .map(
+                      (String id) => FluxerRadioItem<String>(
+                        value: id,
+                        enabled: !busy,
+                        label: formatUnifiedPushDistributor(id),
+                        leading: PhosphorIcon(
+                          PhosphorIconsFill.plugs,
+                          size: 20,
+                          color: sheetContext.colors.textSecondary,
+                        ),
+                      ),
+                    )
+                    .toList(),
               ),
-            )
-            .toList(),
+              if (failed)
+                Semantics(liveRegion: true, child: Text(l10n.genericError)),
+              if (busy)
+                const LinearProgressIndicator()
+              else if (selected != null)
+                TextButton(
+                  onPressed: () => connect(selected),
+                  child: Text(l10n.retry),
+                ),
+            ],
+          );
+        },
       );
     },
   );

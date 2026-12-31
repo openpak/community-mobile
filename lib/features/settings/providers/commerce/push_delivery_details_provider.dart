@@ -36,9 +36,7 @@ class PushDeliveryDetailsState {
       ? selectedDistributorPackageId
       : null;
 
-  bool get canOpenDistributorSetup =>
-      showUnifiedPushDetails &&
-      (installedDistributor == null || availableDistributors.length > 1);
+  bool get canOpenDistributorSetup => showUnifiedPushDetails;
 
   bool get showUnifiedPushDetails =>
       pushProvider == PushProviderKind.unifiedPush;

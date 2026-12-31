@@ -2,6 +2,40 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:fluxer_app/core/push/unified_push/registration_logic.dart';
 
 void main() {
+  group('manual distributor retry', () {
+    for (final (scenario, sends, success) in [
+      ('signed out', 0, false),
+      ('switched while checking', 0, false),
+      ('removed', 0, false),
+      ('timed out', 1, false),
+      ('switched while registering', 1, false),
+      ('replaced', 1, false),
+      ('confirmed', 1, true),
+    ]) {
+      test(scenario, () async {
+        var active = scenario != 'signed out';
+        var calls = 0;
+        final ok = await retrySelectedDistributor(
+          distributor: 'ntfy',
+          current: () => active,
+          selected: () async {
+            if (scenario == 'switched while checking') active = false;
+            if (scenario == 'removed') return null;
+            if (scenario == 'replaced' && calls > 0) return 'other';
+            return 'ntfy';
+          },
+          requestFresh: () async {
+            calls++;
+            if (scenario == 'switched while registering') active = false;
+            return scenario != 'timed out';
+          },
+        );
+        expect(calls, sends);
+        expect(ok, success);
+      });
+    }
+  });
+
   group('shouldSkipMobilePushRegistration', () {
     test('skips when the endpoint and secure-storage keys match', () {
       expect(

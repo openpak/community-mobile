@@ -357,6 +357,52 @@ class UnifiedPushMobileDeviceRegistration
     }
   }
 
+  Future<bool> retryDistributor(String distributor) async {
+    final owner = ref.read(currentUserIdProvider);
+    final token = ref.read(fluxerAuthTokenProvider);
+    if (!_shouldRun || owner == null || token == null || token.isEmpty) {
+      return false;
+    }
+    bool current() =>
+        ref.mounted &&
+        !_blockedUserIds.contains(owner) &&
+        ref.read(authStateProvider) &&
+        ref.read(currentUserIdProvider) == owner &&
+        ref.read(fluxerAuthTokenProvider) == token;
+    // Serialize the explicit refresh before the ordinary endpoint event.
+    // The event will then find the new persisted registration and skip it.
+    final run = _registerQueue.then((_) async {
+      if (!current()) return false;
+      final accounts = await _loadAccounts();
+      if (!current()) return false;
+      final account = accounts
+          .where((a) => a.userId == owner && a.token == token)
+          .firstOrNull;
+      if (account == null || account.instanceId.isEmpty) return false;
+      final vapid = await _vapidForInstance([account]);
+      if (!current() || !hasUnifiedPushVapid(vapid)) return false;
+      final update = await UnifiedPushService.instance.reconnect(
+        instance: account.instanceId,
+        distributor: distributor,
+        vapid: vapid!,
+        current: current,
+      );
+      if (!current() || update == null) return false;
+      final registered = await _registerAccount(
+        account,
+        update,
+        vapid,
+        refreshCurrent: current,
+      );
+      return registered && current();
+    });
+    _registerQueue = run.then<void>(
+      (_) {},
+      onError: (Object _, StackTrace _) {},
+    );
+    return run;
+  }
+
   Future<void> _registerInstanceEndpoint(UnifiedPushEndpoint update) async {
     if (!_shouldRun || !ref.mounted || update.endpoint.url.isEmpty) {
       return;
@@ -442,8 +488,9 @@ class UnifiedPushMobileDeviceRegistration
   Future<bool> _registerAccount(
     _PushAccount account,
     UnifiedPushEndpoint update,
-    String? vapid,
-  ) async {
+    String? vapid, {
+    bool Function()? refreshCurrent,
+  }) async {
     if (_blockedUserIds.contains(account.userId) || !ref.mounted) {
       return true;
     }
@@ -465,17 +512,18 @@ class UnifiedPushMobileDeviceRegistration
     }
     await _moveSecretsToSecureStorage(account.userId, persisted);
     final storedKeys = await _keyStore.read(account.userId);
-    if (shouldSkipMobilePushRegistration(
-      currentUserId: account.userId,
-      persistedUserId: persisted?.userId,
-      pushSubscriptionId: persisted?.pushSubscriptionId,
-      endpointUrl: url,
-      encryptionKey: pubKey,
-      authSecret: auth,
-      persistedEndpointUrl: persisted?.endpointUrl,
-      persistedEncryptionKey: storedKeys?.publicKey,
-      persistedAuthSecret: storedKeys?.authSecret,
-    )) {
+    if (refreshCurrent == null &&
+        shouldSkipMobilePushRegistration(
+          currentUserId: account.userId,
+          persistedUserId: persisted?.userId,
+          pushSubscriptionId: persisted?.pushSubscriptionId,
+          endpointUrl: url,
+          encryptionKey: pubKey,
+          authSecret: auth,
+          persistedEndpointUrl: persisted?.endpointUrl,
+          persistedEncryptionKey: storedKeys?.publicKey,
+          persistedAuthSecret: storedKeys?.authSecret,
+        )) {
       return true;
     }
     final bool endpointRotated = hasUnifiedPushEndpointRotated(
@@ -495,6 +543,7 @@ class UnifiedPushMobileDeviceRegistration
     if (_blockedUserIds.contains(account.userId) || !ref.mounted) {
       return true;
     }
+    if (refreshCurrent != null && !refreshCurrent()) return false;
     final String? deviceId = await _postDeviceRegistration(
       account: account,
       endpointUrl: url,
@@ -504,8 +553,16 @@ class UnifiedPushMobileDeviceRegistration
     if (deviceId == null || deviceId.isEmpty) {
       return false;
     }
-    if (_blockedUserIds.contains(account.userId) || !ref.mounted) {
-      return true;
+    if (!ref.mounted) return false;
+    // Sign-out waits behind this write. Its persisted row may still point
+    // to the old device, so retire the new one before the queue advances.
+    if (_blockedUserIds.contains(account.userId)) {
+      await _deleteServerRegistration(
+        account: account,
+        pushSubscriptionId: deviceId,
+        endpointUrl: url,
+      );
+      return false;
     }
     await ref
         .read(fluxerDatabaseProvider)

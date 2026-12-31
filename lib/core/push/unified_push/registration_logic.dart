@@ -53,3 +53,17 @@ bool hasUnifiedPushEndpointRotated({
       persistedEncryptionKey != encryptionKey ||
       persistedAuthSecret != authSecret;
 }
+
+// Native selection and address callbacks can finish after a sign-out or
+// distributor replacement. Never use a cached endpoint as confirmation.
+Future<bool> retrySelectedDistributor({
+  required String distributor,
+  required bool Function() current,
+  required Future<String?> Function() selected,
+  required Future<bool> Function() requestFresh,
+}) async {
+  Future<bool> stillSelected() async =>
+      current() && await selected() == distributor && current();
+  if (distributor.isEmpty || !await stillSelected()) return false;
+  return await requestFresh() && await stillSelected();
+}

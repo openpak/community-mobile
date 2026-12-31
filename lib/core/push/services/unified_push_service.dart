@@ -12,6 +12,7 @@ import 'package:fluxer_app/core/push/push_service.dart';
 import 'package:fluxer_app/core/push/unified_push/account_index.dart';
 import 'package:fluxer_app/core/push/unified_push/background_native.dart';
 import 'package:fluxer_app/core/push/unified_push/message_mapper.dart';
+import 'package:fluxer_app/core/push/unified_push/registration_logic.dart';
 import 'package:fluxer_app/core/push/unified_push/vapid_cache.dart';
 import 'package:fluxer_app/features/auth/data/token_storage.dart';
 import 'package:unifiedpush/unifiedpush.dart' as up;
@@ -119,6 +120,38 @@ class UnifiedPushService implements PushService {
         hasPersistedSubscription: hasPersistedSubscription,
       ),
     );
+  }
+
+  // Recheck the selection inside the queue. A sign-out or distributor
+  // change can finish while the settings sheet is still open.
+  Future<UnifiedPushEndpoint?> reconnect({
+    required String instance,
+    required String distributor,
+    required String vapid,
+    required bool Function() current,
+  }) async {
+    UnifiedPushEndpoint? result;
+    await _enqueue(() async {
+      if (!_isUnifiedPushAndroid() || !_desiredInstances.contains(instance)) {
+        return;
+      }
+      final ready = await retrySelectedDistributor(
+        distributor: distributor,
+        current: current,
+        selected: up.UnifiedPush.getDistributor,
+        requestFresh: () async {
+          _endpointsByInstance.remove(instance);
+          await _registerInstance(instance, vapid);
+          return _waitForEndpoint(instance);
+        },
+      );
+      if (!ready) return;
+      final fresh = endpointFor(instance);
+      if (fresh != null && current()) {
+        result = UnifiedPushEndpoint(instance: instance, endpoint: fresh);
+      }
+    });
+    return result;
   }
 
   Future<void> unregisterInstance(String instance) {

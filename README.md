@@ -42,6 +42,14 @@ Run `flutter test test/features/settings/openpak_links_test.dart` for the
 settings links. The open Android build uses UnifiedPush. A distributor must
 be installed for background alerts.
 
+For a selected Android distributor, **Settings → Notifications →
+Distributor → Retry** requests a fresh endpoint and renews the active
+account registration even if the address and keys match the local cache.
+The app checks the selected distributor and player again while waiting.
+The picker stays open when the refresh fails. Verify with
+`flutter test -j1 test/core/push/community_distributor_test.dart test/core/push/unified_push_registration_logic_test.dart`.
+A successful registration does not verify end-to-end notification delivery.
+
 ## Community language checks
 
 After generating localizations, run the board tests with a single worker.
