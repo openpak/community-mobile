@@ -28,3 +28,18 @@ in-app playback and distribution terms before a release.
 Before proposing a release, run `python3 tool/check_support.py` and
 `python3 tool/check_android_distributor.py <apk>`. Check the F-Droid source
 and APK scans separately. Review media playback dependencies before tagging. A clean APK scan cannot establish their provenance.
+
+### Android playback checks
+
+The Maven mpv package does not provide MediaKit's JNI bridge. The
+`media-helper.sh` step compiles that bridge from the pinned
+[MediaKit Android helper source](https://github.com/media-kit/media-kit-android-helper/tree/42054e5d479f39ccbb0ae604862e2bcaf59b74c2)
+for ARM, ARM64 and x86-64. The build verifies SHA-256 for the C++ file and
+MIT license and packages the license as `assets/MediaKitAndroidHelper.LICENSE`.
+For offline use, cache `native-lib.cpp` and `LICENSE` in
+`.dart_tool/fdroid-media-helper/`. A failed checksum stops the build.
+
+The recipe runs `python3 tool/fdroid/check-media.py <apk>` to check the
+libraries for every packaged Flutter architecture. Test a real attachment
+through the Flutter player as well. If the bridge is missing, mpv can still
+decode on its own while MediaKit fails to resolve its Android files directory.
