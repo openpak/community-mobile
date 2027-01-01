@@ -1,6 +1,9 @@
 import 'dart:async';
 
+import 'package:connectivity_plus/connectivity_plus.dart';
+import 'package:dio/dio.dart' show DioException;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:fluxer_app/core/api/transient_network_error.dart';
 import 'package:fluxer_app/core/providers/instance/well_known_provider.dart';
 import 'package:fluxer_app/core/theme/fluxer_theme_extension.dart';
 import 'package:fluxer_app/features/auth/presentation/mfa_screen.dart';
@@ -15,6 +18,13 @@ import 'package:fluxer_app/features/auth/providers/instance_snapshot_provider.da
 import 'package:fluxer_app/features/auth/providers/login_view_model.dart';
 import 'package:fluxer_app/l10n/generated/fluxer_localizations.dart';
 import 'package:fluxer_app/material_ui.dart';
+
+final StreamProvider<bool> communityNetworkProvider =
+    StreamProvider.autoDispose<bool>((ref) {
+      return Connectivity().onConnectivityChanged
+          .map((results) => results.any((r) => r != ConnectivityResult.none))
+          .distinct();
+    });
 
 class AuthFlowContent extends ConsumerWidget {
   const AuthFlowContent({this.heading, super.key});
@@ -53,6 +63,23 @@ class AuthFlowContent extends ConsumerWidget {
       pendingAccountClosureNoticeProvider,
     );
     final discovery = ref.watch(wellKnownProvider);
+    if (!discovery.hasValue) {
+      ref.listen(communityNetworkProvider, (previous, next) {
+        if ((previous?.asData?.value ?? true) ||
+            !(next.asData?.value ?? false)) {
+          return;
+        }
+        final current = ref.read(wellKnownProvider);
+        final error = current.error;
+        if (!current.isLoading &&
+            !current.hasValue &&
+            error is DioException &&
+            error.response == null &&
+            isTransientNetworkError(error)) {
+          ref.invalidate(wellKnownProvider);
+        }
+      });
+    }
     if (discovery.isLoading) {
       return CommunityConnecting(
         onRetry: () => ref.invalidate(wellKnownProvider),

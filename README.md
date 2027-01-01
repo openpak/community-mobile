@@ -7,6 +7,8 @@ private conversations, account details and device tokens out of issues.
 
 On a first sign-in, Community keeps checking the connection in the background.
 After eight seconds it offers a localized connection hint and **Retry**.
+If automatic retries run out while offline, reconnecting restarts the check
+while the sign-in screen is open. A closed server still requires manual retry.
 Retry restarts discovery on the OpenPak server. It never switches servers or
 clears a saved account. To test the delayed prompt and its cleanup, run
 `flutter test test/features/auth/presentation/widgets/community_connecting_test.dart`.

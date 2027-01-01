@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:dio/dio.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:fluxer_app/core/providers/instance/well_known_provider.dart';
 import 'package:fluxer_app/features/auth/presentation/widgets/community_connecting.dart';
@@ -18,17 +19,65 @@ class _Discovery extends WellKnown {
 
   @override
   Future<WellKnownFluxerResponse> build() => next();
+
+  void failOffline() {
+    state = AsyncError(
+      DioException(
+        requestOptions: RequestOptions(path: '/'),
+        type: DioExceptionType.connectionError,
+      ),
+      StackTrace.current,
+    );
+  }
 }
 
 void main() {
+  testWidgets('only a restored network restarts exhausted offline discovery', (
+    tester,
+  ) async {
+    final network = StreamController<bool>();
+    addTearDown(network.close);
+    var attempts = 0;
+    late _Discovery discovery;
+    await tester.pumpWidget(
+      pumpFluxerApp(
+        overrides: [
+          communityNetworkProvider.overrideWith((ref) => network.stream),
+          wellKnownProvider.overrideWith(
+            () => discovery = _Discovery(() {
+              attempts++;
+              return Completer<WellKnownFluxerResponse>().future;
+            }),
+          ),
+        ],
+        child: const Scaffold(body: AuthFlowContent()),
+      ),
+    );
+    discovery.failOffline();
+    await tester.pump();
+    network.add(true);
+    await tester.pump();
+    network.add(false);
+    await tester.pump();
+    expect(attempts, 1);
+    network.add(true);
+    await tester.pump();
+    await tester.pump();
+    expect(attempts, 2);
+    expect(find.byType(CommunityConnecting), findsOneWidget);
+  });
+
   testWidgets(
     'Retry restarts discovery and preserves the closed route notice',
     (tester) async {
+      final network = StreamController<bool>();
+      addTearDown(network.close);
       var attempts = 0;
       final options = RequestOptions(path: '/.well-known/fluxer');
       await tester.pumpWidget(
         pumpFluxerApp(
           overrides: [
+            communityNetworkProvider.overrideWith((ref) => network.stream),
             wellKnownProvider.overrideWith(
               () => _Discovery(() async {
                 if (++attempts == 1) {
@@ -50,6 +99,12 @@ void main() {
       await tester.pump(const Duration(seconds: 8));
       expect(attempts, 1);
       await tester.tap(find.text(testL10n.retry));
+      await tester.pump();
+      await tester.pump();
+      expect(attempts, 2);
+      network.add(false);
+      await tester.pump();
+      network.add(true);
       await tester.pump();
       await tester.pump();
       expect(attempts, 2);
