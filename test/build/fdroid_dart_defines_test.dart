@@ -18,23 +18,20 @@ void main() {
     expect(defines['OBSERVABILITY_REPORTING'], 'false');
   });
 
-  test('fdroid flutter version matches every CI-pinned flutter version', () {
-    final String fdroidVersion = File(
-      '${root.path}/tool/fdroid/flutter_version.txt',
-    ).readAsStringSync().trim();
-    final RegExp pin = RegExp(r'flutter-version:\s*(\S+)');
-    final Set<String> ciVersions = <String>{
-      for (final FileSystemEntity entity in Directory(
-        '${root.path}/.github/workflows',
-      ).listSync())
-        if (entity is File && entity.path.endsWith('.yml'))
-          for (final RegExpMatch match in pin.allMatches(
-            entity.readAsStringSync(),
-          ))
-            match.group(1)!,
-    };
-    expect(ciVersions, <String>{fdroidVersion});
-  });
+  test(
+    'fdroid flutter version matches every architecture in the catalogue',
+    () {
+      final String fdroidVersion = File(
+        '${root.path}/tool/fdroid/flutter_version.txt',
+      ).readAsStringSync().trim();
+      final String recipe = File(
+        '${root.path}/tool/fdroid/org.openpak.community.yml',
+      ).readAsStringSync();
+      expect(fdroidVersion, matches(RegExp(r'^\d+\.\d+\.\d+$')));
+      final versions = RegExp(r'flutter@(\S+)').allMatches(recipe);
+      expect(versions.map((match) => match[1]), List.filled(3, fdroidVersion));
+    },
+  );
 
   const String vendoredPasskeys = 'packages/passkeys_android_fdroid';
 

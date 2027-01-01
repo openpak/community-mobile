@@ -1,0 +1,1 @@
+If sign-in stalls, check your connection and tap Retry. Community also tries again when you reconnect. We’ve corrected translated labels and domain verification instructions.

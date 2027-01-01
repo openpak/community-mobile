@@ -1,0 +1,1 @@
+Si el inicio de sesión se queda bloqueado, comprueba tu conexión y pulsa Reintentar. Community también lo volverá a intentar cuando recuperes la conexión. Hemos corregido traducciones e instrucciones para verificar dominios.

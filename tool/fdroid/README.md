@@ -78,9 +78,11 @@ decode on its own while MediaKit fails to resolve its Android files directory.
 
 ## Catalogue updates
 
-Use a source-only tag such as `fdroid-community-v2026.12.203` after verifying the
+Publish the source archive, all three signed APKs and SHA256SUMS together
+on the same release. Use a tag such as `fdroid-community-v2027.1.1` after verifying the
 Android version name and code against the finished APK. Keep the listing,
 screenshots and versioned release notes under `fastlane/metadata/android/en-US`.
+Run `flutter test test/build/fdroid_dart_defines_test.dart test/build/sync_android_release_version_test.dart` to check the Flutter pin, release versions and localized notes.
 Submit only `metadata/org.openpak.community.yml` to fdroiddata.
 Run `fdroid checkupdates --auto org.openpak.community` in a clean catalogue
 checkout and inspect the resulting recipe before requesting inclusion.
@@ -88,14 +90,14 @@ checkout and inspect the resulting recipe before requesting inclusion.
 ### Architecture-specific downloads
 
 The F-Droid template builds one package per architecture. The ordinary
-local build still produces a universal APK. For base version code 3214,
+local build still produces a universal APK. For base version code 3215,
 the catalogue uses the following mapping.
 
 | Flutter target | Android ABI | Version code |
 | --- | --- | --- |
-| android-arm | armeabi-v7a | 32141 |
-| android-arm64 | arm64-v8a | 32142 |
-| android-x64 | x86_64 | 32143 |
+| android-arm | armeabi-v7a | 32151 |
+| android-arm64 | arm64-v8a | 32152 |
+| android-x64 | x86_64 | 32153 |
 
 Keep the targets in that order. Each code is ten times the base plus
 the row number, so every new group sorts above the preceding one.
@@ -105,6 +107,7 @@ A universal APK with an unscaled code cannot update a split installation
 with a larger code. Keep the same signing identity across catalogue
 updates and verify upgrades on each supported architecture.
 
+Use the Git commit time for the build timestamp on all architectures.
 The source template uses the release tag. In fdroiddata, replace all three
 commit fields with the full Git SHA resolved from that tag. Keep the tag
 pattern for update discovery. Check each resulting APK with aapt and

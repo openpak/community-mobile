@@ -16,9 +16,9 @@ RepoType: git
 Repo: https://github.com/openpak/community-mobile.git
 
 Builds:
-  - versionName: 2026.12.203
-    versionCode: 32141
-    commit: fdroid-community-v2026.12.203
+  - versionName: 2027.1.1
+    versionCode: 32151
+    commit: fdroid-community-v2027.1.1
     submodules: true
     sudo:
       - apt-get update
@@ -26,7 +26,7 @@ Builds:
         xz-utils
     output: build/app/outputs/flutter-apk/app-stableunifiedpush-release.apk
     srclibs:
-      - flutter@stable
+      - flutter@3.50.2
     rm:
       - fluxer/fluxer_gateway
     prebuild:
@@ -54,12 +54,14 @@ Builds:
       - export CARGO_BUILD_JOBS=2
       - sed -i 's/flutter build apk --release/flutter build apk --target-platform
         android-arm --release/' tool/fdroid/build.sh
+      - export SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)
+      - test -n "$SOURCE_DATE_EPOCH"
       - VERSION_NAME=$$VERSION$$ BUILD_NUMBER=$$VERCODE$$ bash tool/fdroid/build.sh
     ndk: r28c
 
-  - versionName: 2026.12.203
-    versionCode: 32142
-    commit: fdroid-community-v2026.12.203
+  - versionName: 2027.1.1
+    versionCode: 32152
+    commit: fdroid-community-v2027.1.1
     submodules: true
     sudo:
       - apt-get update
@@ -67,7 +69,7 @@ Builds:
         xz-utils
     output: build/app/outputs/flutter-apk/app-stableunifiedpush-release.apk
     srclibs:
-      - flutter@stable
+      - flutter@3.50.2
     rm:
       - fluxer/fluxer_gateway
     prebuild:
@@ -95,12 +97,14 @@ Builds:
       - export CARGO_BUILD_JOBS=2
       - sed -i 's/flutter build apk --release/flutter build apk --target-platform
         android-arm64 --release/' tool/fdroid/build.sh
+      - export SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)
+      - test -n "$SOURCE_DATE_EPOCH"
       - VERSION_NAME=$$VERSION$$ BUILD_NUMBER=$$VERCODE$$ bash tool/fdroid/build.sh
     ndk: r28c
 
-  - versionName: 2026.12.203
-    versionCode: 32143
-    commit: fdroid-community-v2026.12.203
+  - versionName: 2027.1.1
+    versionCode: 32153
+    commit: fdroid-community-v2027.1.1
     submodules: true
     sudo:
       - apt-get update
@@ -108,7 +112,7 @@ Builds:
         xz-utils
     output: build/app/outputs/flutter-apk/app-stableunifiedpush-release.apk
     srclibs:
-      - flutter@stable
+      - flutter@3.50.2
     rm:
       - fluxer/fluxer_gateway
     prebuild:
@@ -136,6 +140,8 @@ Builds:
       - export CARGO_BUILD_JOBS=2
       - sed -i 's/flutter build apk --release/flutter build apk --target-platform
         android-x64 --release/' tool/fdroid/build.sh
+      - export SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)
+      - test -n "$SOURCE_DATE_EPOCH"
       - VERSION_NAME=$$VERSION$$ BUILD_NUMBER=$$VERCODE$$ bash tool/fdroid/build.sh
     ndk: r28c
 
@@ -146,5 +152,5 @@ VercodeOperation:
   - '%c * 10 + 2'
   - '%c * 10 + 3'
 UpdateCheckData: tool/release/android_release_version.properties|versionCode=(\d+)|.|versionName=(.+)
-CurrentVersion: 2026.12.203
-CurrentVersionCode: 32143
+CurrentVersion: 2027.1.1
+CurrentVersionCode: 32153

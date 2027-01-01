@@ -1,0 +1,1 @@
+Jeśli logowanie się zatrzyma, sprawdź połączenie i wybierz „Ponów próbę”. Gdy odzyskasz połączenie, Community automatycznie ponowi próbę. Poprawiliśmy też tłumaczenia i instrukcje weryfikacji domeny.

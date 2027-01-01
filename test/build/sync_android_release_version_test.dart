@@ -5,66 +5,71 @@ import 'package:flutter_test/flutter_test.dart';
 void main() {
   final Directory root = _findProjectRoot(Directory.current);
 
-  void expectSync({
-    required String pubspecVersion,
-    required String versionName,
-    required String versionCode,
-    required String expectedPubspecVersion,
-  }) {
-    final Directory temp = Directory.systemTemp.createTempSync(
-      'fluxer-release-version-',
-    );
-    addTearDown(() {
-      if (temp.existsSync()) {
-        temp.deleteSync(recursive: true);
-      }
-    });
+  String read(String path) => File('${root.path}/$path').readAsStringSync();
+  final String props = read('tool/release/android_release_version.properties');
+  final String version = RegExp(
+    r'^versionName=(\d+\.\d+\.\d+)$',
+    multiLine: true,
+  ).firstMatch(props)![1]!;
+  final int base = int.parse(
+    RegExp(r'^versionCode=(\d+)$', multiLine: true).firstMatch(props)![1]!,
+  );
+  final String recipe = read('tool/fdroid/org.openpak.community.yml');
 
-    final File pubspec = File('${temp.path}/pubspec.yaml')
-      ..writeAsStringSync('''
-name: fluxer_app
-version: $pubspecVersion
-''');
-
-    final File script = File('${root.path}/.github/scripts/app_version.py');
-    final ProcessResult result = Process.runSync('python3', [
-      script.path,
-      'sync-android-release',
-      versionName,
-      versionCode,
-    ], workingDirectory: temp.path);
-
-    expect(result.exitCode, 0, reason: result.stderr.toString());
-
-    final String properties = File(
-      '${temp.path}/tool/release/android_release_version.properties',
-    ).readAsStringSync();
-    expect(properties, contains('versionName=$versionName\n'));
-    expect(properties, contains('versionCode=$versionCode\n'));
+  test('Community version and catalogue architecture codes agree', () {
     expect(
-      pubspec.readAsStringSync(),
-      contains('version: $expectedPubspecVersion'),
+      read('pubspec.yaml').split('\n'),
+      contains('version: $version+$base'),
     );
-
-    expect(Directory('${temp.path}/fastlane').existsSync(), isFalse);
-  }
-
-  test('sync-android-release writes beta properties and pubspec build', () {
-    expectSync(
-      pubspecVersion: '2026.11.100+1',
-      versionName: '2026.11.100-beta.2',
-      versionCode: '4242',
-      expectedPubspecVersion: '2026.11.100+4242',
+    const targets = ['android-arm', 'android-arm64', 'android-x64'];
+    final builds = recipe.split('\n  - versionName: ').skip(1).toList();
+    expect(builds, hasLength(targets.length));
+    for (final (index, target) in targets.indexed) {
+      final int code = base * 10 + index + 1;
+      expect(
+        builds[index],
+        startsWith(
+          '$version\n    versionCode: $code\n    commit: fdroid-community-v$version\n',
+        ),
+      );
+      expect(builds[index], contains('$target --release/'));
+      expect(recipe, contains("'%c * 10 + ${index + 1}'"));
+    }
+    expect(
+      recipe,
+      contains(
+        'CurrentVersion: $version\nCurrentVersionCode: ${base * 10 + targets.length}\n',
+      ),
     );
   });
 
-  test('sync-android-release writes stable properties and pubspec build', () {
-    expectSync(
-      pubspecVersion: '2026.11.100+4242',
-      versionName: '2026.11.100',
-      versionCode: '4250',
-      expectedPubspecVersion: '2026.11.100+4250',
-    );
+  test('every catalogue locale has matching release notes for each ABI', () {
+    const locales = [
+      'de-DE',
+      'en-US',
+      'es-ES',
+      'fr-FR',
+      'it-IT',
+      'ja-JP',
+      'ko-KR',
+      'nl-NL',
+      'pl-PL',
+      'pt-PT',
+      'ru-RU',
+    ];
+    for (final locale in locales) {
+      final path = 'fastlane/metadata/android/$locale/changelogs';
+      final notes = read('$path/$base.txt').trim();
+      expect(notes, isNotEmpty, reason: locale);
+      expect(notes.runes.length, lessThanOrEqualTo(500), reason: locale);
+      for (int i = 1; i <= 3; i++) {
+        expect(
+          read('$path/${base * 10 + i}.txt').trim(),
+          notes,
+          reason: locale,
+        );
+      }
+    }
   });
 }
 
