@@ -55,6 +55,7 @@ printf 'git %s' "$url" > "$work/build/.fdroidvcs-$pkg"
 printf 'RepoType: git\nRepo: https://github.com/flutter/flutter.git\n' > "$work/srclibs/flutter.yml"
 sed "s/fdroid-community-v2027.1.3/$rev/g" "$src/tool/fdroid/$pkg.yml" > "$work/metadata/$pkg.yml"
 sudo chown -R 1000:1000 "$work" "$root/server" "$root/guest"
+sudo chmod 1777 "$root/guest"
 docker run --rm --user 1000:1000 --cpus=3 --memory=10g \
   -v "$root/guest:/tmp" -v "$work:/work" -v "$root/server:/server:ro" \
   -v "$ndk:/opt/android-sdk/ndk/28.2.13676358:ro" \
