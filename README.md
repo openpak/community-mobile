@@ -19,6 +19,9 @@ and the third-party notices for attribution. Companion is a separate app.
 To build the Android UnifiedPush variant, clone with submodules, install
 Flutter 3.50.2, JDK 21, the Android SDK and Rust with rustup, and run
 `bash tool/fdroid/build.sh`. Run `python3 tool/check_support.py` after rebases.
+The support check also scans localized labels, including inflected brand names.
+Keep the literal file name `fluxer-verification` in the four domain verification
+labels. The downloaded file and the server's expected path must match.
 See the [catalogue build notes](tool/fdroid/README.md) for native dependencies
 and review steps. The public checkout includes Android listing metadata.
 The private release automation and its Ruby dependencies are excluded.

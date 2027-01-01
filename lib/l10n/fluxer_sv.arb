@@ -8553,7 +8553,7 @@
     "@notificationsPushRelaySectionTitle": {
         "description": "Notification settings section title for the OpenPak push relay."
     },
-    "notificationsPushRelaySectionDescription": "{pushProvider} levererar bara pushaviseringar via sin egen tjänst, så aviseringar till den här enheten går via Fluxers relä.",
+    "notificationsPushRelaySectionDescription": "{pushProvider} levererar bara pushaviseringar via sin egen tjänst, så aviseringar till den här enheten går via OpenPaks relä.",
     "@notificationsPushRelaySectionDescription": {
         "description": "Notification settings section description explaining why the push relay exists.",
         "placeholders": {
@@ -8562,7 +8562,7 @@
             }
         }
     },
-    "notificationsPushRelayConsentLabel": "Använd Fluxers pushrelä",
+    "notificationsPushRelayConsentLabel": "Använd OpenPaks pushrelä",
     "@notificationsPushRelayConsentLabel": {
         "description": "Toggle label for agreeing to the OpenPak push relay on this device."
     },
@@ -8574,7 +8574,7 @@
     "@pushRelayConsentTitle": {
         "description": "Title of the one-time OpenPak push relay consent sheet."
     },
-    "pushRelayConsentDescription": "{pushProvider} levererar bara pushaviseringar via sin egen tjänst, så aviseringar till den här enheten går via Fluxers relä.",
+    "pushRelayConsentDescription": "{pushProvider} levererar bara pushaviseringar via sin egen tjänst, så aviseringar till den här enheten går via OpenPaks relä.",
     "@pushRelayConsentDescription": {
         "description": "Subtitle of the push relay consent sheet explaining why the relay exists.",
         "placeholders": {
@@ -17929,7 +17929,7 @@
     "@advancedCrashReportingSectionDescription": {
         "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name OpenPak as is. OpenPak is the company that runs the error tracker."
     },
-    "advancedCrashReportingDescription": "Rapporterna skickas till Fluxers felspårning, även när du är inloggad på en annan instans. De är kopplade till ett slumpmässigt ID för den här installationen och innehåller inte ditt konto-ID, instansnamn eller meddelandeinnehåll.",
+    "advancedCrashReportingDescription": "Rapporterna skickas till OpenPaks felspårning, även när du är inloggad på en annan instans. De är kopplade till ett slumpmässigt ID för den här installationen och innehåller inte ditt konto-ID, instansnamn eller meddelandeinnehåll.",
     "@advancedCrashReportingDescription": {
         "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by OpenPak, the company, never to the instance the user is signed in to, and leave out instance names, IDs and message content. Keep the name OpenPak as is."
     },
@@ -19352,7 +19352,7 @@
     "@observabilityReportingConsentSubtitle": {
         "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name OpenPak as is."
     },
-    "observabilityReportingConsentBody": "Rapporterna innehåller kraschloggar, fel, prestandadata, tider för nätverksanrop samt de skärmar och tryck som ledde fram till ett problem, kopplade till ett slumpmässigt ID för den här installationen. De innehåller aldrig meddelandeinnehåll och skickas bara till Fluxers egen felspårning. Du kan stänga av det här när som helst.",
+    "observabilityReportingConsentBody": "Rapporterna innehåller kraschloggar, fel, prestandadata, tider för nätverksanrop samt de skärmar och tryck som ledde fram till ett problem, kopplade till ett slumpmässigt ID för den här installationen. De innehåller aldrig meddelandeinnehåll och skickas bara till OpenPaks egen felspårning. Du kan stänga av det här när som helst.",
     "@observabilityReportingConsentBody": {
         "description": "Body copy on the post-crash crash reporting opt-in sheet explaining what is collected."
     },

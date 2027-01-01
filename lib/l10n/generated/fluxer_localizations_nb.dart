@@ -12245,7 +12245,7 @@ class FluxerLocalizationsNb extends FluxerLocalizations {
   }
 
   @override
-  String get notificationsPushRelayConsentLabel => 'Bruk Fluxers push-relé';
+  String get notificationsPushRelayConsentLabel => 'Bruk OpenPaks push-relé';
 
   @override
   String get notificationsPushRelayConsentDescription =>
@@ -12422,7 +12422,7 @@ class FluxerLocalizationsNb extends FluxerLocalizations {
 
   @override
   String get advancedCrashReportingDescription =>
-      'Rapportene går til Fluxers feilsporing, også når du er logget inn på en annen instans. De er knyttet til en tilfeldig ID for denne installasjonen og inneholder ikke konto-ID-en din, instansnavn eller meldingsinnhold.';
+      'Rapportene går til OpenPaks feilsporing, også når du er logget inn på en annen instans. De er knyttet til en tilfeldig ID for denne installasjonen og inneholder ikke konto-ID-en din, instansnavn eller meldingsinnhold.';
 
   @override
   String get observabilityReportingConsentTitle =>
@@ -12434,7 +12434,7 @@ class FluxerLocalizationsNb extends FluxerLocalizations {
 
   @override
   String get observabilityReportingConsentBody =>
-      'Rapportene inneholder krasjlogger, feil, ytelsesdata, tidsbruk for nettverksforespørsler og skjermene og trykkene som førte frem til et problem, knyttet til en tilfeldig ID for denne installasjonen. De inneholder aldri meldingsinnhold, og de sendes bare til Fluxers egen feilsporing. Du kan slå dette av når som helst.';
+      'Rapportene inneholder krasjlogger, feil, ytelsesdata, tidsbruk for nettverksforespørsler og skjermene og trykkene som førte frem til et problem, knyttet til en tilfeldig ID for denne installasjonen. De inneholder aldri meldingsinnhold, og de sendes bare til OpenPaks egen feilsporing. Du kan slå dette av når som helst.';
 
   @override
   String observabilityReportingConsentEnableLater(String reportingToggle) {

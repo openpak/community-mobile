@@ -4996,7 +4996,7 @@
             }
         }
     },
-    "connectionSaveTokenDialogTitle": "Salvează fluxer-verificare",
+    "connectionSaveTokenDialogTitle": "Salvează fișierul fluxer-verification",
     "@connectionSaveTokenDialogTitle": {
         "description": "Title of the save-file dialog opened by the download button."
     },
@@ -5080,7 +5080,7 @@
     "@connectionRemoveFailed": {
         "description": "Toast shown when the delete request fails."
     },
-    "connectionTokenSavedToast": "OpenPak-verification salvat",
+    "connectionTokenSavedToast": "Fișierul fluxer-verification a fost salvat",
     "@connectionTokenSavedToast": {
         "description": "Toast shown after the token file is saved successfully."
     },

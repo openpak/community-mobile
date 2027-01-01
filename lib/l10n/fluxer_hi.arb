@@ -4996,7 +4996,7 @@
             }
         }
     },
-    "connectionSaveTokenDialogTitle": "OpenPak-सत्यापन सहेजें",
+    "connectionSaveTokenDialogTitle": "fluxer-verification फ़ाइल सहेजें",
     "@connectionSaveTokenDialogTitle": {
         "description": "Title of the save-file dialog opened by the download button."
     },
@@ -5080,7 +5080,7 @@
     "@connectionRemoveFailed": {
         "description": "Toast shown when the delete request fails."
     },
-    "connectionTokenSavedToast": "फ़्लक्सर-सत्यापन सहेजा गया",
+    "connectionTokenSavedToast": "fluxer-verification फ़ाइल सहेजी गई",
     "@connectionTokenSavedToast": {
         "description": "Toast shown after the token file is saved successfully."
     },

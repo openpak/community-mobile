@@ -4787,7 +4787,8 @@ class FluxerLocalizationsHe extends FluxerLocalizations {
   }
 
   @override
-  String get connectionSaveTokenDialogTitle => 'שמור אימות OpenPak';
+  String get connectionSaveTokenDialogTitle =>
+      'שמירת הקובץ fluxer-verification';
 
   @override
   String get connectionVerifyButton => 'אימות';
@@ -4858,7 +4859,7 @@ class FluxerLocalizationsHe extends FluxerLocalizations {
   String get connectionRemoveFailed => 'לא ניתן היה להסיר את החיבור';
 
   @override
-  String get connectionTokenSavedToast => 'אימות OpenPak נשמר';
+  String get connectionTokenSavedToast => 'הקובץ fluxer-verification נשמר';
 
   @override
   String get connectionTokenSaveFailedToast => 'לא ניתן היה לשמור את הקובץ';

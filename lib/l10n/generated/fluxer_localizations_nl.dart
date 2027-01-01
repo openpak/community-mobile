@@ -4856,7 +4856,7 @@ class FluxerLocalizationsNl extends FluxerLocalizations {
   }
 
   @override
-  String get connectionSaveTokenDialogTitle => 'OpenPak-verificatie opslaan';
+  String get connectionSaveTokenDialogTitle => 'fluxer-verification opslaan';
 
   @override
   String get connectionVerifyButton => 'Verifiëren';
@@ -4927,7 +4927,7 @@ class FluxerLocalizationsNl extends FluxerLocalizations {
   String get connectionRemoveFailed => 'Verbinding kon niet worden verwijderd';
 
   @override
-  String get connectionTokenSavedToast => 'OpenPak-verificatie opgeslagen';
+  String get connectionTokenSavedToast => 'fluxer-verification opgeslagen';
 
   @override
   String get connectionTokenSaveFailedToast => 'Kon het bestand niet opslaan';

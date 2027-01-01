@@ -4142,7 +4142,7 @@
     "@connectionRemoveFailed": {
         "description": "Toast shown when the delete request fails."
     },
-    "connectionTokenSavedToast": "Verificación de OpenPak guardada",
+    "connectionTokenSavedToast": "Se guardó el archivo fluxer-verification",
     "@connectionTokenSavedToast": {
         "description": "Toast shown after the token file is saved successfully."
     },

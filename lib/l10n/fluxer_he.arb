@@ -4996,7 +4996,7 @@
             }
         }
     },
-    "connectionSaveTokenDialogTitle": "שמור אימות OpenPak",
+    "connectionSaveTokenDialogTitle": "שמירת הקובץ fluxer-verification",
     "@connectionSaveTokenDialogTitle": {
         "description": "Title of the save-file dialog opened by the download button."
     },
@@ -5080,7 +5080,7 @@
     "@connectionRemoveFailed": {
         "description": "Toast shown when the delete request fails."
     },
-    "connectionTokenSavedToast": "אימות OpenPak נשמר",
+    "connectionTokenSavedToast": "הקובץ fluxer-verification נשמר",
     "@connectionTokenSavedToast": {
         "description": "Toast shown after the token file is saved successfully."
     },

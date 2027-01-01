@@ -4654,7 +4654,7 @@ class FluxerLocalizationsJa extends FluxerLocalizations {
 
   @override
   String get connectionTokenFileDescription =>
-      '**fluxer-verification**をダウンロードし、**well-known**フォルダに配置してドメインを検証できるようにしてください。';
+      '**fluxer-verification**をダウンロードし、**.well-known**フォルダに配置してドメインを検証できるようにしてください。';
 
   @override
   String get connectionTokenFileDownload => 'fluxer-verificationをダウンロード';

@@ -5080,7 +5080,7 @@
     "@connectionRemoveFailed": {
         "description": "Toast shown when the delete request fails."
     },
-    "connectionTokenSavedToast": "OpenPak-верификацията е запазена",
+    "connectionTokenSavedToast": "Файлът fluxer-verification е запазен",
     "@connectionTokenSavedToast": {
         "description": "Toast shown after the token file is saved successfully."
     },

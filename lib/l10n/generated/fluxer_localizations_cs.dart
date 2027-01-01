@@ -11086,7 +11086,7 @@ class FluxerLocalizationsCs extends FluxerLocalizations {
 
   @override
   String get premiumCompletePaymentBody =>
-      'Nyní budete přesměrováni na Stripe k dokončení platby. Po dokončení se vraťte do Fluxeru.';
+      'Nyní budete přesměrováni na Stripe k dokončení platby. Po dokončení se vraťte do OpenPaku.';
 
   @override
   String get premiumChoosePaymentMethodTitle => 'Zvolte způsob platby';
@@ -12285,12 +12285,12 @@ class FluxerLocalizationsCs extends FluxerLocalizations {
 
   @override
   String notificationsPushRelaySectionDescription(String pushProvider) {
-    return '$pushProvider doručuje push oznámení jen přes vlastní službu, takže oznámení pro toto zařízení procházejí přes přenos Fluxeru.';
+    return '$pushProvider doručuje push oznámení jen přes vlastní službu, takže oznámení pro toto zařízení procházejí přes přenos OpenPaku.';
   }
 
   @override
   String get notificationsPushRelayConsentLabel =>
-      'Používat push přenos Fluxeru';
+      'Používat push přenos OpenPaku';
 
   @override
   String get notificationsPushRelayConsentDescription =>
@@ -12301,7 +12301,7 @@ class FluxerLocalizationsCs extends FluxerLocalizations {
 
   @override
   String pushRelayConsentDescription(String pushProvider) {
-    return '$pushProvider doručuje push oznámení jen přes vlastní službu, takže oznámení pro toto zařízení procházejí přes přenos Fluxeru.';
+    return '$pushProvider doručuje push oznámení jen přes vlastní službu, takže oznámení pro toto zařízení procházejí přes přenos OpenPaku.';
   }
 
   @override
@@ -12459,7 +12459,7 @@ class FluxerLocalizationsCs extends FluxerLocalizations {
 
   @override
   String get advancedCrashReportingSectionDescription =>
-      'Pomozte Fluxeru opravovat chyby v této aplikaci sdílením dat o pádech a výkonu. Ve výchozím nastavení je to vypnuté.';
+      'Pomozte OpenPaku opravovat chyby v této aplikaci sdílením dat o pádech a výkonu. Ve výchozím nastavení je to vypnuté.';
 
   @override
   String get advancedPerformanceReportingLabel =>
@@ -12467,7 +12467,7 @@ class FluxerLocalizationsCs extends FluxerLocalizations {
 
   @override
   String get advancedCrashReportingDescription =>
-      'Zprávy se odesílají do systému sledování chyb Fluxeru, i když jste přihlášeni k jiné instanci. Jsou propojené s náhodným ID této instalace a neobsahují ID vašeho účtu, názvy instancí ani obsah zpráv.';
+      'Zprávy se odesílají do systému sledování chyb OpenPaku, i když jste přihlášeni k jiné instanci. Jsou propojené s náhodným ID této instalace a neobsahují ID vašeho účtu, názvy instancí ani obsah zpráv.';
 
   @override
   String get observabilityReportingConsentTitle => 'Pomozte opravit pády';
@@ -12478,7 +12478,7 @@ class FluxerLocalizationsCs extends FluxerLocalizations {
 
   @override
   String get observabilityReportingConsentBody =>
-      'Hlášení obsahují protokoly pádů, chyby, údaje o výkonu, časování síťových požadavků a obrazovky a klepnutí, které k problému vedly, propojené s náhodným ID této instalace. Nikdy neobsahují obsah zpráv a odesílají se jen do vlastního systému sledování chyb Fluxeru. Kdykoli to můžete vypnout.';
+      'Hlášení obsahují protokoly pádů, chyby, údaje o výkonu, časování síťových požadavků a obrazovky a klepnutí, které k problému vedly, propojené s náhodným ID této instalace. Nikdy neobsahují obsah zpráv a odesílají se jen do vlastního systému sledování chyb OpenPaku. Kdykoli to můžete vypnout.';
 
   @override
   String observabilityReportingConsentEnableLater(String reportingToggle) {
@@ -13358,7 +13358,7 @@ class FluxerLocalizationsCs extends FluxerLocalizations {
 
   @override
   String instanceRequiresNewerClient(String domain) {
-    return '$domain používá novější verzi Fluxeru než tato aplikace. Aktualizujte aplikaci a zkuste to znovu.';
+    return '$domain používá novější verzi OpenPaku než tato aplikace. Aktualizujte aplikaci a zkuste to znovu.';
   }
 
   @override

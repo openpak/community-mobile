@@ -8614,7 +8614,7 @@
             }
         }
     },
-    "notificationsPushRelayConsentLabel": "Bruk Fluxers push-relé",
+    "notificationsPushRelayConsentLabel": "Bruk OpenPaks push-relé",
     "@notificationsPushRelayConsentLabel": {
         "description": "Toggle label for agreeing to the OpenPak push relay on this device."
     },
@@ -17938,7 +17938,7 @@
     "@advancedCrashReportingSectionDescription": {
         "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name OpenPak as is. OpenPak is the company that runs the error tracker."
     },
-    "advancedCrashReportingDescription": "Rapportene går til Fluxers feilsporing, også når du er logget inn på en annen instans. De er knyttet til en tilfeldig ID for denne installasjonen og inneholder ikke konto-ID-en din, instansnavn eller meldingsinnhold.",
+    "advancedCrashReportingDescription": "Rapportene går til OpenPaks feilsporing, også når du er logget inn på en annen instans. De er knyttet til en tilfeldig ID for denne installasjonen og inneholder ikke konto-ID-en din, instansnavn eller meldingsinnhold.",
     "@advancedCrashReportingDescription": {
         "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by OpenPak, the company, never to the instance the user is signed in to, and leave out instance names, IDs and message content. Keep the name OpenPak as is."
     },
@@ -19352,7 +19352,7 @@
     "@observabilityReportingConsentSubtitle": {
         "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name OpenPak as is."
     },
-    "observabilityReportingConsentBody": "Rapportene inneholder krasjlogger, feil, ytelsesdata, tidsbruk for nettverksforespørsler og skjermene og trykkene som førte frem til et problem, knyttet til en tilfeldig ID for denne installasjonen. De inneholder aldri meldingsinnhold, og de sendes bare til Fluxers egen feilsporing. Du kan slå dette av når som helst.",
+    "observabilityReportingConsentBody": "Rapportene inneholder krasjlogger, feil, ytelsesdata, tidsbruk for nettverksforespørsler og skjermene og trykkene som førte frem til et problem, knyttet til en tilfeldig ID for denne installasjonen. De inneholder aldri meldingsinnhold, og de sendes bare til OpenPaks egen feilsporing. Du kan slå dette av når som helst.",
     "@observabilityReportingConsentBody": {
         "description": "Body copy on the post-crash crash reporting opt-in sheet explaining what is collected."
     },

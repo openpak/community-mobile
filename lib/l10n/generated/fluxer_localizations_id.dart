@@ -4821,7 +4821,8 @@ class FluxerLocalizationsId extends FluxerLocalizations {
   }
 
   @override
-  String get connectionSaveTokenDialogTitle => 'Simpan verifikasi fluxer';
+  String get connectionSaveTokenDialogTitle =>
+      'Simpan berkas fluxer-verification';
 
   @override
   String get connectionVerifyButton => 'Verifikasi';
@@ -4892,7 +4893,8 @@ class FluxerLocalizationsId extends FluxerLocalizations {
   String get connectionRemoveFailed => 'Tidak dapat menghapus koneksi';
 
   @override
-  String get connectionTokenSavedToast => 'OpenPak-verifikasi tersimpan';
+  String get connectionTokenSavedToast =>
+      'Berkas fluxer-verification tersimpan';
 
   @override
   String get connectionTokenSaveFailedToast => 'Gagal menyimpan file';

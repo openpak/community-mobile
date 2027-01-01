@@ -12254,11 +12254,11 @@ class FluxerLocalizationsSv extends FluxerLocalizations {
 
   @override
   String notificationsPushRelaySectionDescription(String pushProvider) {
-    return '$pushProvider levererar bara pushaviseringar via sin egen tjänst, så aviseringar till den här enheten går via Fluxers relä.';
+    return '$pushProvider levererar bara pushaviseringar via sin egen tjänst, så aviseringar till den här enheten går via OpenPaks relä.';
   }
 
   @override
-  String get notificationsPushRelayConsentLabel => 'Använd Fluxers pushrelä';
+  String get notificationsPushRelayConsentLabel => 'Använd OpenPaks pushrelä';
 
   @override
   String get notificationsPushRelayConsentDescription =>
@@ -12269,7 +12269,7 @@ class FluxerLocalizationsSv extends FluxerLocalizations {
 
   @override
   String pushRelayConsentDescription(String pushProvider) {
-    return '$pushProvider levererar bara pushaviseringar via sin egen tjänst, så aviseringar till den här enheten går via Fluxers relä.';
+    return '$pushProvider levererar bara pushaviseringar via sin egen tjänst, så aviseringar till den här enheten går via OpenPaks relä.';
   }
 
   @override
@@ -12435,7 +12435,7 @@ class FluxerLocalizationsSv extends FluxerLocalizations {
 
   @override
   String get advancedCrashReportingDescription =>
-      'Rapporterna skickas till Fluxers felspårning, även när du är inloggad på en annan instans. De är kopplade till ett slumpmässigt ID för den här installationen och innehåller inte ditt konto-ID, instansnamn eller meddelandeinnehåll.';
+      'Rapporterna skickas till OpenPaks felspårning, även när du är inloggad på en annan instans. De är kopplade till ett slumpmässigt ID för den här installationen och innehåller inte ditt konto-ID, instansnamn eller meddelandeinnehåll.';
 
   @override
   String get observabilityReportingConsentTitle =>
@@ -12447,7 +12447,7 @@ class FluxerLocalizationsSv extends FluxerLocalizations {
 
   @override
   String get observabilityReportingConsentBody =>
-      'Rapporterna innehåller kraschloggar, fel, prestandadata, tider för nätverksanrop samt de skärmar och tryck som ledde fram till ett problem, kopplade till ett slumpmässigt ID för den här installationen. De innehåller aldrig meddelandeinnehåll och skickas bara till Fluxers egen felspårning. Du kan stänga av det här när som helst.';
+      'Rapporterna innehåller kraschloggar, fel, prestandadata, tider för nätverksanrop samt de skärmar och tryck som ledde fram till ett problem, kopplade till ett slumpmässigt ID för den här installationen. De innehåller aldrig meddelandeinnehåll och skickas bara till OpenPaks egen felspårning. Du kan stänga av det här när som helst.';
 
   @override
   String observabilityReportingConsentEnableLater(String reportingToggle) {

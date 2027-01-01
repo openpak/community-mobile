@@ -4826,7 +4826,8 @@ class FluxerLocalizationsHi extends FluxerLocalizations {
   }
 
   @override
-  String get connectionSaveTokenDialogTitle => 'OpenPak-सत्यापन सहेजें';
+  String get connectionSaveTokenDialogTitle =>
+      'fluxer-verification फ़ाइल सहेजें';
 
   @override
   String get connectionVerifyButton => 'वेरिफ़ाई करें';
@@ -4897,7 +4898,7 @@ class FluxerLocalizationsHi extends FluxerLocalizations {
   String get connectionRemoveFailed => 'कनेक्शन हटाया नहीं जा सका';
 
   @override
-  String get connectionTokenSavedToast => 'फ़्लक्सर-सत्यापन सहेजा गया';
+  String get connectionTokenSavedToast => 'fluxer-verification फ़ाइल सहेजी गई';
 
   @override
   String get connectionTokenSaveFailedToast => 'फ़ाइल सहेजी नहीं जा सकी';

@@ -29269,7 +29269,8 @@ class FluxerLocalizationsEs419 extends FluxerLocalizationsEs {
   String get connectionRemoveFailed => 'No se pudo eliminar la conexión';
 
   @override
-  String get connectionTokenSavedToast => 'Verificación de OpenPak guardada';
+  String get connectionTokenSavedToast =>
+      'Se guardó el archivo fluxer-verification';
 
   @override
   String get connectionTokenSaveFailedToast => 'No se pudo guardar el archivo';

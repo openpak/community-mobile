@@ -4905,7 +4905,7 @@ class FluxerLocalizationsDa extends FluxerLocalizations {
   String get connectionRemoveFailed => 'Kunne ikke fjerne forbindelse';
 
   @override
-  String get connectionTokenSavedToast => 'Gemt fluxer-verificering';
+  String get connectionTokenSavedToast => 'Filen fluxer-verification er gemt';
 
   @override
   String get connectionTokenSaveFailedToast => 'Kunne ikke gemme fil';
@@ -12232,11 +12232,11 @@ class FluxerLocalizationsDa extends FluxerLocalizations {
 
   @override
   String notificationsPushRelaySectionDescription(String pushProvider) {
-    return '$pushProvider leverer kun push-notifikationer via sin egen tjeneste, så notifikationer til denne enhed går gennem Fluxers relæ.';
+    return '$pushProvider leverer kun push-notifikationer via sin egen tjeneste, så notifikationer til denne enhed går gennem OpenPaks relæ.';
   }
 
   @override
-  String get notificationsPushRelayConsentLabel => 'Brug Fluxers push-relæ';
+  String get notificationsPushRelayConsentLabel => 'Brug OpenPaks push-relæ';
 
   @override
   String get notificationsPushRelayConsentDescription =>
@@ -12247,7 +12247,7 @@ class FluxerLocalizationsDa extends FluxerLocalizations {
 
   @override
   String pushRelayConsentDescription(String pushProvider) {
-    return '$pushProvider leverer kun push-notifikationer via sin egen tjeneste, så notifikationer til denne enhed går gennem Fluxers relæ.';
+    return '$pushProvider leverer kun push-notifikationer via sin egen tjeneste, så notifikationer til denne enhed går gennem OpenPaks relæ.';
   }
 
   @override
@@ -12413,7 +12413,7 @@ class FluxerLocalizationsDa extends FluxerLocalizations {
 
   @override
   String get advancedCrashReportingDescription =>
-      'Rapporter sendes til Fluxers fejlsporing, også når du er logget ind på en anden instans. De er knyttet til et tilfældigt id for denne installation og indeholder ikke dit konto-id, instansnavne eller beskedindhold.';
+      'Rapporter sendes til OpenPaks fejlsporing, også når du er logget ind på en anden instans. De er knyttet til et tilfældigt id for denne installation og indeholder ikke dit konto-id, instansnavne eller beskedindhold.';
 
   @override
   String get observabilityReportingConsentTitle => 'Hjælp med at rette nedbrud';
@@ -12424,7 +12424,7 @@ class FluxerLocalizationsDa extends FluxerLocalizations {
 
   @override
   String get observabilityReportingConsentBody =>
-      'Rapporter indeholder nedbrudslogfiler, fejl, ydeevnedata, tidsmålinger af netværksanmodninger og de skærme og tryk, der førte til et problem, knyttet til et tilfældigt ID for denne installation. De indeholder aldrig beskedindhold, og de sendes kun til Fluxers egen fejlsporing. Du kan slå det fra når som helst.';
+      'Rapporter indeholder nedbrudslogfiler, fejl, ydeevnedata, tidsmålinger af netværksanmodninger og de skærme og tryk, der førte til et problem, knyttet til et tilfældigt ID for denne installation. De indeholder aldrig beskedindhold, og de sendes kun til OpenPaks egen fejlsporing. Du kan slå det fra når som helst.';
 
   @override
   String observabilityReportingConsentEnableLater(String reportingToggle) {

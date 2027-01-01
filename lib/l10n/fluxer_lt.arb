@@ -4142,7 +4142,7 @@
     "@connectionRemoveFailed": {
         "description": "Toast shown when the delete request fails."
     },
-    "connectionTokenSavedToast": "OpenPak-verification įrašytas",
+    "connectionTokenSavedToast": "Failas fluxer-verification įrašytas",
     "@connectionTokenSavedToast": {
         "description": "Toast shown after the token file is saved successfully."
     },

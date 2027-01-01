@@ -4874,7 +4874,8 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
   }
 
   @override
-  String get connectionSaveTokenDialogTitle => 'Salvează fluxer-verificare';
+  String get connectionSaveTokenDialogTitle =>
+      'Salvează fișierul fluxer-verification';
 
   @override
   String get connectionVerifyButton => 'Verifică';
@@ -4945,7 +4946,8 @@ class FluxerLocalizationsRo extends FluxerLocalizations {
   String get connectionRemoveFailed => 'Nu am putut elimina conexiunea';
 
   @override
-  String get connectionTokenSavedToast => 'OpenPak-verification salvat';
+  String get connectionTokenSavedToast =>
+      'Fișierul fluxer-verification a fost salvat';
 
   @override
   String get connectionTokenSaveFailedToast => 'Nu am putut salva fișierul';

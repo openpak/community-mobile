@@ -4142,7 +4142,7 @@
     "@connectionRemoveFailed": {
         "description": "Toast shown when the delete request fails."
     },
-    "connectionTokenSavedToast": "Gemt fluxer-verificering",
+    "connectionTokenSavedToast": "Filen fluxer-verification er gemt",
     "@connectionTokenSavedToast": {
         "description": "Toast shown after the token file is saved successfully."
     },
@@ -9737,7 +9737,7 @@
     "@notificationsPushRelaySectionTitle": {
         "description": "Notification settings section title for the OpenPak push relay."
     },
-    "notificationsPushRelaySectionDescription": "{pushProvider} leverer kun push-notifikationer via sin egen tjeneste, så notifikationer til denne enhed går gennem Fluxers relæ.",
+    "notificationsPushRelaySectionDescription": "{pushProvider} leverer kun push-notifikationer via sin egen tjeneste, så notifikationer til denne enhed går gennem OpenPaks relæ.",
     "@notificationsPushRelaySectionDescription": {
         "description": "Notification settings section description explaining why the push relay exists.",
         "placeholders": {
@@ -9746,7 +9746,7 @@
             }
         }
     },
-    "notificationsPushRelayConsentLabel": "Brug Fluxers push-relæ",
+    "notificationsPushRelayConsentLabel": "Brug OpenPaks push-relæ",
     "@notificationsPushRelayConsentLabel": {
         "description": "Toggle label for agreeing to the OpenPak push relay on this device."
     },
@@ -9758,7 +9758,7 @@
     "@pushRelayConsentTitle": {
         "description": "Title of the one-time OpenPak push relay consent sheet."
     },
-    "pushRelayConsentDescription": "{pushProvider} leverer kun push-notifikationer via sin egen tjeneste, så notifikationer til denne enhed går gennem Fluxers relæ.",
+    "pushRelayConsentDescription": "{pushProvider} leverer kun push-notifikationer via sin egen tjeneste, så notifikationer til denne enhed går gennem OpenPaks relæ.",
     "@pushRelayConsentDescription": {
         "description": "Subtitle of the push relay consent sheet explaining why the relay exists.",
         "placeholders": {
@@ -17922,7 +17922,7 @@
     "@advancedCrashReportingSectionDescription": {
         "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name OpenPak as is. OpenPak is the company that runs the error tracker."
     },
-    "advancedCrashReportingDescription": "Rapporter sendes til Fluxers fejlsporing, også når du er logget ind på en anden instans. De er knyttet til et tilfældigt id for denne installation og indeholder ikke dit konto-id, instansnavne eller beskedindhold.",
+    "advancedCrashReportingDescription": "Rapporter sendes til OpenPaks fejlsporing, også når du er logget ind på en anden instans. De er knyttet til et tilfældigt id for denne installation og indeholder ikke dit konto-id, instansnavne eller beskedindhold.",
     "@advancedCrashReportingDescription": {
         "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by OpenPak, the company, never to the instance the user is signed in to, and leave out instance names, IDs and message content. Keep the name OpenPak as is."
     },
@@ -19352,7 +19352,7 @@
     "@observabilityReportingConsentSubtitle": {
         "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name OpenPak as is."
     },
-    "observabilityReportingConsentBody": "Rapporter indeholder nedbrudslogfiler, fejl, ydeevnedata, tidsmålinger af netværksanmodninger og de skærme og tryk, der førte til et problem, knyttet til et tilfældigt ID for denne installation. De indeholder aldrig beskedindhold, og de sendes kun til Fluxers egen fejlsporing. Du kan slå det fra når som helst.",
+    "observabilityReportingConsentBody": "Rapporter indeholder nedbrudslogfiler, fejl, ydeevnedata, tidsmålinger af netværksanmodninger og de skærme og tryk, der førte til et problem, knyttet til et tilfældigt ID for denne installation. De indeholder aldrig beskedindhold, og de sendes kun til OpenPaks egen fejlsporing. Du kan slå det fra når som helst.",
     "@observabilityReportingConsentBody": {
         "description": "Body copy on the post-crash crash reporting opt-in sheet explaining what is collected."
     },

@@ -4939,7 +4939,8 @@ class FluxerLocalizationsBg extends FluxerLocalizations {
   String get connectionRemoveFailed => 'Не успях да премахна връзката';
 
   @override
-  String get connectionTokenSavedToast => 'OpenPak-верификацията е запазена';
+  String get connectionTokenSavedToast =>
+      'Файлът fluxer-verification е запазен';
 
   @override
   String get connectionTokenSaveFailedToast => 'Не успях да запазя файла';

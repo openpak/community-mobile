@@ -4040,7 +4040,7 @@
     "@connectionTokenFileTitle": {
         "description": "Title of the token-file section in the verify step."
     },
-    "connectionTokenFileDescription": "**fluxer-verification**をダウンロードし、**well-known**フォルダに配置してドメインを検証できるようにしてください。",
+    "connectionTokenFileDescription": "**fluxer-verification**をダウンロードし、**.well-known**フォルダに配置してドメインを検証できるようにしてください。",
     "@connectionTokenFileDescription": {
         "description": "Explanatory text for the token-file step. **bold markers** indicate inline-code styling applied by the widget."
     },

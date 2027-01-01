@@ -6235,7 +6235,7 @@
     "@instanceUrlHelper": {
         "description": "Helper text explaining official vs self-hosted instance URLs."
     },
-    "resetToDefaultInstance": "Nollaa Fluxeriin",
+    "resetToDefaultInstance": "Nollaa OpenPakiin",
     "@resetToDefaultInstance": {
         "description": "Tooltip for the button that resets the instance URL to the official OpenPak instance."
     },
@@ -8769,7 +8769,7 @@
     "@notificationsPushRelaySectionTitle": {
         "description": "Notification settings section title for the OpenPak push relay."
     },
-    "notificationsPushRelaySectionDescription": "{pushProvider} toimittaa push-ilmoituksia vain oman palvelunsa kautta, joten tämän laitteen ilmoitukset kulkevat Fluxerin välityspalvelimen kautta.",
+    "notificationsPushRelaySectionDescription": "{pushProvider} toimittaa push-ilmoituksia vain oman palvelunsa kautta, joten tämän laitteen ilmoitukset kulkevat OpenPakin välityspalvelimen kautta.",
     "@notificationsPushRelaySectionDescription": {
         "description": "Notification settings section description explaining why the push relay exists.",
         "placeholders": {
@@ -8778,7 +8778,7 @@
             }
         }
     },
-    "notificationsPushRelayConsentLabel": "Käytä Fluxerin push-välityspalvelinta",
+    "notificationsPushRelayConsentLabel": "Käytä OpenPakin push-välityspalvelinta",
     "@notificationsPushRelayConsentLabel": {
         "description": "Toggle label for agreeing to the OpenPak push relay on this device."
     },
@@ -8790,7 +8790,7 @@
     "@pushRelayConsentTitle": {
         "description": "Title of the one-time OpenPak push relay consent sheet."
     },
-    "pushRelayConsentDescription": "{pushProvider} toimittaa push-ilmoituksia vain oman palvelunsa kautta, joten tämän laitteen ilmoitukset kulkevat Fluxerin välityspalvelimen kautta.",
+    "pushRelayConsentDescription": "{pushProvider} toimittaa push-ilmoituksia vain oman palvelunsa kautta, joten tämän laitteen ilmoitukset kulkevat OpenPakin välityspalvelimen kautta.",
     "@pushRelayConsentDescription": {
         "description": "Subtitle of the push relay consent sheet explaining why the relay exists.",
         "placeholders": {
@@ -14317,7 +14317,7 @@
         }
     },
     "premiumCompletePaymentTitle": "Suorita maksu",
-    "premiumCompletePaymentBody": "Siirryt nyt Stripeen maksun suorittamiseksi. Palaa Fluxeriin, kun olet suorittanut sen.",
+    "premiumCompletePaymentBody": "Siirryt nyt Stripeen maksun suorittamiseksi. Palaa OpenPakiin, kun olet suorittanut sen.",
     "premiumChoosePaymentMethodTitle": "Valitse maksutapa",
     "premiumPixPaymentPromptDescription": "Maksa automaattisella Pixillä valtuuttaaksesi toistuvat veloitukset suoraan brasilialaiselta pankkitililtäsi. Tai valitse käytä korttia syöttääksesi luottokorttitiedot Stripen seuraavalla näytöllä.",
     "premiumUsePix": "Käytä Pixiä",
@@ -17925,11 +17925,11 @@
     "@appIconOptionGreyscaleBrutalist": {
         "description": "App icon option for the greyscale brutalist alternate icon."
     },
-    "advancedCrashReportingSectionDescription": "Auta Fluxeria korjaamaan tämän sovelluksen bugeja jakamalla kaatumis- ja suorituskykytietoja. Tämä on oletuksena pois päältä.",
+    "advancedCrashReportingSectionDescription": "Auta OpenPakia korjaamaan tämän sovelluksen bugeja jakamalla kaatumis- ja suorituskykytietoja. Tämä on oletuksena pois päältä.",
     "@advancedCrashReportingSectionDescription": {
         "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name OpenPak as is. OpenPak is the company that runs the error tracker."
     },
-    "advancedCrashReportingDescription": "Raportit menevät Fluxerin virheenseurantaan, vaikka olisit kirjautuneena toiseen instanssiin. Ne on liitetty tämän asennuksen satunnaiseen tunnukseen, eivätkä ne sisällä tilisi tunnusta, instanssien nimiä tai viestien sisältöä.",
+    "advancedCrashReportingDescription": "Raportit menevät OpenPakin virheenseurantaan, vaikka olisit kirjautuneena toiseen instanssiin. Ne on liitetty tämän asennuksen satunnaiseen tunnukseen, eivätkä ne sisällä tilisi tunnusta, instanssien nimiä tai viestien sisältöä.",
     "@advancedCrashReportingDescription": {
         "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by OpenPak, the company, never to the instance the user is signed in to, and leave out instance names, IDs and message content. Keep the name OpenPak as is."
     },
@@ -19352,7 +19352,7 @@
     "@observabilityReportingConsentSubtitle": {
         "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name OpenPak as is."
     },
-    "observabilityReportingConsentBody": "Raportit sisältävät kaatumislokeja, virheitä, suorituskykytietoja, verkkopyyntöjen ajoituksia sekä näkymät ja napautukset, jotka johtivat ongelmaan, ja ne yhdistetään tämän asennuksen satunnaiseen tunnukseen. Ne eivät koskaan sisällä viestien sisältöä, ja ne menevät vain Fluxerin omaan virheenseurantaan. Voit poistaa tämän käytöstä milloin tahansa.",
+    "observabilityReportingConsentBody": "Raportit sisältävät kaatumislokeja, virheitä, suorituskykytietoja, verkkopyyntöjen ajoituksia sekä näkymät ja napautukset, jotka johtivat ongelmaan, ja ne yhdistetään tämän asennuksen satunnaiseen tunnukseen. Ne eivät koskaan sisällä viestien sisältöä, ja ne menevät vain OpenPakin omaan virheenseurantaan. Voit poistaa tämän käytöstä milloin tahansa.",
     "@observabilityReportingConsentBody": {
         "description": "Body copy on the post-crash crash reporting opt-in sheet explaining what is collected."
     },

@@ -4996,7 +4996,7 @@
             }
         }
     },
-    "connectionSaveTokenDialogTitle": "Spremi fluxer-verifikaciju",
+    "connectionSaveTokenDialogTitle": "Spremi datoteku fluxer-verification",
     "@connectionSaveTokenDialogTitle": {
         "description": "Title of the save-file dialog opened by the download button."
     },
@@ -5080,7 +5080,7 @@
     "@connectionRemoveFailed": {
         "description": "Toast shown when the delete request fails."
     },
-    "connectionTokenSavedToast": "OpenPak-verifikacija spremljena",
+    "connectionTokenSavedToast": "Datoteka fluxer-verification je spremljena",
     "@connectionTokenSavedToast": {
         "description": "Toast shown after the token file is saved successfully."
     },
@@ -11212,7 +11212,7 @@
     "@notificationsPushRelaySectionTitle": {
         "description": "Notification settings section title for the OpenPak push relay."
     },
-    "notificationsPushRelaySectionDescription": "{pushProvider} isporučuje push obavijesti samo preko vlastite usluge, pa obavijesti za ovaj uređaj idu kroz Fluxerov prijenosnik.",
+    "notificationsPushRelaySectionDescription": "{pushProvider} isporučuje push obavijesti samo preko vlastite usluge, pa obavijesti za ovaj uređaj idu kroz OpenPak prijenosnik.",
     "@notificationsPushRelaySectionDescription": {
         "description": "Notification settings section description explaining why the push relay exists.",
         "placeholders": {
@@ -11221,7 +11221,7 @@
             }
         }
     },
-    "notificationsPushRelayConsentLabel": "Koristi Fluxerov push prijenosnik",
+    "notificationsPushRelayConsentLabel": "Koristi OpenPak push prijenosnik",
     "@notificationsPushRelayConsentLabel": {
         "description": "Toggle label for agreeing to the OpenPak push relay on this device."
     },
@@ -11233,7 +11233,7 @@
     "@pushRelayConsentTitle": {
         "description": "Title of the one-time OpenPak push relay consent sheet."
     },
-    "pushRelayConsentDescription": "{pushProvider} isporučuje push obavijesti samo preko vlastite usluge, pa obavijesti za ovaj uređaj idu kroz Fluxerov prijenosnik.",
+    "pushRelayConsentDescription": "{pushProvider} isporučuje push obavijesti samo preko vlastite usluge, pa obavijesti za ovaj uređaj idu kroz OpenPak prijenosnik.",
     "@pushRelayConsentDescription": {
         "description": "Subtitle of the push relay consent sheet explaining why the relay exists.",
         "placeholders": {
@@ -17942,11 +17942,11 @@
     "@appIconOptionGreyscaleBrutalist": {
         "description": "App icon option for the greyscale brutalist alternate icon."
     },
-    "advancedCrashReportingSectionDescription": "Pomozite Fluxeru ispraviti pogreške u ovoj aplikaciji dijeljenjem podataka o rušenjima i performansama. Ovo je prema zadanim postavkama isključeno.",
+    "advancedCrashReportingSectionDescription": "Pomozite OpenPaku ispraviti pogreške u ovoj aplikaciji dijeljenjem podataka o rušenjima i performansama. Ovo je prema zadanim postavkama isključeno.",
     "@advancedCrashReportingSectionDescription": {
         "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name OpenPak as is. OpenPak is the company that runs the error tracker."
     },
-    "advancedCrashReportingDescription": "Izvješća idu u Fluxerov sustav za praćenje pogrešaka, čak i kada ste prijavljeni na drugu instancu. Povezana su s nasumičnim ID-om ove instalacije i ne sadrže ID vašeg računa, nazive instanci ni sadržaj poruka.",
+    "advancedCrashReportingDescription": "Izvješća idu u OpenPak sustav za praćenje pogrešaka, čak i kada ste prijavljeni na drugu instancu. Povezana su s nasumičnim ID-om ove instalacije i ne sadrže ID vašeg računa, nazive instanci ni sadržaj poruka.",
     "@advancedCrashReportingDescription": {
         "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by OpenPak, the company, never to the instance the user is signed in to, and leave out instance names, IDs and message content. Keep the name OpenPak as is."
     },
@@ -17985,7 +17985,7 @@
             }
         }
     },
-    "instanceRequiresNewerClient": "{domain} koristi noviju verziju Fluxera od ove aplikacije. Ažurirajte aplikaciju pa pokušajte ponovno.",
+    "instanceRequiresNewerClient": "{domain} koristi noviju verziju OpenPaka od ove aplikacije. Ažurirajte aplikaciju pa pokušajte ponovno.",
     "@instanceRequiresNewerClient": {
         "description": "Error when the instance speaks a protocol generation this client does not support.",
         "placeholders": {
@@ -19369,7 +19369,7 @@
     "@observabilityReportingConsentSubtitle": {
         "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name OpenPak as is."
     },
-    "observabilityReportingConsentBody": "Izvješća sadrže zapise o rušenju, pogreške, podatke o performansama, trajanje mrežnih zahtjeva te zaslone i dodire koji su doveli do problema, povezane s nasumičnim ID-om ove instalacije. Nikada ne sadrže sadržaj poruka i šalju se samo Fluxerovu vlastitom sustavu za praćenje pogrešaka. Ovo možete isključiti u bilo kojem trenutku.",
+    "observabilityReportingConsentBody": "Izvješća sadrže zapise o rušenju, pogreške, podatke o performansama, trajanje mrežnih zahtjeva te zaslone i dodire koji su doveli do problema, povezane s nasumičnim ID-om ove instalacije. Nikada ne sadrže sadržaj poruka i šalju se samo sustavu OpenPaka za praćenje pogrešaka. Ovo možete isključiti u bilo kojem trenutku.",
     "@observabilityReportingConsentBody": {
         "description": "Body copy on the post-crash crash reporting opt-in sheet explaining what is collected."
     },

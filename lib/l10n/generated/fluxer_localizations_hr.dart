@@ -4854,7 +4854,8 @@ class FluxerLocalizationsHr extends FluxerLocalizations {
   }
 
   @override
-  String get connectionSaveTokenDialogTitle => 'Spremi fluxer-verifikaciju';
+  String get connectionSaveTokenDialogTitle =>
+      'Spremi datoteku fluxer-verification';
 
   @override
   String get connectionVerifyButton => 'Potvrdi';
@@ -4925,7 +4926,8 @@ class FluxerLocalizationsHr extends FluxerLocalizations {
   String get connectionRemoveFailed => 'Nije moguće ukloniti vezu';
 
   @override
-  String get connectionTokenSavedToast => 'OpenPak-verifikacija spremljena';
+  String get connectionTokenSavedToast =>
+      'Datoteka fluxer-verification je spremljena';
 
   @override
   String get connectionTokenSaveFailedToast =>
@@ -12272,12 +12274,12 @@ class FluxerLocalizationsHr extends FluxerLocalizations {
 
   @override
   String notificationsPushRelaySectionDescription(String pushProvider) {
-    return '$pushProvider isporučuje push obavijesti samo preko vlastite usluge, pa obavijesti za ovaj uređaj idu kroz Fluxerov prijenosnik.';
+    return '$pushProvider isporučuje push obavijesti samo preko vlastite usluge, pa obavijesti za ovaj uređaj idu kroz OpenPak prijenosnik.';
   }
 
   @override
   String get notificationsPushRelayConsentLabel =>
-      'Koristi Fluxerov push prijenosnik';
+      'Koristi OpenPak push prijenosnik';
 
   @override
   String get notificationsPushRelayConsentDescription =>
@@ -12288,7 +12290,7 @@ class FluxerLocalizationsHr extends FluxerLocalizations {
 
   @override
   String pushRelayConsentDescription(String pushProvider) {
-    return '$pushProvider isporučuje push obavijesti samo preko vlastite usluge, pa obavijesti za ovaj uređaj idu kroz Fluxerov prijenosnik.';
+    return '$pushProvider isporučuje push obavijesti samo preko vlastite usluge, pa obavijesti za ovaj uređaj idu kroz OpenPak prijenosnik.';
   }
 
   @override
@@ -12449,7 +12451,7 @@ class FluxerLocalizationsHr extends FluxerLocalizations {
 
   @override
   String get advancedCrashReportingSectionDescription =>
-      'Pomozite Fluxeru ispraviti pogreške u ovoj aplikaciji dijeljenjem podataka o rušenjima i performansama. Ovo je prema zadanim postavkama isključeno.';
+      'Pomozite OpenPaku ispraviti pogreške u ovoj aplikaciji dijeljenjem podataka o rušenjima i performansama. Ovo je prema zadanim postavkama isključeno.';
 
   @override
   String get advancedPerformanceReportingLabel =>
@@ -12457,7 +12459,7 @@ class FluxerLocalizationsHr extends FluxerLocalizations {
 
   @override
   String get advancedCrashReportingDescription =>
-      'Izvješća idu u Fluxerov sustav za praćenje pogrešaka, čak i kada ste prijavljeni na drugu instancu. Povezana su s nasumičnim ID-om ove instalacije i ne sadrže ID vašeg računa, nazive instanci ni sadržaj poruka.';
+      'Izvješća idu u OpenPak sustav za praćenje pogrešaka, čak i kada ste prijavljeni na drugu instancu. Povezana su s nasumičnim ID-om ove instalacije i ne sadrže ID vašeg računa, nazive instanci ni sadržaj poruka.';
 
   @override
   String get observabilityReportingConsentTitle => 'Pomozite ispraviti rušenja';
@@ -12468,7 +12470,7 @@ class FluxerLocalizationsHr extends FluxerLocalizations {
 
   @override
   String get observabilityReportingConsentBody =>
-      'Izvješća sadrže zapise o rušenju, pogreške, podatke o performansama, trajanje mrežnih zahtjeva te zaslone i dodire koji su doveli do problema, povezane s nasumičnim ID-om ove instalacije. Nikada ne sadrže sadržaj poruka i šalju se samo Fluxerovu vlastitom sustavu za praćenje pogrešaka. Ovo možete isključiti u bilo kojem trenutku.';
+      'Izvješća sadrže zapise o rušenju, pogreške, podatke o performansama, trajanje mrežnih zahtjeva te zaslone i dodire koji su doveli do problema, povezane s nasumičnim ID-om ove instalacije. Nikada ne sadrže sadržaj poruka i šalju se samo sustavu OpenPaka za praćenje pogrešaka. Ovo možete isključiti u bilo kojem trenutku.';
 
   @override
   String observabilityReportingConsentEnableLater(String reportingToggle) {
@@ -13346,7 +13348,7 @@ class FluxerLocalizationsHr extends FluxerLocalizations {
 
   @override
   String instanceRequiresNewerClient(String domain) {
-    return '$domain koristi noviju verziju Fluxera od ove aplikacije. Ažurirajte aplikaciju pa pokušajte ponovno.';
+    return '$domain koristi noviju verziju OpenPaka od ove aplikacije. Ažurirajte aplikaciju pa pokušajte ponovno.';
   }
 
   @override

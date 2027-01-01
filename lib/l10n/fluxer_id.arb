@@ -4996,7 +4996,7 @@
             }
         }
     },
-    "connectionSaveTokenDialogTitle": "Simpan verifikasi fluxer",
+    "connectionSaveTokenDialogTitle": "Simpan berkas fluxer-verification",
     "@connectionSaveTokenDialogTitle": {
         "description": "Title of the save-file dialog opened by the download button."
     },
@@ -5080,7 +5080,7 @@
     "@connectionRemoveFailed": {
         "description": "Toast shown when the delete request fails."
     },
-    "connectionTokenSavedToast": "OpenPak-verifikasi tersimpan",
+    "connectionTokenSavedToast": "Berkas fluxer-verification tersimpan",
     "@connectionTokenSavedToast": {
         "description": "Toast shown after the token file is saved successfully."
     },
