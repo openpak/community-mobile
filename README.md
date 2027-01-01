@@ -117,3 +117,15 @@ The app's UnifiedPush connector handles decryption. A new endpoint needs a
 matching sender route. Changing the provider must use a fresh registration,
 never a rewritten endpoint. Test with an empty selection, a saved external
 provider and alerts off. Confirm the last unregister stops the service.
+
+### Android release verification
+
+The Android release branch builds the pinned Community source on three isolated
+GitHub runners. The build jobs have read-only repository access. They use the
+F-Droid build recipe, verify the media libraries, scan the packages and check
+the version, ABI, Android permissions and localized labels. The ARM64 job
+also compares the source archive with the Git trees of the app and both
+submodules, including symlinks and executable modes.
+
+Only an independently verified set of unsigned artifacts is eligible for
+signing. A branch update does not distribute an update to installed clients.
