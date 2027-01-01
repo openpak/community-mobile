@@ -16,9 +16,9 @@ RepoType: git
 Repo: https://github.com/openpak/community-mobile.git
 
 Builds:
-  - versionName: 2027.1.1
-    versionCode: 32151
-    commit: fdroid-community-v2027.1.1
+  - versionName: 2027.1.2
+    versionCode: 32161
+    commit: fdroid-community-v2027.1.2
     submodules: true
     sudo:
       - apt-get update
@@ -59,9 +59,9 @@ Builds:
       - VERSION_NAME=$$VERSION$$ BUILD_NUMBER=$$VERCODE$$ bash tool/fdroid/build.sh
     ndk: r28c
 
-  - versionName: 2027.1.1
-    versionCode: 32152
-    commit: fdroid-community-v2027.1.1
+  - versionName: 2027.1.2
+    versionCode: 32162
+    commit: fdroid-community-v2027.1.2
     submodules: true
     sudo:
       - apt-get update
@@ -102,9 +102,9 @@ Builds:
       - VERSION_NAME=$$VERSION$$ BUILD_NUMBER=$$VERCODE$$ bash tool/fdroid/build.sh
     ndk: r28c
 
-  - versionName: 2027.1.1
-    versionCode: 32153
-    commit: fdroid-community-v2027.1.1
+  - versionName: 2027.1.2
+    versionCode: 32163
+    commit: fdroid-community-v2027.1.2
     submodules: true
     sudo:
       - apt-get update
@@ -152,5 +152,5 @@ VercodeOperation:
   - '%c * 10 + 2'
   - '%c * 10 + 3'
 UpdateCheckData: tool/release/android_release_version.properties|versionCode=(\d+)|.|versionName=(.+)
-CurrentVersion: 2027.1.1
-CurrentVersionCode: 32153
+CurrentVersion: 2027.1.2
+CurrentVersionCode: 32163

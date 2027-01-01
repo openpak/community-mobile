@@ -79,7 +79,7 @@ decode on its own while MediaKit fails to resolve its Android files directory.
 ## Catalogue updates
 
 Publish the source archive, all three signed APKs and SHA256SUMS together
-on the same release. Use a tag such as `fdroid-community-v2027.1.1` after verifying the
+on the same release. Use a tag such as `fdroid-community-v2027.1.2` after verifying the
 Android version name and code against the finished APK. Keep the listing,
 screenshots and versioned release notes under `fastlane/metadata/android/en-US`.
 Run `flutter test test/build/fdroid_dart_defines_test.dart test/build/sync_android_release_version_test.dart` to check the Flutter pin, release versions and localized notes.
@@ -90,14 +90,14 @@ checkout and inspect the resulting recipe before requesting inclusion.
 ### Architecture-specific downloads
 
 The F-Droid template builds one package per architecture. The ordinary
-local build still produces a universal APK. For base version code 3215,
+local build still produces a universal APK. For base version code 3216,
 the catalogue uses the following mapping.
 
 | Flutter target | Android ABI | Version code |
 | --- | --- | --- |
-| android-arm | armeabi-v7a | 32151 |
-| android-arm64 | arm64-v8a | 32152 |
-| android-x64 | x86_64 | 32153 |
+| android-arm | armeabi-v7a | 32161 |
+| android-arm64 | arm64-v8a | 32162 |
+| android-x64 | x86_64 | 32163 |
 
 Keep the targets in that order. Each code is ten times the base plus
 the row number, so every new group sorts above the preceding one.

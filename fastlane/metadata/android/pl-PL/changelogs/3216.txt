@@ -1,0 +1,1 @@
+Po ponownym uruchomieniu Community nie otrzymasz już powtórnych powiadomień o przeczytanych wiadomościach. Jeśli logowanie się zatrzyma, sprawdź połączenie i wybierz „Ponów próbę”. Gdy odzyskasz połączenie, Community automatycznie ponowi próbę. Poprawiliśmy też tłumaczenia i instrukcje weryfikacji domeny.

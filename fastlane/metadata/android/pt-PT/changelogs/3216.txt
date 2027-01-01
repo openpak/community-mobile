@@ -1,0 +1,1 @@
+As mensagens já lidas deixam de gerar notificações repetidas ao reiniciar a aplicação Community. Se o início de sessão ficar bloqueado, verifica a ligação e toca em Tentar novamente. A aplicação Community volta a tentar quando recuperares a ligação. Corrigimos traduções e instruções para verificar domínios.

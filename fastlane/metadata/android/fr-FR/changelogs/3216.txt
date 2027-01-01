@@ -1,0 +1,1 @@
+Les messages déjà lus ne déclenchent plus de nouvelles notifications au redémarrage de Community. Si la connexion au compte reste bloquée, vérifiez votre accès à Internet et appuyez sur Réessayer. Community réessaie aussi automatiquement au retour du réseau. Nous avons corrigé des traductions et les instructions de vérification des domaines.
