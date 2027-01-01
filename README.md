@@ -120,7 +120,9 @@ provider and alerts off. Confirm the last unregister stops the service.
 
 ### Android release verification
 
-The Android release branch builds the pinned Community source on three isolated
+After merging the release source, push a new `fdroid-community-vYYYY.M.N`
+tag matching the Android version properties and catalogue recipe. The tag
+builds its exact commit on three isolated
 GitHub runners. The build jobs have read-only repository access. They use the
 F-Droid build recipe, verify the media libraries, scan the packages and check
 the version, ABI, Android permissions and localized labels. The ARM64 job
@@ -128,4 +130,6 @@ also compares the source archive with the Git trees of the app and both
 submodules, including symlinks and executable modes.
 
 Only an independently verified set of unsigned artifacts is eligible for
-signing. A branch update does not distribute an update to installed clients.
+signing. The manual signing workflow is pinned to the reviewed 2027.1.3
+artifacts and environment. Review the run, tag, digests and access policy
+again before preparing a new signing job. Branch updates do not build APKs.
