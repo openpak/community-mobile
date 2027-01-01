@@ -1,0 +1,163 @@
+name: Sign verified Android release
+on:
+  push:
+    branches: [android-release-2027.1.3]
+    paths: ['.github/workflows/sign-android.yml']
+permissions: {}
+jobs:
+  sign:
+    if: github.repository == 'openpak/community-mobile' && github.actor == 'tobagin' && github.event_name == 'push'
+    environment: community-sign-2027-1-3
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      actions: read
+    steps:
+      - name: Require the reviewed candidate run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/53155421874" | jq -e '
+            .conclusion == "success" and .head_sha == "23fb696af32e730f89906bc5a14e0e4bffa0f567" and
+            .path == ".github/workflows/android.yml" and .event == "push" and
+            .head_branch == "android-release-2027.1.3" and .actor.login == "tobagin"'
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          github-token: ${{ github.token }}
+          run-id: 53155421874
+          pattern: candidate-*
+          path: unsigned
+          merge-multiple: true
+      - name: Check approved build digests
+        working-directory: unsigned
+        run: |
+          set -euo pipefail
+          test "$(find . -mindepth 1 | wc -l)" = 4
+          test "$(find . -type f | wc -l)" = 4
+          sha256sum --strict -c - <<'SUMS'
+          a626bc48b65ba53151318705d7a6593fdf241cd49a9df3ee7fe69331820e637a  OpenPak-Community-2027.1.3-arm64-v8a.apk
+          0054af94dda79551215cc9cb5d0d2f9454e558d21d7492d9b2af6f7b72cae848  OpenPak-Community-2027.1.3-armeabi-v7a.apk
+          03c0c4c42ade9584245667f3deadfcd64a06d02ad2077ec31a08fcc59a94d2b8  OpenPak-Community-2027.1.3-source.tar.gz
+          4d407cbf71514bd68451b6156e7adcf1aa4329704b814099d5e710adc22d2825  OpenPak-Community-2027.1.3-x86_64.apk
+          SUMS
+          python3 - <<'PY'
+          import zipfile, hashlib, pathlib, json
+          def groups(path):
+              out={}
+              with zipfile.ZipFile(path) as z:
+                  for n in sorted(z.namelist()):
+                      k=n if n.endswith(('.dex','.so','.prof','.profm','.arsc','.xml')) and not n.startswith('res/') else n.split('/')[0]
+                      out.setdefault(k,hashlib.sha256()).update(n.encode()+b'\0'+hashlib.sha256(z.read(n)).digest())
+              return {k:v.hexdigest() for k,v in out.items()}
+          for abi,local in {'armeabi-v7a': {'AndroidManifest.xml': 'e2a91025b801ea8726f402cfe13eed2e089a122112a5646f5aba5f7797ca86e4', 'DebugProbesKt.bin': '10b908ea64d90c57008915384320246866e83e638785db5186ccd8f2216b223c', 'META-INF': 'eb254f34ff74189360d9febc1543930812e5882eff4b817f5408f53939555ce4', 'androidsupportmultidexversion.txt': '5035cc876ae6167e313fec86cd8e24ece8c74fb3f105c1b350a54051a1f42b80', 'assets': '72a904b61fa6400b1ce2c1c61f293f1527c7858be291086ce71733a345a2a6b7', 'assets/dexopt/baseline.prof': '34af7faa167033d8d5d3acab32e31d72e400ef2967a4382713f1754eeb16296c', 'assets/dexopt/baseline.profm': 'ae8e9fd5ae14615a908014d96f43b4264dcd85b621e3478187204112482e5231', 'classes.dex': '62d98b5ba1c9d12dd50423ea7cdb30bfe13ee246d86b5aceda1746c4b69df2b7', 'classes2.dex': '07e50b518831a7c04f43c90d7b569c2a7a57fcfc5f13f8457c9c6fc0f1de71b8', 'kotlin-tooling-metadata.json': '8eb0b0060f1dfd075021a5fcbd115e42c6927976ff04901dea4faa1ef3547e0e', 'kotlin': '20c286a2861c3b14ddeddadd7be347d29b54bcfe0c27e21fe1249d0961989f14', 'lib/armeabi-v7a/libapp.so': '5cc5d37ee65549d8744703338a0f9f393bb7adcfbf18e602d0ba935a4f9c9f2c', 'lib/armeabi-v7a/libavcodec.so': '56a70aa54404e61d83aafa577a512123bc54c9657cb474e4d16bb92fc37928ed', 'lib/armeabi-v7a/libavdevice.so': '768d5c6b3a07198b91ff6c3d4f506babb67e7d9f301b6968e6be2fc9d3c2b597', 'lib/armeabi-v7a/libavfilter.so': '6c52b98ebadae3cccfa412957fd8d72a43d1fc7aebfa28df3e335d5e01771395', 'lib/armeabi-v7a/libavformat.so': '2b177a06dbbd28f186d27dde281d1777dba1c4ad3b85e7c9e7ed8270e4c4876b', 'lib/armeabi-v7a/libavutil.so': 'b943b504fc0801deebe791d7f64639f763ebf214b75f13be02db3d24fc785e32', 'lib/armeabi-v7a/libc++_shared.so': '82502436f7090e76240ec42d23f295efcac911c50ce30f8fd103ff1a94771160', 'lib/armeabi-v7a/libcnativeapi.so': '4d2a7539c981c838755904bc3e9e53e96235754048baea636c7d6bd3f8252dda', 'lib/armeabi-v7a/libdartjni.so': 'acaeb477a98f7bcb4e218c8f8a440ca145f0c985af26583bf3d2344b6dc33548', 'lib/armeabi-v7a/libdatastore_shared_counter.so': '1ea9377ab5eb974984bcdebff0712baa691cb2813de7a29d417c25edc6d22e52', 'lib/armeabi-v7a/libflutter.so': 'e4392579173c1ed7a03e0bfc28a3f907137924df00bfb619301e65b7f1d8ed26', 'lib/armeabi-v7a/libfluxer_altcha.so': '5dea94573224349f1ae3a5a8cf1848375884f5656c242fc5384143e5e745eaea', 'lib/armeabi-v7a/libfluxer_markdown_parser.so': '7faf898143437aaebe908372a932b155939fa025e1de5fd8234905cb5ce4e6c4', 'lib/armeabi-v7a/libfluxer_voice.so': '17a3e1a0d04831eb9c8784a40cbe54283a3adb9de3dd2e9dc0adea2ed48996bc', 'lib/armeabi-v7a/libjingle_peerconnection_so.so': '93f656ab67cefe4dc211b4c48a72e7a84eaa725867bcca116a9bc6fd7e7d631a', 'lib/armeabi-v7a/liblivekit_ffi.so': 'e417614026c7b666ad19b1a9b407c313896fde06ada67e2bb93592913aed6cf9', 'lib/armeabi-v7a/libmeasure-ndk.so': '337b79b70b8ccc7b1d73b658610dbb59b7f95c66335856fb5bcd871b48a4f69c', 'lib/armeabi-v7a/libmediakitandroidhelper.so': 'a6a464fdf0bf3faca6e23a44f17ad5c91284a5046dbd5e15b13f35c4fa4bfa02', 'lib/armeabi-v7a/libmpv.so': '644e3578cb8ee72477ba07e346ca531764df45645f8b3b73a533df009237019c', 'lib/armeabi-v7a/libnoise.so': '8765c722b480ffc32fd07f9c8ad886fa9697dcd4ffc53c783cab32a1a87d5973', 'lib/armeabi-v7a/libplayer.so': '2f6af91d16fd58851654afcf23109455665cbde7a8c8c21c7dfc3dde99227df8', 'lib/armeabi-v7a/libsqlite3.so': '1253a0fe4fc53262d94c4af40bde45aa5a850d9a087607c6a4283814013be819', 'lib/armeabi-v7a/libswresample.so': 'e93938beb568d015cf7e30ac374f645615e0aa23aa630d9fb4314567e1ad5308', 'lib/armeabi-v7a/libswscale.so': '672c5eefa7f27b5a39f8ab68b6410453a4d9633b8777eba61cbd50f7fb9aee42', 'lib/armeabi-v7a/libzstd.so': '4735eb8eb8d8e79aaac18d817c0243f0ee2629ac540692ae1069afd657e47e3f', 'okhttp3': 'f7c7176b0d2e0e8e8c0463ee4e16f4d9e431c3638b8dfbdf091185a4d9931931', 'org': 'aba5a74a7387fc3a859309515eaed733f62f71219b278f73be31cd0f59ac46ba', 'res': '76f0fd532e0695554c49e368f9e799c385470ffa5ee414833e0763a16692a93a', 'resources.arsc': '697cc27b75765a0a417ba03b8a519b33b5432c21e040d22fc26ba31019d23569'}, 'arm64-v8a': {'AndroidManifest.xml': '1158d20294a80554e22e70b3bedda3c5320217b7318b2bf9f2c7a43edb29b1a2', 'DebugProbesKt.bin': '10b908ea64d90c57008915384320246866e83e638785db5186ccd8f2216b223c', 'META-INF': 'eb254f34ff74189360d9febc1543930812e5882eff4b817f5408f53939555ce4', 'androidsupportmultidexversion.txt': '5035cc876ae6167e313fec86cd8e24ece8c74fb3f105c1b350a54051a1f42b80', 'assets': 'bb6283f35c214aaa96249195c73bc87ea46e790953a3c00e14e019970ca5e6b7', 'assets/dexopt/baseline.prof': '34af7faa167033d8d5d3acab32e31d72e400ef2967a4382713f1754eeb16296c', 'assets/dexopt/baseline.profm': 'ae8e9fd5ae14615a908014d96f43b4264dcd85b621e3478187204112482e5231', 'classes.dex': '62d98b5ba1c9d12dd50423ea7cdb30bfe13ee246d86b5aceda1746c4b69df2b7', 'classes2.dex': '07e50b518831a7c04f43c90d7b569c2a7a57fcfc5f13f8457c9c6fc0f1de71b8', 'kotlin-tooling-metadata.json': '8eb0b0060f1dfd075021a5fcbd115e42c6927976ff04901dea4faa1ef3547e0e', 'kotlin': '20c286a2861c3b14ddeddadd7be347d29b54bcfe0c27e21fe1249d0961989f14', 'lib/arm64-v8a/libapp.so': '79361375dd514726afb145ca1af60655b9cc254dfbada2a5b3cafa2d55382e7d', 'lib/arm64-v8a/libavcodec.so': 'ae5effd729ad99ceef3f890e8346edcb71a1309283cbb0fdcb7daa53471c5727', 'lib/arm64-v8a/libavdevice.so': 'ab6882ea17655255350df4fdefcd45a5db679abf98573fa18b373141db3d7fba', 'lib/arm64-v8a/libavfilter.so': '5100f17a7842e841fd6e89edaa92da05113d3c845e86c995b5ab18d4267d49fa', 'lib/arm64-v8a/libavformat.so': '4e6e7f15368100ba437c0cd67b6a7745b43252717f027e63687f89c2af873e59', 'lib/arm64-v8a/libavutil.so': 'ffb9bd014780efe2b34d7e26995e709233e5efaa586947572d99ee2252716073', 'lib/arm64-v8a/libc++_shared.so': 'd6e0c9592b036c21180b1888e62c97d34247655214643d8ae2cd2a71b3591566', 'lib/arm64-v8a/libcnativeapi.so': '4ef15a19834a59cc44c235e3674c3f0a39e722317e62ca964063f80f9664143f', 'lib/arm64-v8a/libdartjni.so': '74a3e07d0c6aefc93840d400aabab14d8b8e6e2221dcfba2d29088314cba2560', 'lib/arm64-v8a/libdatastore_shared_counter.so': '0893633c157e0b94f240fe2666ae2fcb57eb4d3026d350644c7fe48e353c0f22', 'lib/arm64-v8a/libflutter.so': '1d61bd086e3ecf75705a6f68c5a40ed0a514e5d4837b507dd20a072ef265d558', 'lib/arm64-v8a/libfluxer_altcha.so': 'd1c01e02ad7e08be36c6cfb0350670825550a157d258b1dff2bc45d91e72aaee', 'lib/arm64-v8a/libfluxer_markdown_parser.so': '2ec5dd2610dcd9dfa7612751afea3e048e8e6e89561d89ac83d6215e46969ee1', 'lib/arm64-v8a/libfluxer_voice.so': '5cbfafc80565052fb472716dd1e3cf72b43363166962ae6a29042c6ed2e86abc', 'lib/arm64-v8a/libjingle_peerconnection_so.so': '72684bf835dab94674bcbf36d60e59e38a040aa7fc113538420f90d90cce240f', 'lib/arm64-v8a/liblivekit_ffi.so': 'e61f13e7e3dfec758b465f6abf47e6589429d5ba9e9c2c24992f6dc554bed29c', 'lib/arm64-v8a/libmeasure-ndk.so': '253ebf284ad65b5cd112de2028baf5cb01783c4555f04fe603bd77108029ec2f', 'lib/arm64-v8a/libmediakitandroidhelper.so': '17793e54a6bc4930aa45ab9f8e7037c8c72b4fa2778a792c4875fe8d37462bb5', 'lib/arm64-v8a/libmpv.so': '72312e8237d8d7da58bcef627ac0c2d9a6b70a973c990c274d5df24cfea723b5', 'lib/arm64-v8a/libnoise.so': 'a4a168af43c092e7b80381ce555346fafe09e1efea6eff457d61aeeb33ea705b', 'lib/arm64-v8a/libplayer.so': '6f61722cbeb4ec7c9744c3f18339b4d063a7f18200e95144ec460d721c30fccc', 'lib/arm64-v8a/libsqlite3.so': '053d494d56416234e423708165f4c1f410b73f6482d3cabd547588dd00b41f15', 'lib/arm64-v8a/libswresample.so': 'f41f095fa1c2db63742b71c5f47cf3c55f4b0a2ecd6f13c82525a097d861234e', 'lib/arm64-v8a/libswscale.so': 'b9dfb36db9f215dac8edcbdcba7586cf9e5c0334167a760d2b241a8825bac04f', 'lib/arm64-v8a/libzstd.so': '7d2a0f7443269df855e707b2f31ad7a3ed6581e8fdd855697295416c8a44ae84', 'okhttp3': 'f7c7176b0d2e0e8e8c0463ee4e16f4d9e431c3638b8dfbdf091185a4d9931931', 'org': 'aba5a74a7387fc3a859309515eaed733f62f71219b278f73be31cd0f59ac46ba', 'res': '76f0fd532e0695554c49e368f9e799c385470ffa5ee414833e0763a16692a93a', 'resources.arsc': '697cc27b75765a0a417ba03b8a519b33b5432c21e040d22fc26ba31019d23569'}}.items():
+              remote=groups('OpenPak-Community-2027.1.3-'+abi+'.apk')
+              print(abi,'changed groups', sorted(k for k in set(local)|set(remote) if local.get(k)!=remote.get(k)))
+          PY
+      - name: Sign on the isolated runner
+        env:
+          OPENPAK_RELEASE_JKS_B64: ${{ secrets.OPENPAK_RELEASE_JKS_B64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+        run: |
+          set -euo pipefail
+          umask 077
+          tools="$ANDROID_HOME/build-tools/36.0.0"
+          key=$(mktemp "$RUNNER_TEMP/keystore.XXXXXXXX")
+          trap 'rm -f -- "$key"' EXIT
+          printf '%s' "$OPENPAK_RELEASE_JKS_B64" | base64 -d > "$key"
+          unset OPENPAK_RELEASE_JKS_B64
+          mkdir signed
+          for apk in unsigned/*.apk; do
+            "$tools/apksigner" sign --alignment-preserved true --v4-signing-enabled false \
+              --ks "$key" --ks-pass env:KEYSTORE_PASSWORD --out "signed/${apk##*/}" "$apk"
+          done
+      - name: Verify the certificate, identity and signed payloads
+        run: |
+          set -euo pipefail
+          tools="$ANDROID_HOME/build-tools/36.0.0"
+          cp unsigned/OpenPak-Community-2027.1.3-source.tar.gz signed/
+          for abi in armeabi-v7a arm64-v8a x86_64; do
+            case "$abi" in armeabi-v7a) code=32171;;arm64-v8a) code=32172;;x86_64) code=32173;;esac
+            apk=signed/OpenPak-Community-2027.1.3-$abi.apk
+            "$tools/zipalign" -c -P 16 4 "$apk"
+            "$tools/apksigner" verify --verbose --print-certs "$apk" > result
+            grep -Fx 'Signer #1 certificate SHA-256 digest: 4e905a4e9caab23d9a85345b4320e85f263ee32fe7020c5833d3842e79c1cb06' result
+            grep -Fx 'Verified using v2 scheme (APK Signature Scheme v2): true' result
+            "$tools/aapt" dump badging "$apk" > info
+            grep -F "package: name='org.openpak.community' versionCode='$code' versionName='2027.1.3'" info
+            grep -Fx "native-code: '$abi'" info
+            python3 - "$apk" <<'PY'
+          import sys, zipfile, pathlib
+          f = pathlib.Path(sys.argv[1])
+          with zipfile.ZipFile(f) as apk, zipfile.ZipFile('unsigned/'+f.name) as src:
+              assert len(set(apk.namelist())) == len(apk.namelist())
+              assert all(apk.read(n) == src.read(n) for n in src.namelist())
+              assert all(n.startswith('META-INF/') for n in set(apk.namelist()) - set(src.namelist()))
+          PY
+          done
+          cd signed
+          sha256sum *.apk *.tar.gz | tee SHA256SUMS
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: signed-community
+          path: signed/*
+          if-no-files-found: error
+          retention-days: 3
+          compression-level: 0
+
+  stage:
+    needs: sign
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: signed-community
+          path: signed
+      - name: Prepare the draft without publishing
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          cd signed
+          sha256sum -c SHA256SUMS
+          test "$(find . -type f | wc -l)" = 5
+          tag=fdroid-community-v2027.1.3
+          gh api --paginate "repos/$GH_REPO/releases" --jq '.[]|.tag_name' > ../existing
+          if grep -Fxq "$tag" ../existing; then exit 1; fi
+          cat > ../notes <<'NOTES'
+          You can now turn on Community notifications without installing a separate delivery app. Android shows an ongoing notification while OpenPak is connected. If you already chose a provider, your selection stays in place.
+
+          ### Install or update
+
+          Choose one APK for Android 7.1 or later.
+
+          - **arm64-v8a** for most recent Android phones
+          - **armeabi-v7a** for older 32-bit ARM devices
+          - **x86_64** for compatible Intel and AMD devices and emulators
+
+          If Android rejects an update, keep your current installation and contact [OpenPak Help](https://openpak.org/help).
+
+          The attached OpenPak source archive includes both submodules. **SHA256SUMS** covers that archive and all three APKs. This preview is available on GitHub ahead of F-Droid submission.
+          NOTES
+          gh release create "$tag" --draft --prerelease --latest=false --target 06f54a8ea1fd45db8cbd8563d86e680e1c3dc3f8 \
+            --title 'OpenPak Community 2027.1.3 for Android' --notes-file ../notes
+          for f in SHA256SUMS *.apk *.tar.gz; do gh release upload "$tag" "$f"; done
+          gh api --paginate "repos/$GH_REPO/releases" --jq '.[]|select(.tag_name=="fdroid-community-v2027.1.3")' > ../draft.json
+          python3 - <<'PY'
+          import json, pathlib, hashlib
+          release = json.load(open('../draft.json'))
+          assert release['draft'] and release['prerelease']
+          files = {f.name:f for f in pathlib.Path('.').iterdir()}
+          assert len(release['assets']) == len(files) == 5
+          for a in release['assets']:
+              f = files.pop(a['name'])
+              assert a['state'] == 'uploaded' and a['size'] == f.stat().st_size
+              with f.open('rb') as data:
+                  assert a['digest'] == 'sha256:' + hashlib.file_digest(data,'sha256').hexdigest()
+          assert not files
+          print('All five draft assets verified')
+          PY
