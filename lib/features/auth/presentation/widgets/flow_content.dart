@@ -6,6 +6,7 @@ import 'package:fluxer_app/core/theme/fluxer_theme_extension.dart';
 import 'package:fluxer_app/features/auth/presentation/mfa_screen.dart';
 import 'package:fluxer_app/features/auth/presentation/widgets/account_closure_notice_alert.dart';
 import 'package:fluxer_app/features/auth/presentation/widgets/community_appeal.dart';
+import 'package:fluxer_app/features/auth/presentation/widgets/community_connecting.dart';
 import 'package:fluxer_app/features/auth/presentation/widgets/ip_authorization_screen.dart';
 import 'package:fluxer_app/features/auth/presentation/widgets/sso_button.dart';
 import 'package:fluxer_app/features/auth/presentation/widgets/suspended_account_screen.dart';
@@ -53,7 +54,9 @@ class AuthFlowContent extends ConsumerWidget {
     );
     final discovery = ref.watch(wellKnownProvider);
     if (discovery.isLoading) {
-      return const Center(child: CircularProgressIndicator());
+      return CommunityConnecting(
+        onRetry: () => ref.invalidate(wellKnownProvider),
+      );
     }
     if (discovery.hasError || !ref.watch(isAuthInstanceSsoEnabledProvider)) {
       return Column(

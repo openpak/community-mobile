@@ -5,6 +5,12 @@ Standalone Android client and Linux development build for the OpenPak community 
 [contact OpenPak](https://openpak.org/help) for account help. Please keep
 private conversations, account details and device tokens out of issues.
 
+On a first sign-in, Community keeps checking the connection in the background.
+After eight seconds it offers a localized connection hint and **Retry**.
+Retry restarts discovery on the OpenPak server. It never switches servers or
+clears a saved account. To test the delayed prompt and its cleanup, run
+`flutter test test/features/auth/presentation/widgets/community_connecting_test.dart`.
+
 This is an independent fork of Fluxer Flutter stable 788a0da. See LICENSE
 and the third-party notices for attribution. Companion is a separate app.
 
