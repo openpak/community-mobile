@@ -1,1 +1,1 @@
-OpenPak에 로그인하여 다이렉트 메시지를 보내고, 커뮤니티 채널에 참여하고, 게임을 둘러보고, 이벤트 캘린더를 확인하세요. Android 알림은 ntfy 같은 UnifiedPush 배포 앱을 사용합니다. 도움말은 https://openpak.org/help 페이지에서 확인하세요.
+OpenPak에 로그인하여 다이렉트 메시지를 보내고, 커뮤니티 채널에 참여하고, 게임을 둘러보고, 이벤트 캘린더를 확인하세요. OpenPak에 내장된 UnifiedPush로 원하는 경우 알림을 받을 수 있습니다. 도움말은 https://openpak.org/help 페이지에서 확인하세요.

@@ -342,6 +342,11 @@ class UnifiedPushService implements PushService {
     if (await _hasSavedDistributor()) {
       return true;
     }
+    const String embedded = 'org.openpak.community';
+    if ((await up.UnifiedPush.getDistributors()).contains(embedded)) {
+      await up.UnifiedPush.saveDistributor(embedded);
+      return _hasSavedDistributor();
+    }
     final bool usedDefault =
         await up.UnifiedPush.tryUseCurrentOrDefaultDistributor();
     if (usedDefault) {

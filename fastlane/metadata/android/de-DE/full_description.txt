@@ -1,1 +1,1 @@
-Melde dich mit OpenPak an, um Direktnachrichten zu senden, Community-Kanälen beizutreten, Spiele zu entdecken und den Event-Kalender zu prüfen. Android-Benachrichtigungen nutzen einen UnifiedPush-Distributor wie ntfy. Hilfe findest du unter https://openpak.org/help.
+Melde dich mit OpenPak an, um Direktnachrichten zu senden, Community-Kanälen beizutreten, Spiele zu entdecken und den Event-Kalender zu prüfen. OpenPak bietet optionale Benachrichtigungen über das integrierte UnifiedPush. Hilfe findest du unter https://openpak.org/help.

@@ -50,8 +50,8 @@ The package name is `org.openpak.community`. Community uses OpenPak sign-in.
 Never commit account credentials, private signing files or local configuration.
 To check service binding after dependency resolution run `dart tool/check_openpak.dart`.
 Run `flutter test test/features/settings/openpak_links_test.dart` for the
-settings links. The open Android build uses UnifiedPush. A distributor must
-be installed for background alerts.
+settings links. The open Android build uses UnifiedPush. New registrations prefer the embedded OpenPak
+distributor. A saved distributor still takes priority.
 
 For a selected Android distributor, **Settings → Notifications →
 Distributor → Retry** requests a fresh endpoint and renews the active
@@ -107,3 +107,13 @@ Based on Fluxer Flutter stable 788a0da91f6743b3cb5c0efe364731b84b8faace,
 modified by OpenPak for its own service, account flow, notifications, channel
 views and branding. See LICENSE, LICENSE-APPSTORE-EXCEPTION and assets/licenses.
 OpenPak maintains and supports this build.
+
+### Built-in Android notification delivery
+
+The embedded distributor connects to push.openpak.org over HTTPS while
+registered. Android shows an ongoing connection notification. Registration
+topics are random, stored outside device backups and removed on unregister.
+The app's UnifiedPush connector handles decryption. A new endpoint needs a
+matching sender route. Changing the provider must use a fresh registration,
+never a rewritten endpoint. Test with an empty selection, a saved external
+provider and alerts off. Confirm the last unregister stops the service.

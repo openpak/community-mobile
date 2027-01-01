@@ -32,6 +32,7 @@ String pushProviderDisplayName(PushProviderKind kind) {
 
 const Map<String, String> _knownUnifiedPushDistributorLabels = <String, String>{
   'org.unifiedpush.android.connector': 'UnifiedPush Connector',
+  'org.openpak.community': 'OpenPak',
   'io.heckel.ntfy': 'ntfy',
   'com.github.ntfy': 'ntfy',
 };
