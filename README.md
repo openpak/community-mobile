@@ -61,6 +61,22 @@ The picker stays open when the refresh fails. Verify with
 `flutter test -j1 test/core/push/community_distributor_test.dart test/core/push/unified_push_registration_logic_test.dart`.
 A successful registration does not verify end-to-end notification delivery.
 
+### Delayed Android notifications
+
+The Android notification plugin keeps the highest acknowledged message ID
+for up to 512 account and channel pairs. It checks these markers again
+after a process restart so a delayed DM does not reopen a read alert.
+The cache contains identifiers only, uses Android Keystore encryption and
+lives in the app's no-backup directory. Clearing all delivered alerts on
+sign-out clears the markers. If storage is unavailable, the in-memory
+checks still apply until the process exits.
+
+Run `NotificationReadMarkersTest` in the Android app's debug unit tests.
+On a disposable device, receive a message with the app closed, read it
+from a second session and wait for the notification to disappear. After
+the process exits, replay the event in a controlled fixture and verify
+that a newer message alone triggers a fresh alert.
+
 ## Community language checks
 
 After generating localizations, run the board tests with a single worker.

@@ -16,6 +16,7 @@ import io.flutter.embedding.engine.plugins.FlutterPlugin
 import io.flutter.plugin.common.BinaryMessenger
 import io.flutter.plugin.common.MethodCall
 import io.flutter.plugin.common.MethodChannel
+import io.flutter.plugin.common.StandardMethodCodec
 import java.io.File
 import java.math.BigInteger
 
@@ -23,11 +24,18 @@ class FluxerPushMediaProvider : FileProvider()
 
 class NotificationCancelPlugin : FlutterPlugin, MethodChannel.MethodCallHandler {
     private var channel: MethodChannel? = null
+    @Volatile
     private var context: Context? = null
 
     override fun onAttachedToEngine(binding: FlutterPlugin.FlutterPluginBinding) {
         context = binding.applicationContext
-        channel = MethodChannel(binding.binaryMessenger, CHANNEL_NAME).also {
+        // Preserve method order without doing keystore or disk I/O on the UI thread.
+        channel = MethodChannel(
+            binding.binaryMessenger,
+            CHANNEL_NAME,
+            StandardMethodCodec.INSTANCE,
+            binding.binaryMessenger.makeBackgroundTaskQueue(),
+        ).also {
             it.setMethodCallHandler(this)
         }
         onMessengerAttached?.invoke(binding.applicationContext, binding.binaryMessenger)
@@ -47,7 +55,7 @@ class NotificationCancelPlugin : FlutterPlugin, MethodChannel.MethodCallHandler 
         }
         when (call.method) {
             "isMessageRead" -> result.success(
-                readMarkers.covers(
+                readMarkers(appContext).covers(
                     call.argument<String>("userId"),
                     call.argument<String>(ARG_CHANNEL_ID),
                     call.argument<String>(ARG_MESSAGE_ID),
@@ -105,7 +113,14 @@ class NotificationCancelPlugin : FlutterPlugin, MethodChannel.MethodCallHandler 
         @Volatile
         var onMessengerAttached: ((Context, BinaryMessenger) -> Unit)? = null
 
-        private val readMarkers = NotificationReadMarkers()
+        private var markers: NotificationReadMarkers? = null
+
+        @Synchronized
+        private fun readMarkers(context: Context): NotificationReadMarkers =
+            markers ?: NotificationReadMarkers(AndroidReadMarkerStore(context.applicationContext)).also {
+                markers = it
+            }
+
         const val CHANNEL_NAME = "fluxer_app/android_notifications"
         private const val METHOD_CANCEL_FOR_CHANNEL = "cancelForChannel"
         private const val METHOD_CANCEL_MESSAGES = "cancelMessages"
@@ -137,7 +152,7 @@ class NotificationCancelPlugin : FlutterPlugin, MethodChannel.MethodCallHandler 
             upToMessageId: String?,
             userId: String? = null,
         ): Int {
-            readMarkers.remember(userId, channelId, upToMessageId)
+            readMarkers(context).remember(userId, channelId, upToMessageId)
             val manager =
                 context.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager?
                     ?: return 0
@@ -217,7 +232,7 @@ class NotificationCancelPlugin : FlutterPlugin, MethodChannel.MethodCallHandler 
         }
 
         private fun cancelAll(context: Context) {
-            readMarkers.clear()
+            readMarkers(context).clear()
             val manager =
                 context.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager?
             manager?.cancelAll()
