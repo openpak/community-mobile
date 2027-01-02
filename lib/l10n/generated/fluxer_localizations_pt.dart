@@ -218,12 +218,12 @@ class FluxerLocalizationsPt extends FluxerLocalizations {
 
   @override
   String systemPermissionMicrophoneMessage(String productName) {
-    return 'O OpenPak não tem acesso ao teu microfone. Podes concedê-lo nas definições de privacidade do teu dispositivo.';
+    return 'O $productName não tem acesso ao teu microfone. Podes concedê-lo nas definições de privacidade do teu dispositivo.';
   }
 
   @override
   String systemPermissionCameraMessage(String productName) {
-    return 'O OpenPak não tem acesso à tua câmara. Podes concedê-lo nas definições de privacidade do teu dispositivo.';
+    return 'O $productName não tem acesso à tua câmara. Podes concedê-lo nas definições de privacidade do teu dispositivo.';
   }
 
   @override
@@ -16829,7 +16829,7 @@ class FluxerLocalizationsPt extends FluxerLocalizations {
 
   @override
   String guildSettingsWebhooksInfo(String channelSettingsPath) {
-    return 'Crie webhooks nas configurações do canal. Edite-os aqui.';
+    return 'Para criares um webhook, abre $channelSettingsPath. Podes editar e organizar os webhooks existentes aqui.';
   }
 
   @override

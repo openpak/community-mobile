@@ -6,6 +6,18 @@ void main() {
   for (final tag in 'en de es fr it ja ko nl pl pt ru'.split(' ')) {
     test('OpenPak board text and variables in $tag', () {
       final strings = lookupFluxerLocalizations(Locale(tag));
+      expect(
+        strings.guildSettingsWebhooksInfo('CHANNEL_PATH'),
+        contains('CHANNEL_PATH'),
+      );
+      expect(
+        strings.systemPermissionMicrophoneMessage('APP_NAME'),
+        contains('APP_NAME'),
+      );
+      expect(
+        strings.systemPermissionCameraMessage('APP_NAME'),
+        contains('APP_NAME'),
+      );
       for (final n in [0, 1, 2, 5, 21, 22]) {
         expect(strings.openPakGameCount(n), contains(n.toString()));
       }

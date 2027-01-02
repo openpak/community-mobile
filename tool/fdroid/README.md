@@ -121,7 +121,8 @@ identifiers and player-provided text unchanged. Run `flutter gen-l10n`
 and `dart format lib/l10n/generated`, then run
 `flutter test test/features/forum/openpak_language_test.dart` and
 the community board and event detail tests. Run `python3 tool/check_support.py`
-to check support links.
+to check support links. The language test also verifies that the channel settings
+path and app name survive translation in all eleven catalogue locales.
 
 Keep the short description, full description and release notes for each
 architecture under `fastlane/metadata/android/<locale>`. The catalogue

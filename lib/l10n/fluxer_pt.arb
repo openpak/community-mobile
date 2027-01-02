@@ -8338,7 +8338,7 @@
         }
     },
     "guildSettingsStickersSearchHint": "Pesquisar figurinhas",
-    "guildSettingsWebhooksInfo": "Crie webhooks nas configurações do canal. Edite-os aqui.",
+    "guildSettingsWebhooksInfo": "Para criares um webhook, abre {channelSettingsPath}. Podes editar e organizar os webhooks existentes aqui.",
     "guildSettingsBannedUsersTitle": "Utilizadores banidos",
     "guildSettingsInvitesTableInviter": "Convidante",
     "guildSettingsInvitesTableChannel": "Canal",
@@ -8674,7 +8674,7 @@
     "@systemPermissionSettingsOpenSettings": {
         "description": "Primary action that opens the device app settings for a blocked permission."
     },
-    "systemPermissionMicrophoneMessage": "O OpenPak não tem acesso ao teu microfone. Podes concedê-lo nas definições de privacidade do teu dispositivo.",
+    "systemPermissionMicrophoneMessage": "O {productName} não tem acesso ao teu microfone. Podes concedê-lo nas definições de privacidade do teu dispositivo.",
     "@systemPermissionMicrophoneMessage": {
         "description": "Body text when microphone access must be enabled in system settings.",
         "placeholders": {
@@ -8683,7 +8683,7 @@
             }
         }
     },
-    "systemPermissionCameraMessage": "O OpenPak não tem acesso à tua câmara. Podes concedê-lo nas definições de privacidade do teu dispositivo.",
+    "systemPermissionCameraMessage": "O {productName} não tem acesso à tua câmara. Podes concedê-lo nas definições de privacidade do teu dispositivo.",
     "@systemPermissionCameraMessage": {
         "description": "Body text when camera access must be enabled in system settings.",
         "placeholders": {

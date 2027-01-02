@@ -8307,7 +8307,7 @@
         }
     },
     "guildSettingsStickersSearchHint": "Rechercher des stickers",
-    "guildSettingsWebhooksInfo": "Créez des webhooks depuis les paramètres du salon. Modifiez-les ici.",
+    "guildSettingsWebhooksInfo": "Pour créer un webhook, ouvrez {channelSettingsPath}. Vous pouvez modifier et organiser les webhooks existants ici.",
     "guildSettingsBannedUsersTitle": "Utilisateurs bannis",
     "guildSettingsInvitesTableInviter": "Auteur de l’invitation",
     "guildSettingsInvitesTableChannel": "Salon",

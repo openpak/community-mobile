@@ -16969,7 +16969,7 @@ class FluxerLocalizationsFr extends FluxerLocalizations {
 
   @override
   String guildSettingsWebhooksInfo(String channelSettingsPath) {
-    return 'Créez des webhooks depuis les paramètres du salon. Modifiez-les ici.';
+    return 'Pour créer un webhook, ouvrez $channelSettingsPath. Vous pouvez modifier et organiser les webhooks existants ici.';
   }
 
   @override
